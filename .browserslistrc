@@ -1,0 +1,10 @@
+# Kineframe cross-browser target matrix
+# Broad worldwide coverage including older iOS/Safari, Android WebView & Samsung Internet
+> 0.5%
+last 4 versions
+Firefox ESR
+Safari >= 12
+iOS >= 12
+Android >= 7
+Samsung >= 10
+not dead

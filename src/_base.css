@@ -1,0 +1,49 @@
+/* ==========================================================================
+   Kineframe — Base Utility & Accessibility Rules
+   ========================================================================== */
+
+.kf {
+  animation-fill-mode: var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+/* Opt-in GPU promotion (avoid putting will-change globally to save mobile VRAM) */
+.kf-gpu {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+  will-change: transform, opacity;
+}
+
+/* Opt-in 3D perspective stage helper for flips & doors */
+.kf-3d {
+  perspective: var(--kf-perspective, 900px);
+  transform-style: preserve-3d;
+}
+
+/* Transform origins */
+.kf-origin-center { transform-origin: center center; }
+.kf-origin-top { transform-origin: top center; }
+.kf-origin-bottom { transform-origin: bottom center; }
+.kf-origin-left { transform-origin: center left; }
+.kf-origin-right { transform-origin: center right; }
+.kf-origin-top-left { transform-origin: top left; }
+.kf-origin-top-right { transform-origin: top right; }
+.kf-origin-bottom-left { transform-origin: bottom left; }
+.kf-origin-bottom-right { transform-origin: bottom right; }
+
+/* Respect user motion preferences across all browsers that support the query */
+@media (prefers-reduced-motion: reduce) {
+  .kf,
+  [class^="kf-"],
+  [class*=" kf-"] {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .kf-keep-motion {
+    animation-duration: var(--kf-duration, 1.2s) !important;
+    animation-iteration-count: var(--kf-iterations, infinite) !important;
+  }
+}

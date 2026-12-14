@@ -1,0 +1,29 @@
+/* ==========================================================================
+   Kineframe — Design Tokens & Default Motion Variables
+   Note: Duration, delay, easing, and iteration tokens are intentionally left
+   unset here so each animation's curated var(--kf-*, <default>) applies
+   automatically while still allowing clean overrides via modifiers or inline CSS.
+   ========================================================================== */
+
+:root {
+  --kf-distance: 32px;
+  --kf-distance-sm: 16px;
+  --kf-distance-lg: 64px;
+  --kf-distance-big: 120px;
+  --kf-scale-sm: 0.92;
+  --kf-scale: 0.78;
+  --kf-scale-lg: 1.15;
+  --kf-angle: 180deg;
+  --kf-blur: 12px;
+  --kf-perspective: 900px;
+  --kf-accent: #1f47c8;
+  --kf-glow-color: rgba(31, 71, 200, 0.5);
+
+  /* Classic cubic-bezier presets (universal browser support) */
+  --kf-ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --kf-ease-out-cubic: cubic-bezier(0.22, 1, 0.36, 1);
+  --kf-ease-in-out-cubic: cubic-bezier(0.65, 0, 0.35, 1);
+  --kf-ease-spring-curve: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --kf-ease-snappy-curve: cubic-bezier(0.2, 0.9, 0.3, 1.15);
+  --kf-ease-bounce-curve: cubic-bezier(0.28, 1.4, 0.42, 0.95);
+}

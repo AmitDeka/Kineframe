@@ -1,0 +1,51 @@
+{
+  "name": "kineframe",
+  "version": "1.5.0",
+  "description": "A massive, pure-CSS @keyframes animation library engineered for universal cross-browser support and zero JS runtime overhead.",
+  "keywords": [
+    "css",
+    "animations",
+    "keyframes",
+    "motion",
+    "ui",
+    "micro-interactions",
+    "cross-browser",
+    "zero-dependency"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/kineframe.min.css",
+  "style": "./dist/kineframe.min.css",
+  "exports": {
+    ".": "./dist/kineframe.min.css",
+    "./css": "./dist/kineframe.css",
+    "./min": "./dist/kineframe.min.css",
+    "./modern": "./dist/kineframe.modern.css",
+    "./modern/min": "./dist/kineframe.modern.min.css",
+    "./manifest.json": "./manifest.json",
+    "./categories/*": "./dist/categories/*.css",
+    "./categories/*/min": "./dist/categories/*.min.css"
+  },
+  "files": [
+    "dist",
+    "src",
+    "manifest.json",
+    ".browserslistrc",
+    "CHANGELOG.md",
+    "DOCUMENTATION.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "verify": "npm run build && npm run check"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "cssnano": "^7.0.6",
+    "doiuse": "^6.0.1",
+    "postcss": "^8.4.49",
+    "postcss-import": "^16.1.0"
+  }
+}

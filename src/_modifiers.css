@@ -1,0 +1,78 @@
+/* ==========================================================================
+   Kineframe — Utility Modifiers (loaded AFTER categories for clean overrides)
+   ========================================================================== */
+
+/* Speed / Duration modifiers */
+.kf-instant { --kf-duration: 0.15s; }
+.kf-faster { --kf-duration: 0.3s; }
+.kf-fast { --kf-duration: 0.45s; }
+.kf-normal { --kf-duration: 0.7s; }
+.kf-slow { --kf-duration: 1.2s; }
+.kf-slower { --kf-duration: 2s; }
+.kf-ultra-slow { --kf-duration: 3.5s; }
+
+/* Delay / Stagger modifiers */
+.kf-delay-0 { --kf-delay: 0s; }
+.kf-delay-1 { --kf-delay: 0.1s; }
+.kf-delay-2 { --kf-delay: 0.2s; }
+.kf-delay-3 { --kf-delay: 0.3s; }
+.kf-delay-4 { --kf-delay: 0.4s; }
+.kf-delay-5 { --kf-delay: 0.5s; }
+.kf-delay-6 { --kf-delay: 0.6s; }
+.kf-delay-7 { --kf-delay: 0.7s; }
+.kf-delay-8 { --kf-delay: 0.8s; }
+.kf-delay-9 { --kf-delay: 0.9s; }
+.kf-delay-10 { --kf-delay: 1s; }
+.kf-delay-15 { --kf-delay: 1.5s; }
+.kf-delay-20 { --kf-delay: 2s; }
+.kf-delay-30 { --kf-delay: 3s; }
+
+/* Easing modifiers (classic cubic-bezier only for broad compatibility) */
+.kf-ease-linear { --kf-easing: linear; }
+.kf-ease-in { --kf-easing: cubic-bezier(0.55, 0, 1, 0.45); }
+.kf-ease-out { --kf-easing: cubic-bezier(0.16, 1, 0.3, 1); }
+.kf-ease-in-out { --kf-easing: cubic-bezier(0.65, 0, 0.35, 1); }
+.kf-ease-smooth { --kf-easing: cubic-bezier(0.22, 1, 0.36, 1); }
+.kf-ease-snappy { --kf-easing: cubic-bezier(0.2, 0.9, 0.3, 1.15); }
+.kf-ease-spring { --kf-easing: cubic-bezier(0.34, 1.56, 0.64, 1); }
+.kf-ease-bounce { --kf-easing: cubic-bezier(0.28, 1.4, 0.42, 0.95); }
+
+/* Iteration modifiers */
+.kf-once { --kf-iterations: 1; }
+.kf-repeat-2 { --kf-iterations: 2; }
+.kf-repeat-3 { --kf-iterations: 3; }
+.kf-repeat-5 { --kf-iterations: 5; }
+.kf-infinite { --kf-iterations: infinite; }
+
+/* Direction modifiers */
+.kf-dir-normal { --kf-direction: normal; }
+.kf-reverse { --kf-direction: reverse; }
+.kf-alternate { --kf-direction: alternate; }
+.kf-alternate-reverse { --kf-direction: alternate-reverse; }
+
+/* Fill-mode modifiers */
+.kf-fill-none { --kf-fill-mode: none; }
+.kf-forwards { --kf-fill-mode: forwards; }
+.kf-backwards { --kf-fill-mode: backwards; }
+.kf-both { --kf-fill-mode: both; }
+
+/* Play-state modifiers */
+.kf-paused { --kf-play-state: paused; }
+.kf-running { --kf-play-state: running; }
+
+/* Distance & intensity modifiers */
+.kf-dist-sm { --kf-distance: 16px; --kf-distance-big: 64px; }
+.kf-dist-md { --kf-distance: 32px; --kf-distance-big: 120px; }
+.kf-dist-lg { --kf-distance: 64px; --kf-distance-big: 180px; }
+.kf-dist-xl { --kf-distance: 96px; --kf-distance-big: 260px; }
+
+.kf-hover-pause:hover {
+  animation-play-state: paused;
+}
+
+.kf-hover-play {
+  animation-play-state: paused;
+}
+.kf-hover-play:hover {
+  animation-play-state: running;
+}
