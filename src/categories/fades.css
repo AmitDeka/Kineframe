@@ -1,0 +1,219 @@
+/* ==========================================================================
+   Kineframe Category: Fades (In & Out — 8 Directions + Big + Soft)
+   ========================================================================== */
+
+@keyframes kf-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.kf-fade-in {
+  animation: kf-fade-in var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+.kf-fade-out {
+  animation: kf-fade-out var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-up {
+  from { opacity: 0; transform: translate3d(0, var(--kf-distance, 32px), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-up {
+  animation: kf-fade-in-up var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-down {
+  from { opacity: 0; transform: translate3d(0, calc(var(--kf-distance, 32px) * -1), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-down {
+  animation: kf-fade-in-down var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-left {
+  from { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-left {
+  animation: kf-fade-in-left var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-right {
+  from { opacity: 0; transform: translate3d(var(--kf-distance, 32px), 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-right {
+  animation: kf-fade-in-right var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-up-left {
+  from { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), var(--kf-distance, 32px), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-up-left {
+  animation: kf-fade-in-up-left var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-up-right {
+  from { opacity: 0; transform: translate3d(var(--kf-distance, 32px), var(--kf-distance, 32px), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-up-right {
+  animation: kf-fade-in-up-right var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-down-left {
+  from { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), calc(var(--kf-distance, 32px) * -1), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-down-left {
+  animation: kf-fade-in-down-left var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-down-right {
+  from { opacity: 0; transform: translate3d(var(--kf-distance, 32px), calc(var(--kf-distance, 32px) * -1), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-down-right {
+  animation: kf-fade-in-down-right var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-up {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(0, calc(var(--kf-distance, 32px) * -1), 0); }
+}
+.kf-fade-out-up {
+  animation: kf-fade-out-up var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-down {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(0, var(--kf-distance, 32px), 0); }
+}
+.kf-fade-out-down {
+  animation: kf-fade-out-down var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-left {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), 0, 0); }
+}
+.kf-fade-out-left {
+  animation: kf-fade-out-left var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-right {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(var(--kf-distance, 32px), 0, 0); }
+}
+.kf-fade-out-right {
+  animation: kf-fade-out-right var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-up-left {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), calc(var(--kf-distance, 32px) * -1), 0); }
+}
+.kf-fade-out-up-left {
+  animation: kf-fade-out-up-left var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-up-right {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(var(--kf-distance, 32px), calc(var(--kf-distance, 32px) * -1), 0); }
+}
+.kf-fade-out-up-right {
+  animation: kf-fade-out-up-right var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-down-left {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), var(--kf-distance, 32px), 0); }
+}
+.kf-fade-out-down-left {
+  animation: kf-fade-out-down-left var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-out-down-right {
+  from { opacity: 1; transform: translate3d(0, 0, 0); }
+  to { opacity: 0; transform: translate3d(var(--kf-distance, 32px), var(--kf-distance, 32px), 0); }
+}
+.kf-fade-out-down-right {
+  animation: kf-fade-out-down-right var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-up-big {
+  from { opacity: 0; transform: translate3d(0, var(--kf-distance-big, 120px), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-up-big {
+  animation: kf-fade-in-up-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-down-big {
+  from { opacity: 0; transform: translate3d(0, calc(var(--kf-distance-big, 120px) * -1), 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-down-big {
+  animation: kf-fade-in-down-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-left-big {
+  from { opacity: 0; transform: translate3d(calc(var(--kf-distance-big, 120px) * -1), 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-left-big {
+  animation: kf-fade-in-left-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-in-right-big {
+  from { opacity: 0; transform: translate3d(var(--kf-distance-big, 120px), 0, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+.kf-fade-in-right-big {
+  animation: kf-fade-in-right-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-soft-in {
+  from { opacity: 0; transform: scale3d(0.96, 0.96, 1); }
+  to { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-fade-soft-in {
+  animation: kf-fade-soft-in var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-fade-soft-out {
+  from { opacity: 1; transform: scale3d(1, 1, 1); }
+  to { opacity: 0; transform: scale3d(0.96, 0.96, 1); }
+}
+.kf-fade-soft-out {
+  animation: kf-fade-soft-out var(--kf-duration, 0.5s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
