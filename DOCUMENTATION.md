@@ -83,7 +83,7 @@ Copy only the files you need from `dist/categories/`:
 
 ```html
 <link rel="stylesheet" href="./dist/categories/fades.min.css" />
-<link rel="stylesheet" href="./dist/categories/ui-states.min.css" />
+<link rel="stylesheet" href="./dist/categories/slides.min.css" />
 ```
 
 > **Note:** Every category bundle is self-contained (including its own `@supports` fallbacks), so animation classes work standalone without loading the full library. To also use modifier classes like `.kf-fast` or `.kf-delay-2`, include the full bundle or import `src/_modifiers.css`.
@@ -301,16 +301,18 @@ Modifier classes are loaded **after** all animation categories in the compiled b
 
 Browse, search, live-tweak, and copy any animation in [demo/index.html](demo/index.html) or consume the machine-readable catalog in [manifest.json](manifest.json). More categories are added in future updates.
 
+> **Do I need to link category files?** No — just link `dist/kineframe.min.css` (Free) or `dist/kineframe-all.min.css` (Pro) in HTML. Individual `dist/categories/*.min.css` files are optional for pages needing only 1 category.
+
 | Category ID | Display Name | Count | Open-Core Tag | Standalone File |
 | :--- | :--- | :---: | :---: | :--- |
 | `attention` | Attention Seekers | 30 | Free | `dist/categories/attention.min.css` |
 | `fades` | Fades | 24 | Free | `dist/categories/fades.min.css` |
 | `zooms` | Zooms & Scales | 24 | Free | `dist/categories/zooms.min.css` |
-| `clip-reveals` | Clip-Path Reveals | 22 | Pro | `dist/categories/clip-reveals.min.css` |
+| `clip-reveals` | Clip-Path Reveals | 22 | Pro | Pro ZIP (`clip-reveals.min.css`) |
 | `rotations` | Rotations & Rolls | 21 | Free | `dist/categories/rotations.min.css` |
 | `slides` | Slides | 20 | Free | `dist/categories/slides.min.css` |
-| `elastic-back` | Elastic & Back | 18 | Pro | `dist/categories/elastic-back.min.css` |
-| `ui-states` | UI & Component States | 17 | Pro | `dist/categories/ui-states.min.css` |
+| `elastic-back` | Elastic & Back | 18 | Pro | Pro ZIP (`elastic-back.min.css`) |
+| `ui-states` | UI & Component States | 17 | Pro | Pro ZIP (`ui-states.min.css`) |
 
 ---
 

@@ -1819,3 +1819,226 @@ body.reduce-motion-sim .field-specimen {
     gap: var(--space-2xs);
   }
 }
+
+/* ==========================================================================
+   Cheat Sheet Page (One-Page Reference + Print Layout)
+   ========================================================================== */
+.cs-hero {
+  padding-block: var(--space-2xl) var(--space-xl);
+  border-bottom: 2px solid var(--color-ink);
+  background: var(--color-paper);
+}
+
+.cs-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: var(--gap-columns);
+  align-items: end;
+}
+
+.cs-hero h1 {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--text-display-s);
+  letter-spacing: var(--tracking-display);
+  line-height: 0.98;
+}
+
+.cs-hero p {
+  margin: 0;
+  font-size: var(--text-lead);
+  color: var(--color-ink-2);
+  max-width: 52ch;
+}
+
+.cs-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}
+
+.cs-section {
+  padding-block: var(--space-xl);
+  border-bottom: var(--rule-hair) solid var(--color-rule);
+}
+
+.cs-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+.cs-section-head h2 {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.cs-section-head span {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.cs-setup-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.cs-mod-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+.cs-mod-card {
+  border-top: 2px solid var(--color-ink);
+  background: var(--color-paper-2);
+  padding: var(--space-md);
+}
+
+.cs-mod-card h3 {
+  margin: 0 0 var(--space-xs);
+  font-size: var(--text-md);
+}
+
+.cs-mod-note {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.cs-chip-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cs-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 8px;
+  border: var(--rule-hair) solid var(--color-rule);
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.2;
+  cursor: pointer;
+  transition: border-color var(--dur-micro) var(--ease-out), background var(--dur-micro) var(--ease-out);
+}
+
+.cs-chip:hover {
+  border-color: var(--color-ink);
+  background: var(--color-paper-3);
+}
+
+.cs-chip small {
+  color: var(--color-muted);
+  font-family: var(--font-body);
+  font-size: 10px;
+}
+
+.cs-chip.is-pro {
+  border-color: var(--color-ink);
+  background: var(--color-paper-2);
+}
+
+.cs-chip.is-pro .lock-ico {
+  width: 11px;
+  height: 11px;
+}
+
+.cs-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-lg);
+}
+
+.cs-search {
+  max-width: 340px;
+  width: 100%;
+}
+
+.cs-cat-block {
+  margin-bottom: var(--space-lg);
+  break-inside: avoid;
+}
+
+.cs-cat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  padding-bottom: var(--space-xs);
+  margin-bottom: var(--space-sm);
+  border-bottom: 2px solid var(--color-ink);
+}
+
+.cs-cat-head h3 {
+  margin: 0;
+  font-size: var(--text-md);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.cs-cat-head span {
+  font-size: var(--text-xs);
+  color: var(--color-muted);
+}
+
+.cs-class-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cs-recipes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-md);
+}
+
+@media (max-width: 60rem) {
+  .cs-hero-grid,
+  .cs-setup-grid,
+  .cs-mod-grid,
+  .cs-recipes-grid {
+    grid-template-columns: 1fr;
+  }
+  .cs-hero-actions {
+    justify-content: flex-start;
+  }
+}
+
+@media print {
+  .grid-nav,
+  .cs-hero-actions,
+  .cs-filter-bar,
+  .code-copy,
+  .toast,
+  .grid-footer {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+    color: #000;
+  }
+  .cs-section {
+    padding-block: 14px;
+  }
+  .cs-chip {
+    border-color: #bbb;
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+}

@@ -20,7 +20,8 @@
 <button class="kf-pulse kf-slow kf-infinite">Get Started</button>
 ```
 
-### Individual Category Import
+### Individual Category Import (Optional)
+You don’t need to link category files in HTML — just link `dist/kineframe.min.css`. Individual files are only for pages wanting a single category:
 ```css
 @import "kineframe/categories/fades";
 @import "kineframe/categories/slides/min";
@@ -52,6 +53,13 @@ For full installation options, bundle sizes, CSS custom properties, every utilit
 
 ## Interactive Playground
 Open `demo/index.html` directly in any browser to browse, search, filter, tune speed/easing/delay, inspect browser tier badges, toggle reduced-motion, and copy ready-to-use CSS/HTML snippets.
+
+## Free vs. Pro
+- **Free Core (`$0`, MIT):** `119` animations across `5` categories in `dist/kineframe.min.css` (`4.83 KB` gzip).
+- **Kineframe Pro (`$15` one-time):** Adds `57` Pro FX (`clip-reveals`, `elastic-back`, `ui-states`) — [get it on Gumroad](https://codeblocstudio.gumroad.com/l/kineframe-pro).
+  - `dist/kineframe-all.min.css` — Free + Pro + base helpers *(1 file, easiest)*
+  - `dist/kineframe-pro.addon.min.css` — Pro only, stack under Free `kineframe.min.css`
+  - `dist/kineframe-pro.min.css` — Pro + base helpers *(no Free)*
 
 ## Development
 ```bash

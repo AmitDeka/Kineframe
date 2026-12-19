@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="One-page printable cheat sheet for Kineframe CSS @keyframes animations: all 176 classes, utility modifiers, CSS custom properties, and copy-paste snippets." />
+  <title>Cheat Sheet — Kineframe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./grid/site.css" />
+</head>
+<body>
+  <header class="grid-nav">
+    <div class="container grid-nav-inner">
+      <a class="wordmark" href="./index.html" aria-label="Kineframe home">
+        <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Kineframe</span>
+      </a>
+      <nav class="grid-nav-links" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Playground</a>
+        <a class="nav-link" href="./index.html#archive">Catalogue</a>
+        <a class="nav-link active" href="./cheatsheet.html">Cheatsheet</a>
+        <a class="nav-link" href="./index.html#pricing">Pricing</a>
+        <a class="nav-link" href="./docs.html">Docs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="cs-hero" aria-label="Cheat sheet header">
+      <div class="container cs-hero-grid">
+        <div>
+          <h1>Kineframe Cheat Sheet</h1>
+          <p>One-page reference for all 119 Free Core + 57 Pro FX classes, utility modifiers, CSS custom properties, and copy-paste recipes. Click any chip to copy.</p>
+        </div>
+        <div class="cs-hero-actions">
+          <button type="button" class="btn btn--secondary btn--sm" id="btnPrintSheet">Print / Save PDF</button>
+          <a class="btn btn--primary btn--sm" href="./index.html#archive">Open playground</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="setup" aria-label="Quick setup">
+      <div class="container">
+        <div class="cs-section-head">
+          <h2>1. Drop-in CSS (one file)</h2>
+          <span>Category files are optional — no need to link them in HTML</span>
+        </div>
+        <div class="cs-setup-grid">
+          <div class="code-block">
+            <div class="code-head"><span>Free Core (119 animations · 4.83 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
+            <pre>&lt;link rel="stylesheet" href="./dist/kineframe.min.css" /&gt;</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-head"><span>Pro All-in-One (all 176 · 6.96 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
+            <pre>&lt;link rel="stylesheet" href="./dist/kineframe-all.min.css" /&gt;</pre>
+          </div>
+        </div>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead>
+              <tr><th>Pro ZIP file</th><th>Contains</th><th>When to use</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>dist/kineframe-all.min.css</code></td>
+                <td>Free + Pro + base helpers (176)</td>
+                <td>New project — drop in <strong>1 file</strong> and everything works.</td>
+              </tr>
+              <tr>
+                <td><code>dist/kineframe-pro.addon.min.css</code></td>
+                <td>57 Pro FX only (no base helpers)</td>
+                <td>Already loading Free <code>kineframe.min.css</code>? Stack underneath.</td>
+              </tr>
+              <tr>
+                <td><code>dist/kineframe-pro.min.css</code></td>
+                <td>57 Pro FX + base helpers (no Free)</td>
+                <td>Only want Pro animations without the Free basics.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="modifiers" aria-label="Utility modifiers">
+      <div class="container">
+        <div class="cs-section-head">
+          <h2>2. Utility Modifiers</h2>
+          <span>Click any chip to copy class name (requires full bundle or _modifiers.css)</span>
+        </div>
+        <div class="cs-mod-grid" id="modGrid"></div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="variables" aria-label="CSS custom properties">
+      <div class="container">
+        <div class="cs-section-head">
+          <h2>3. CSS Custom Properties (<code>--kf-*</code>)</h2>
+          <span>Override inline or in CSS — no <code>!important</code> needed</span>
+        </div>
+        <div class="doc-table-wrap">
+          <table class="doc-table">
+            <thead>
+              <tr><th>Variable</th><th>Example / Default</th><th>Controls</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>--kf-duration</code></td><td><code>0.7s</code>, <code>1200ms</code></td><td>Animation duration (per-animation default if unset)</td></tr>
+              <tr><td><code>--kf-delay</code></td><td><code>0.2s</code>, <code>300ms</code></td><td>Start delay before playback</td></tr>
+              <tr><td><code>--kf-easing</code></td><td><code>cubic-bezier(0.16, 1, 0.3, 1)</code></td><td>Timing curve (classic keywords or cubic-bezier)</td></tr>
+              <tr><td><code>--kf-iterations</code></td><td><code>1</code>, <code>3</code>, <code>infinite</code></td><td>Repeat count</td></tr>
+              <tr><td><code>--kf-direction</code></td><td><code>normal</code>, <code>reverse</code>, <code>alternate</code></td><td>Playback direction</td></tr>
+              <tr><td><code>--kf-fill-mode</code></td><td><code>both</code>, <code>forwards</code>, <code>backwards</code></td><td>Before/after frame retention</td></tr>
+              <tr><td><code>--kf-play-state</code></td><td><code>running</code>, <code>paused</code></td><td>Play or pause control</td></tr>
+              <tr><td><code>--kf-distance</code></td><td><code>32px</code></td><td>Slide / travel distance (<code>--kf-distance-sm: 16px</code>, <code>-lg: 64px</code>, <code>-big: 120px</code>)</td></tr>
+              <tr><td><code>--kf-scale</code></td><td><code>0.78</code></td><td>Scale strength (<code>--kf-scale-sm: 0.92</code>, <code>-lg: 1.15</code>)</td></tr>
+              <tr><td><code>--kf-angle</code></td><td><code>180deg</code></td><td>Rotation angle</td></tr>
+              <tr><td><code>--kf-blur</code></td><td><code>12px</code></td><td>Blur radius for blur-based FX</td></tr>
+              <tr><td><code>--kf-perspective</code></td><td><code>900px</code></td><td>Perspective depth for <code>.kf-3d</code> wrappers</td></tr>
+              <tr><td><code>--kf-accent</code></td><td><code>#1f47c8</code></td><td>Accent color used by highlight/glow FX</td></tr>
+              <tr><td><code>--kf-glow-color</code></td><td><code>rgba(31, 71, 200, 0.5)</code></td><td>Glow shadow color</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="recipes" aria-label="Copy-paste recipes">
+      <div class="container">
+        <div class="cs-section-head">
+          <h2>4. Copy-Paste Recipes</h2>
+          <span>Common production patterns</span>
+        </div>
+        <div class="cs-recipes-grid">
+          <div class="code-block">
+            <div class="code-head"><span>Entrance with speed + delay</span><button type="button" class="code-copy">Copy</button></div>
+            <pre>&lt;h1 class="kf-fade-in-up kf-fast"&gt;Headline&lt;/h1&gt;
+&lt;p class="kf-fade-in-up kf-fast kf-delay-2"&gt;Subhead&lt;/p&gt;
+&lt;a class="kf-slide-in-right kf-delay-4" href="#"&gt;CTA&lt;/a&gt;</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-head"><span>Inline CSS variable override</span><button type="button" class="code-copy">Copy</button></div>
+            <pre>&lt;div
+  class="kf-zoom-in"
+  style="--kf-duration: 0.9s; --kf-delay: 0.15s;"
+&gt;
+  Custom timing
+&lt;/div&gt;</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-head"><span>Replay on click (JavaScript)</span><button type="button" class="code-copy">Copy</button></div>
+            <pre>function replay(el, cls) {
+  el.classList.remove(cls);
+  void el.offsetWidth;
+  el.classList.add(cls);
+}</pre>
+          </div>
+          <div class="code-block">
+            <div class="code-head"><span>Scroll reveal (IntersectionObserver)</span><button type="button" class="code-copy">Copy</button></div>
+            <pre>const obs = new IntersectionObserver((entries) => {
+  entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add(e.target.dataset.kf);
+    obs.unobserve(e.target);
+  });
+}, { threshold: 0.2 });</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section" id="classes" aria-label="All animation classes">
+      <div class="container">
+        <div class="cs-section-head">
+          <h2>5. All Animation Classes (176)</h2>
+          <span id="csSummary">Loading index…</span>
+        </div>
+
+        <div class="cs-filter-bar">
+          <div class="filter-pills" id="csFilters" aria-label="Filter animation classes">
+            <button type="button" class="qf-btn active" data-filter="all">All (176)</button>
+            <button type="button" class="qf-btn" data-filter="free">Free Core (119)</button>
+            <button type="button" class="qf-btn" data-filter="pro">Pro FX (57)</button>
+            <button type="button" class="qf-btn" data-filter="tier-A">Tier A universal</button>
+            <button type="button" class="qf-btn" data-filter="tier-B">Tier B prefixed</button>
+          </div>
+          <label for="csSearch" class="visually-hidden">Search animation classes</label>
+          <input class="search-line cs-search" id="csSearch" type="search" placeholder="Filter classes… (press /)" />
+        </div>
+
+        <div id="csClassesContainer"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="grid-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <a class="wordmark" href="./index.html" aria-label="Kineframe home">
+            <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Kineframe</span>
+          </a>
+          <p class="footer-note">CSS motion you drop in and ship. 119 free keyframes + 57 Pro FX across 8 categories, with more animations coming in future updates and zero JavaScript required.</p>
+        </div>
+        <div>
+          <div class="footer-title">Library</div>
+          <ul class="footer-list">
+            <li><a href="./index.html">Playground</a></li>
+            <li><a href="./index.html#archive">All animations</a></li>
+            <li><a href="./cheatsheet.html">Cheatsheet</a></li>
+            <li><a href="./index.html#pricing">Pricing</a></li>
+            <li><a href="./docs.html">Documentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Resources</div>
+          <ul class="footer-list">
+            <li><a href="../DOCUMENTATION.md">Full guide</a></li>
+            <li><a href="../CHANGELOG.md">Changelog</a></li>
+            <li><a href="../manifest.json">Manifest JSON</a></li>
+            <li><a href="../LICENSE">MIT License</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Kineframe 1.5.0. Built for the web, not a single framework.</span>
+        <span>Open source under MIT.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+  <script src="./manifest-data.js"></script>
+  <script>
+    (function () {
+      const LOCK_SVG = '<svg class="lock-ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 6V4.5a3 3 0 0 1 6 0V6h1.25c.41 0 .75.34.75.75v6.5c0 .41-.34.75-.75.75h-8.5A.75.75 0 0 1 3 13.25v-6.5C3 6.34 3.34 6 3.75 6H5Zm1.5 0h3V4.5a1.5 1.5 0 0 0-3 0V6Z"/></svg>';
+      const PRO_URL = 'https://codeblocstudio.gumroad.com/l/kineframe-pro';
+
+      const toast = document.getElementById('toast');
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove('show'), 1400);
+      }
+      function copyText(text, label) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => {});
+        }
+      }
+
+      document.getElementById('btnPrintSheet').addEventListener('click', () => window.print());
+
+      document.querySelectorAll('.code-copy').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pre = btn.closest('.code-block').querySelector('pre');
+          copyText(pre.textContent, 'Copied snippet');
+        });
+      });
+
+      const MOD_GROUPS = [
+        {
+          title: 'Speed / Duration',
+          note: 'Sets --kf-duration',
+          items: [
+            ['kf-instant', '0.15s'], ['kf-faster', '0.3s'], ['kf-fast', '0.45s'],
+            ['kf-normal', '0.7s'], ['kf-slow', '1.2s'], ['kf-slower', '2s'], ['kf-ultra-slow', '3.5s'],
+          ],
+        },
+        {
+          title: 'Delay / Stagger',
+          note: 'Sets --kf-delay',
+          items: [
+            ['kf-delay-0', '0s'], ['kf-delay-1', '0.1s'], ['kf-delay-2', '0.2s'], ['kf-delay-3', '0.3s'],
+            ['kf-delay-4', '0.4s'], ['kf-delay-5', '0.5s'], ['kf-delay-6', '0.6s'], ['kf-delay-7', '0.7s'],
+            ['kf-delay-8', '0.8s'], ['kf-delay-9', '0.9s'], ['kf-delay-10', '1s'], ['kf-delay-15', '1.5s'],
+            ['kf-delay-20', '2s'], ['kf-delay-30', '3s'],
+          ],
+        },
+        {
+          title: 'Easing Curves',
+          note: 'Classic cubic-bezier only (no linear())',
+          items: [
+            ['kf-ease-linear'], ['kf-ease-in'], ['kf-ease-out'], ['kf-ease-in-out'],
+            ['kf-ease-smooth'], ['kf-ease-snappy'], ['kf-ease-spring'], ['kf-ease-bounce'],
+          ],
+        },
+        {
+          title: 'Repeat & Direction',
+          note: 'Sets --kf-iterations / --kf-direction',
+          items: [
+            ['kf-once', '1'], ['kf-repeat-2', '2'], ['kf-repeat-3', '3'], ['kf-repeat-5', '5'],
+            ['kf-infinite', '∞'], ['kf-dir-normal'], ['kf-reverse'], ['kf-alternate'], ['kf-alternate-reverse'],
+          ],
+        },
+        {
+          title: 'Fill, State & Hover',
+          note: 'Playback & distance controls',
+          items: [
+            ['kf-fill-none'], ['kf-forwards'], ['kf-backwards'], ['kf-both'],
+            ['kf-paused'], ['kf-running'], ['kf-hover-pause'], ['kf-hover-play'],
+            ['kf-dist-sm', '16px'], ['kf-dist-md', '32px'], ['kf-dist-lg', '64px'], ['kf-dist-xl', '96px'],
+          ],
+        },
+        {
+          title: 'Helpers & Origins',
+          note: 'From src/_base.css (always included)',
+          items: [
+            ['kf'], ['kf-gpu'], ['kf-3d'], ['kf-keep-motion'],
+            ['kf-origin-center'], ['kf-origin-top'], ['kf-origin-bottom'],
+            ['kf-origin-left'], ['kf-origin-right'], ['kf-origin-top-left'],
+            ['kf-origin-top-right'], ['kf-origin-bottom-left'], ['kf-origin-bottom-right'],
+          ],
+        },
+      ];
+
+      const modGrid = document.getElementById('modGrid');
+      MOD_GROUPS.forEach((g) => {
+        const card = document.createElement('div');
+        card.className = 'cs-mod-card';
+        card.innerHTML = `<h3>${g.title}</h3><p class="cs-mod-note">${g.note}</p><div class="cs-chip-wrap"></div>`;
+        const wrap = card.querySelector('.cs-chip-wrap');
+        g.items.forEach(([cls, meta]) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'cs-chip';
+          btn.innerHTML = meta ? `${cls} <small>${meta}</small>` : cls;
+          btn.addEventListener('click', () => copyText(cls, `Copied ${cls}`));
+          wrap.appendChild(btn);
+        });
+        modGrid.appendChild(card);
+      });
+
+      const data = window.KINEFRAME_MANIFEST;
+      const container = document.getElementById('csClassesContainer');
+      const summary = document.getElementById('csSummary');
+      const searchEl = document.getElementById('csSearch');
+      let filter = 'all';
+      let query = '';
+
+      function renderClasses() {
+        if (!data || !Array.isArray(data.animations)) return;
+        const q = query.trim().toLowerCase();
+        const filtered = data.animations.filter((a) => {
+          if (filter === 'free' && a.plan !== 'free') return false;
+          if (filter === 'pro' && a.plan !== 'pro') return false;
+          if (filter === 'tier-A' && a.tier !== 'A') return false;
+          if (filter === 'tier-B' && a.tier !== 'B') return false;
+          if (q && !a.name.includes(q) && !a.className.includes(q) && !a.categoryLabel.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        summary.textContent = `${filtered.length} of ${data.totalAnimations} classes shown`;
+        container.innerHTML = '';
+
+        const cats = [...data.categories].sort((a, b) => {
+          if (a.plan !== b.plan) return a.plan === 'free' ? -1 : 1;
+          return b.count - a.count;
+        });
+
+        let shownCats = 0;
+        cats.forEach((cat) => {
+          const items = filtered.filter((a) => a.category === cat.id);
+          if (!items.length) return;
+          shownCats++;
+          const isPro = cat.plan === 'pro';
+          const block = document.createElement('div');
+          block.className = 'cs-cat-block';
+          block.innerHTML = `
+            <div class="cs-cat-head">
+              <h3>${cat.label} ${isPro ? `<span class="pro-pill">${LOCK_SVG} Pro</span>` : ''}</h3>
+              <span>${items.length} ${items.length === 1 ? 'class' : 'classes'} · ${isPro ? 'Pro ZIP' : `dist/categories/${cat.id}.min.css`}</span>
+            </div>
+            <div class="cs-class-grid"></div>
+          `;
+          const grid = block.querySelector('.cs-class-grid');
+          items.forEach((a) => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = `cs-chip${isPro ? ' is-pro' : ''}`;
+            btn.innerHTML = isPro
+              ? `${LOCK_SVG} ${a.className} <small>Tier ${a.tier}</small>`
+              : `${a.className} <small>${a.defaults.duration}</small>`;
+            btn.title = isPro ? 'Pro FX — click to view Kineframe Pro' : `Click to copy ${a.className}`;
+            btn.addEventListener('click', () => {
+              if (isPro) {
+                showToast('Pro FX — opening Kineframe Pro');
+                window.open(PRO_URL, '_blank', 'noopener');
+              } else {
+                copyText(a.className, `Copied ${a.className}`);
+              }
+            });
+            grid.appendChild(btn);
+          });
+          container.appendChild(block);
+        });
+
+        if (shownCats === 0) {
+          container.innerHTML = '<p style="color:var(--color-muted);">No classes match your filter.</p>';
+        }
+      }
+
+      document.querySelectorAll('#csFilters .qf-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          filter = btn.dataset.filter;
+          document.querySelectorAll('#csFilters .qf-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderClasses();
+        });
+      });
+
+      searchEl.addEventListener('input', (e) => { query = e.target.value; renderClasses(); });
+      document.addEventListener('keydown', (e) => {
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+        if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+        if (e.key === '/') {
+          e.preventDefault();
+          searchEl.focus();
+        }
+      });
+
+      renderClasses();
+    })();
+  </script>
+</body>
+</html>
