@@ -1,0 +1,559 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Reference documentation for Kineframe: installation, bundle sizes, CSS custom properties, utility classes, browser fallbacks, and accessibility." />
+  <title>Documentation: Kineframe Pure CSS @keyframes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../dist/kineframe.min.css" />
+  <link rel="stylesheet" href="./grid/site.css" />
+</head>
+<body>
+  <header class="grid-nav">
+    <div class="container grid-nav-inner">
+      <a class="wordmark" href="./index.html" aria-label="Kineframe home">
+        <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Kineframe</span>
+      </a>
+      <nav class="grid-nav-links" aria-label="Primary">
+        <a class="nav-link" href="./index.html">Playground</a>
+        <a class="nav-link" href="./index.html#timing">Timing</a>
+        <a class="nav-link" href="./index.html#archive">Catalogue</a>
+        <a class="nav-link active" href="./docs.html">Docs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="docs-hero-field" aria-label="Documentation header">
+      <div class="container">
+        <h1>Documentation</h1>
+        <p>Install, configure, and ship 119 free pure-CSS @keyframes animations (+ 57 Pro FX) with zero runtime JavaScript. More animations coming soon.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="docs-grid">
+        <aside class="docs-toc" aria-label="On this page">
+          <div class="docs-toc-title">On this page</div>
+          <ul class="toc-list" id="tocList">
+            <li><a class="toc-link" href="#installation">Installation</a></li>
+            <li><a class="toc-link" href="#bundles">Bundle sizes</a></li>
+            <li><a class="toc-link" href="#usage">Basic usage</a></li>
+            <li><a class="toc-link" href="#tokens">CSS variables</a></li>
+            <li><a class="toc-link" href="#utilities">Utility classes</a></li>
+            <li><a class="toc-link" href="#categories">Categories (8)</a></li>
+            <li><a class="toc-link" href="#triggers">Replay and scroll</a></li>
+            <li><a class="toc-link" href="#frameworks">Frameworks</a></li>
+            <li><a class="toc-link" href="#compatibility">Browser support</a></li>
+            <li><a class="toc-link" href="#accessibility">Accessibility</a></li>
+            <li><a class="toc-link" href="#performance">Performance</a></li>
+            <li><a class="toc-link" href="#build">Build scripts</a></li>
+            <li><a class="toc-link" href="#faq">FAQ</a></li>
+          </ul>
+        </aside>
+
+        <article class="docs-body">
+          <div class="docs-metrics">
+            <div><div class="docs-metric-num">119</div><div class="docs-metric-label">Free Animations</div></div>
+            <div><div class="docs-metric-num">57</div><div class="docs-metric-label">Pro Animations</div></div>
+            <div><div class="docs-metric-num">4.83 KB</div><div class="docs-metric-label">Minified gzip</div></div>
+            <div><div class="docs-metric-num">223 / 93</div><div class="docs-metric-label">Tier A / Tier B</div></div>
+          </div>
+
+          <section class="doc-section" id="installation">
+            <h2>Installation</h2>
+            <p>Drop in the compiled CSS, import via npm, or include a single standalone category file.</p>
+
+            <div class="tab-strip" role="tablist">
+              <button type="button" class="tab-btn active" data-tab="install-html">HTML drop-in</button>
+              <button type="button" class="tab-btn" data-tab="install-cdn">CDN</button>
+              <button type="button" class="tab-btn" data-tab="install-npm">npm</button>
+              <button type="button" class="tab-btn" data-tab="install-cat">Category</button>
+            </div>
+
+            <div class="tab-panel active" id="install-html">
+              <div class="code-block">
+                <div class="code-head"><span>HTML</span><button type="button" class="code-copy">Copy</button></div>
+                <pre>&lt;link rel="stylesheet" href="./dist/kineframe.min.css" /&gt;</pre>
+              </div>
+            </div>
+            <div class="tab-panel" id="install-cdn">
+              <div class="code-block">
+                <div class="code-head"><span>jsDelivr / unpkg (after publish)</span><button type="button" class="code-copy">Copy</button></div>
+                <pre>&lt;!-- jsDelivr --&gt;
+&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/kineframe@1.5.0/dist/kineframe.min.css" /&gt;
+
+&lt;!-- unpkg --&gt;
+&lt;link rel="stylesheet" href="https://unpkg.com/kineframe@1.5.0/dist/kineframe.min.css" /&gt;</pre>
+              </div>
+            </div>
+            <div class="tab-panel" id="install-npm">
+              <div class="code-block">
+                <div class="code-head"><span>Terminal</span><button type="button" class="code-copy">Copy</button></div>
+                <pre>npm install kineframe</pre>
+              </div>
+              <div class="code-block">
+                <div class="code-head"><span>JS import</span><button type="button" class="code-copy">Copy</button></div>
+                <pre>import 'kineframe';
+import 'kineframe/modern/min';
+import 'kineframe/categories/fades/min';</pre>
+              </div>
+            </div>
+            <div class="tab-panel" id="install-cat">
+              <div class="code-block">
+                <div class="code-head"><span>Standalone category CSS</span><button type="button" class="code-copy">Copy</button></div>
+                <pre>&lt;link rel="stylesheet" href="./dist/categories/fades.min.css" /&gt;
+&lt;link rel="stylesheet" href="./dist/categories/slides.min.css" /&gt;</pre>
+              </div>
+              <div class="doc-callout">Standalone category files include their own <code>@supports</code> fallbacks. Load the full bundle or <code>src/_modifiers.css</code> to use modifier classes like <code>.kf-fast</code>.</div>
+            </div>
+          </section>
+
+          <section class="doc-section" id="bundles">
+            <h2>Bundle sizes</h2>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead>
+                  <tr><th>File</th><th>Prefixed</th><th>Minified</th><th>Raw</th><th>Gzip</th><th>Use case</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><code>dist/kineframe.min.css</code></td><td>Yes</td><td>Yes</td><td class="num">50.10 KB</td><td class="num"><strong>4.83 KB</strong></td><td>Production worldwide</td></tr>
+                  <tr><td><code>dist/kineframe.css</code></td><td>Yes</td><td>No</td><td class="num">60.65 KB</td><td class="num">5.83 KB</td><td>Prefixed inspection</td></tr>
+                  <tr><td><code>dist/kineframe.modern.min.css</code></td><td>No</td><td>Yes</td><td class="num">50.07 KB</td><td class="num"><strong>4.82 KB</strong></td><td>Evergreen-only apps</td></tr>
+                  <tr><td><code>dist/kineframe.modern.css</code></td><td>No</td><td>No</td><td class="num">60.60 KB</td><td class="num">5.82 KB</td><td>Unprefixed source</td></tr>
+                  <tr><td><code>dist/categories/*.min.css</code></td><td>Yes</td><td>Yes</td><td class="num">1 to 12 KB</td><td class="num">0.5 to 2 KB</td><td>Single category pages</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="doc-section" id="usage">
+            <h2>Basic usage</h2>
+            <p>Every animation class runs standalone without a base class. Add modifiers or inline CSS custom properties when overriding timing or travel distance.</p>
+            <div class="inline-demo">
+              <div class="demo-tile kf-float" id="inlineTile"></div>
+              <div style="flex:1;min-width:200px;">
+                <strong>Live sample:</strong> <code>.kf-float</code> running in pure CSS.
+                <div style="font-size:var(--text-xs);color:var(--color-muted);">Press Replay to trigger <code>.kf-elastic-in</code>.</div>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" id="btnInlineReplay">Replay elastic</button>
+            </div>
+            <div class="code-block">
+              <div class="code-head"><span>HTML</span><button type="button" class="code-copy">Copy</button></div>
+              <pre>&lt;h1 class="kf-fade-in-up"&gt;Welcome to Kineframe&lt;/h1&gt;
+
+&lt;button class="kf kf-pulse kf-slow kf-infinite"&gt;Start now&lt;/button&gt;
+
+&lt;div
+  class="kf-slide-in-right"
+  style="--kf-duration: 0.9s; --kf-delay: 0.25s; --kf-distance: 64px;"
+&gt;
+  Custom entrance
+&lt;/div&gt;</pre>
+            </div>
+            <h3>Category notes</h3>
+            <ul>
+              <li><strong>Clip-path reveals (Pro FX):</strong> Work out of the box with self-contained <code>@supports</code> fallbacks to opacity + scale on older engines.</li>
+              <li><strong>Elastic &amp; back (Pro FX):</strong> Curves are baked directly into <code>@keyframes</code> stops so they run without CSS <code>linear()</code> easing.</li>
+              <li><strong>UI states (Pro FX):</strong> Drop directly onto toasts, modals, drawers, badges, buttons, and tooltips.</li>
+              <li><strong>Core transforms:</strong> Uses <code>translate3d()</code>, <code>scale3d()</code>, and <code>rotate()</code> with zero layout thrash.</li>
+            </ul>
+          </section>
+
+          <section class="doc-section" id="tokens">
+            <h2>CSS variables</h2>
+            <p>Duration, delay, easing, and iteration tokens remain unset on <code>:root</code> so each animation keeps its curated default unless overridden.</p>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead><tr><th>Variable</th><th>Default</th><th>Purpose</th></tr></thead>
+                <tbody>
+                  <tr><td><code>--kf-duration</code></td><td>Per animation</td><td>Animation length</td></tr>
+                  <tr><td><code>--kf-delay</code></td><td><code>0s</code></td><td>Start delay</td></tr>
+                  <tr><td><code>--kf-easing</code></td><td>Per animation</td><td>Timing curve</td></tr>
+                  <tr><td><code>--kf-iterations</code></td><td><code>1</code> or <code>infinite</code></td><td>Repeat count</td></tr>
+                  <tr><td><code>--kf-direction</code></td><td><code>normal</code></td><td>Playback direction</td></tr>
+                  <tr><td><code>--kf-fill-mode</code></td><td><code>both</code></td><td>Before and after state</td></tr>
+                  <tr><td><code>--kf-play-state</code></td><td><code>running</code></td><td>Play or pause state</td></tr>
+                  <tr><td><code>--kf-distance</code></td><td><code>32px</code></td><td>Standard slide or fade distance</td></tr>
+                  <tr><td><code>--kf-distance-big</code></td><td><code>120px</code></td><td>Travel distance for big fades</td></tr>
+                  <tr><td><code>--kf-blur</code></td><td><code>12px</code></td><td>Blur radius for filter FX</td></tr>
+                  <tr><td><code>--kf-perspective</code></td><td><code>900px</code></td><td>Depth for <code>.kf-3d</code></td></tr>
+                  <tr><td><code>--kf-accent</code></td><td><code>#1f47c8</code></td><td>Default accent for border FX</td></tr>
+                  <tr><td><code>--kf-glow-color</code></td><td><code>rgba(31, 71, 200, 0.5)</code></td><td>Default glow for pulse FX</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="doc-section" id="utilities">
+            <h2>Utility classes</h2>
+            <p>Modifiers load after animation categories so they override defaults without <code>!important</code>.</p>
+            <label for="utilSearch" class="visually-hidden">Filter utility classes</label>
+            <input class="search-line" id="utilSearch" type="search" placeholder="Filter utilities…" style="font-size:var(--text-md);margin-bottom:var(--space-md);" />
+            <div class="doc-table-wrap">
+              <table class="doc-table" id="utilTable">
+                <thead><tr><th>Group</th><th>Class</th><th>Value or behavior</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="doc-section" id="categories">
+            <h2>Categories (8 in v1.5.0)</h2>
+            <p>Loaded directly from <code>manifest.json</code>. Standalone bundles sit under <code>dist/categories/</code>.</p>
+            <div class="doc-table-wrap">
+              <table class="doc-table" id="catTable">
+                <thead><tr><th>Category</th><th>ID</th><th>Count</th><th>Plan</th><th>Standalone bundle</th></tr></thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="doc-section" id="triggers">
+            <h2>Replay and scroll triggers</h2>
+            <div class="code-block">
+              <div class="code-head"><span>Replay on click</span><button type="button" class="code-copy">Copy</button></div>
+              <pre>function replay(el, className) {
+  el.classList.remove(className);
+  void el.offsetWidth;
+  el.classList.add(className);
+}
+
+replay(document.querySelector('#card'), 'kf-shake-x');</pre>
+            </div>
+            <div class="code-block">
+              <div class="code-head"><span>Scroll reveal with IntersectionObserver</span><button type="button" class="code-copy">Copy</button></div>
+              <pre>const observer = new IntersectionObserver(
+  (entries) =&gt; {
+    entries.forEach((entry) =&gt; {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add(entry.target.dataset.kf);
+      observer.unobserve(entry.target);
+    });
+  },
+  { threshold: 0.15 }
+);
+
+document.querySelectorAll('[data-kf]').forEach((el) =&gt; observer.observe(el));</pre>
+            </div>
+          </section>
+
+          <section class="doc-section" id="frameworks">
+            <h2>Frameworks and platforms</h2>
+            <div class="fw-grid">
+              <div class="fw-item">
+                <h3>React and Next.js</h3>
+                <p>Import once at the root layout. Override tokens with <code>style</code>, and change <code>key</code> to replay.</p>
+                <div class="code-block"><pre>&lt;div
+  className="kf-fade-in-up kf-fast"
+  style={{ '--kf-delay': '0.15s' }}
+/&gt;</pre></div>
+              </div>
+              <div class="fw-item">
+                <h3>Vue 3</h3>
+                <p>Import <code>kineframe</code> inside <code>main.js</code> or a component and bind classes normally.</p>
+                <div class="code-block"><pre>&lt;div class="kf-pop-in kf-ease-spring"&gt;
+  Saved
+&lt;/div&gt;</pre></div>
+              </div>
+              <div class="fw-item">
+                <h3>Tailwind CSS</h3>
+                <p>The <code>kf-</code> prefix avoids conflicts with Tailwind’s <code>animate-*</code> utilities.</p>
+                <div class="code-block"><pre>&lt;div class="rounded-lg p-6 kf-fade-in-up"&gt;
+  Zero conflict
+&lt;/div&gt;</pre></div>
+              </div>
+              <div class="fw-item">
+                <h3>WordPress, Shopify, Webflow</h3>
+                <p>Upload <code>dist/kineframe.min.css</code> to assets or link via CDN, then attach <code>kf-*</code> classes.</p>
+                <div class="code-block"><pre>kf-fade-in-up kf-slow kf-delay-2</pre></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="doc-section" id="compatibility">
+            <h2>Browser support</h2>
+            <div class="code-block">
+              <div class="code-head"><span>.browserslistrc</span><button type="button" class="code-copy">Copy</button></div>
+              <pre>&gt; 0.5%
+last 4 versions
+Firefox ESR
+Safari &gt;= 12
+iOS &gt;= 12
+Android &gt;= 7
+Samsung &gt;= 10
+not dead</pre>
+            </div>
+            <ul>
+              <li><strong>Tier A (223 FX):</strong> Pure <code>transform</code> and <code>opacity</code> for universal compositor performance.</li>
+              <li><strong>Tier B (93 FX):</strong> Autoprefixed (<code>-webkit-clip-path</code>, <code>-webkit-backface-visibility</code>, <code>-webkit-background-clip</code>) with self-contained <code>@supports</code> fallbacks.</li>
+              <li><strong>Excluded non-universal syntax:</strong> No <code>linear()</code> easing, no required <code>@property</code>, no <code>animation-timeline</code>, no <code>offset-path</code>, and no standalone <code>translate</code>, <code>rotate</code>, or <code>scale</code> properties.</li>
+            </ul>
+          </section>
+
+          <section class="doc-section" id="accessibility">
+            <h2>Accessibility</h2>
+            <p>Kineframe collapses animation durations to <code>0.001ms</code> when <code>prefers-reduced-motion: reduce</code> is active so content settles immediately.</p>
+            <div class="code-block">
+              <div class="code-head"><span>Built-in media rule</span><button type="button" class="code-copy">Copy</button></div>
+              <pre>@media (prefers-reduced-motion: reduce) {
+  .kf,
+  [class^="kf-"],
+  [class*=" kf-"] {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .kf-keep-motion {
+    animation-duration: var(--kf-duration, 1.2s) !important;
+    animation-iteration-count: var(--kf-iterations, infinite) !important;
+  }
+}</pre>
+            </div>
+          </section>
+
+          <section class="doc-section" id="performance">
+            <h2>Performance</h2>
+            <ul>
+              <li>Prefer Tier A animations for dense lists and mobile scroll reveals.</li>
+              <li>Use <code>.kf-gpu</code> sparingly instead of placing <code>will-change</code> on many nodes.</li>
+              <li>Keep <code>clip-path</code>, <code>filter</code>, and <code>box-shadow</code> animations on compact containers.</li>
+              <li>Import individual files from <code>dist/categories/</code> when only one or two categories are used.</li>
+            </ul>
+          </section>
+
+          <section class="doc-section" id="build">
+            <h2>Build scripts</h2>
+            <div class="code-block">
+              <div class="code-head"><span>package.json scripts</span><button type="button" class="code-copy">Copy</button></div>
+              <pre>npm install
+npm run build
+npm run check
+npm run verify</pre>
+            </div>
+          </section>
+
+          <section class="doc-section" id="pro-licensing">
+            <h2>Kineframe Free vs. Pro</h2>
+            <p>Kineframe Core (<strong>119 animations</strong> across 5 categories) is MIT-licensed and free in <code>dist/kineframe.min.css</code>. The <strong>57 Pro FX animations</strong> across 3 categories live in a separate private package (<code>kineframe-pro</code>) with animated WebP previews in the playground so zero Pro CSS or <code>@keyframes</code> can be copied from DevTools. More animation packs are added in future updates.</p>
+            <div class="doc-table-wrap">
+              <table class="doc-table">
+                <thead>
+                  <tr><th>Pro ZIP file</th><th>What’s inside</th><th>When to use it</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><code>dist/kineframe-all.min.css</code></td>
+                    <td><strong>Free + Pro + base helpers</strong> (all 176, 6.96 KB gzip)</td>
+                    <td>New project — drop in <strong>1 file</strong> and everything works (easiest).</td>
+                  </tr>
+                  <tr>
+                    <td><code>dist/kineframe-pro.addon.min.css</code></td>
+                    <td><strong>Only the 57 Pro FX</strong> (2.43 KB gzip, no base helpers)</td>
+                    <td>Already loading Free <code>kineframe.min.css</code>? Add this underneath — same result as <code>all.min</code> without duplicating base code.</td>
+                  </tr>
+                  <tr>
+                    <td><code>dist/kineframe-pro.min.css</code></td>
+                    <td><strong>Pro + base helpers</strong> (57 Pro only, no Free, 3.34 KB gzip)</td>
+                    <td>Only want the Pro animations without the basic Free ones.</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="doc-callout">
+              <strong>Pricing:</strong> Free Core (<strong>$0</strong>, MIT, 119 animations) &middot; Kineframe Pro (<strong>$15 one-time</strong>, all-in-one 176-animation kit, unlimited commercial &amp; client projects, 1 year of updates — more animations coming soon).
+              <div style="margin-top:var(--space-sm);">
+                <a class="btn btn--primary btn--sm" href="https://codeblocstudio.gumroad.com/l/kineframe-pro" target="_blank" rel="noopener">Get Kineframe Pro on Gumroad</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="doc-section doc-faq" id="faq">
+            <h2>FAQ</h2>
+            <details open>
+              <summary>Why did <code>.kf-fast</code> not override my animation?</summary>
+              <p>Confirm the full bundle (<code>dist/kineframe.min.css</code>) is loaded. Standalone category files omit <code>_modifiers.css</code> to keep payloads minimal.</p>
+            </details>
+            <details>
+              <summary>Why does an entrance animation run once?</summary>
+              <p>Entrances and exits default to <code>1</code> iteration. Add <code>.kf-infinite</code> or set <code>--kf-iterations: infinite</code> to loop.</p>
+            </details>
+            <details>
+              <summary>Does Kineframe require JavaScript?</summary>
+              <p>No. Every animation is pure CSS <code>@keyframes</code>. JavaScript is only needed for click replays or scroll triggers.</p>
+            </details>
+            <details>
+              <summary>Why do these pages work offline via <code>file://</code>?</summary>
+              <p><code>npm run build</code> emits <code>demo/manifest-data.js</code> alongside <code>manifest.json</code> to avoid browser CORS blocks on local files.</p>
+            </details>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="grid-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <a class="wordmark" href="./index.html" aria-label="Kineframe home">
+            <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Kineframe</span>
+          </a>
+          <p class="footer-note">CSS motion you drop in and ship. 119 free keyframes + 57 Pro FX across 8 categories, with more animations coming in future updates and zero JavaScript required.</p>
+        </div>
+        <div>
+          <div class="footer-title">Library</div>
+          <ul class="footer-list">
+            <li><a href="./index.html">Playground</a></li>
+            <li><a href="./index.html#timing">Timing controls</a></li>
+            <li><a href="./index.html#archive">All animations</a></li>
+            <li><a href="./docs.html">Documentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Resources</div>
+          <ul class="footer-list">
+            <li><a href="../DOCUMENTATION.md">Full guide</a></li>
+            <li><a href="../CHANGELOG.md">Changelog</a></li>
+            <li><a href="../manifest.json">Manifest JSON</a></li>
+            <li><a href="../LICENSE">MIT License</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Kineframe 1.5.0. Built for the web, not a single framework.</span>
+        <span>Open source under MIT.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+  <script src="./manifest-data.js"></script>
+  <script>
+    (function () {
+      const toast = document.getElementById('toast');
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove('show'), 1400);
+      }
+      function copyText(text, label) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => {});
+        }
+      }
+
+      document.querySelectorAll('.tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-tab');
+          document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+          document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+          btn.classList.add('active');
+          document.getElementById(target).classList.add('active');
+        });
+      });
+
+      document.querySelectorAll('.code-copy').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pre = btn.closest('.code-block').querySelector('pre');
+          copyText(pre.textContent, 'Copied snippet');
+        });
+      });
+
+      const inlineTile = document.getElementById('inlineTile');
+      document.getElementById('btnInlineReplay').addEventListener('click', () => {
+        inlineTile.className = 'demo-tile';
+        void inlineTile.offsetWidth;
+        inlineTile.className = 'demo-tile kf-elastic-in';
+      });
+
+      const utilities = [
+        ['Speed', '.kf-instant', '--kf-duration: 0.15s'],
+        ['Speed', '.kf-faster', '--kf-duration: 0.3s'],
+        ['Speed', '.kf-fast', '--kf-duration: 0.45s'],
+        ['Speed', '.kf-normal', '--kf-duration: 0.7s'],
+        ['Speed', '.kf-slow', '--kf-duration: 1.2s'],
+        ['Speed', '.kf-slower', '--kf-duration: 2s'],
+        ['Speed', '.kf-ultra-slow', '--kf-duration: 3.5s'],
+        ['Delay', '.kf-delay-0 to .kf-delay-10', '0s to 1.0s (0.1s steps)'],
+        ['Delay', '.kf-delay-15 / -20 / -30', '1.5s / 2s / 3s'],
+        ['Easing', '.kf-ease-linear', 'linear'],
+        ['Easing', '.kf-ease-in', 'cubic-bezier(0.55, 0, 1, 0.45)'],
+        ['Easing', '.kf-ease-out', 'cubic-bezier(0.16, 1, 0.3, 1)'],
+        ['Easing', '.kf-ease-in-out', 'cubic-bezier(0.65, 0, 0.35, 1)'],
+        ['Easing', '.kf-ease-smooth', 'cubic-bezier(0.22, 1, 0.36, 1)'],
+        ['Easing', '.kf-ease-snappy', 'cubic-bezier(0.2, 0.9, 0.3, 1.15)'],
+        ['Easing', '.kf-ease-spring', 'cubic-bezier(0.34, 1.56, 0.64, 1)'],
+        ['Easing', '.kf-ease-bounce', 'cubic-bezier(0.28, 1.4, 0.42, 0.95)'],
+        ['Repeat', '.kf-once / .kf-repeat-2 / -3 / -5 / .kf-infinite', 'Iteration count'],
+        ['Direction', '.kf-dir-normal / .kf-reverse / .kf-alternate / .kf-alternate-reverse', 'Playback direction'],
+        ['Fill mode', '.kf-fill-none / .kf-forwards / .kf-backwards / .kf-both', 'Before and after state'],
+        ['Play state', '.kf-paused / .kf-running', 'Play or pause animation'],
+        ['Hover', '.kf-hover-pause', 'Pause animation on hover'],
+        ['Hover', '.kf-hover-play', 'Start paused, play on hover'],
+        ['Distance', '.kf-dist-sm / -md / -lg / -xl', '16px / 32px / 64px / 96px'],
+        ['Base', '.kf', 'Optional fill-mode and play-state grouping'],
+        ['Performance', '.kf-gpu', 'Opt-in backface-visibility and will-change'],
+        ['3D stage', '.kf-3d', 'perspective and preserve-3d for parent'],
+        ['Accessibility', '.kf-keep-motion', 'Keep motion under prefers-reduced-motion'],
+        ['Origin', '.kf-origin-center / top / bottom / left / right', 'Transform origin helpers'],
+        ['Origin', '.kf-origin-top-left / top-right / bottom-left / bottom-right', 'Corner transform origins'],
+      ];
+
+      const utilBody = document.querySelector('#utilTable tbody');
+      function renderUtils(filter) {
+        const q = (filter || '').trim().toLowerCase();
+        utilBody.innerHTML = '';
+        utilities
+          .filter(([g, c, v]) => !q || g.toLowerCase().includes(q) || c.toLowerCase().includes(q) || v.toLowerCase().includes(q))
+          .forEach(([g, c, v]) => {
+            const tr = document.createElement('tr');
+            tr.innerHTML = `<td><strong>${g}</strong></td><td><code>${c}</code></td><td>${v}</td>`;
+            utilBody.appendChild(tr);
+          });
+      }
+      renderUtils('');
+      document.getElementById('utilSearch').addEventListener('input', (e) => renderUtils(e.target.value));
+
+      const data = window.KINEFRAME_MANIFEST;
+      const catBody = document.querySelector('#catTable tbody');
+      if (data && Array.isArray(data.categories)) {
+        [...data.categories].sort((a, b) => b.count - a.count).forEach((c) => {
+          const isPro = c.plan !== 'free';
+          const tr = document.createElement('tr');
+          tr.innerHTML = `
+            <td><strong>${c.label}</strong></td>
+            <td><code>${c.id}</code></td>
+            <td class="num">${c.count}</td>
+            <td>${isPro ? '<span class="pro-pill">Pro Locked</span>' : 'Free'}</td>
+            <td>${isPro ? 'Private <code>kineframe-pro</code> package' : `<code>dist/categories/${c.id}.min.css</code>`}</td>
+          `;
+          catBody.appendChild(tr);
+        });
+      }
+
+      const tocLinks = Array.from(document.querySelectorAll('.toc-link'));
+      const sections = tocLinks.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+      const obs = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            tocLinks.forEach((l) => l.classList.toggle('active', l.getAttribute('href') === `#${entry.target.id}`));
+          });
+        },
+        { rootMargin: '-20% 0px -65% 0px' }
+      );
+      sections.forEach((s) => obs.observe(s));
+    })();
+  </script>
+</body>
+</html>

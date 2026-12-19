@@ -1,0 +1,1153 @@
+{
+  "categories": [
+    {
+      "id": "clip-reveals",
+      "label": "Clip-Path Reveals",
+      "count": 22,
+      "plan": "pro"
+    },
+    {
+      "id": "elastic-back",
+      "label": "Elastic & Back",
+      "count": 18,
+      "plan": "pro"
+    },
+    {
+      "id": "ui-states",
+      "label": "UI & Component States",
+      "count": 17,
+      "plan": "pro"
+    }
+  ],
+  "animations": [
+    {
+      "name": "wipe-in-right",
+      "className": "kf-wipe-in-right",
+      "keyframes": "kf-wipe-in-right",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-in-left",
+      "className": "kf-wipe-in-left",
+      "keyframes": "kf-wipe-in-left",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-in-down",
+      "className": "kf-wipe-in-down",
+      "keyframes": "kf-wipe-in-down",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-in-up",
+      "className": "kf-wipe-in-up",
+      "keyframes": "kf-wipe-in-up",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-right",
+      "className": "kf-wipe-out-right",
+      "keyframes": "kf-wipe-out-right",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-left",
+      "className": "kf-wipe-out-left",
+      "keyframes": "kf-wipe-out-left",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-up",
+      "className": "kf-wipe-out-up",
+      "keyframes": "kf-wipe-out-up",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-down",
+      "className": "kf-wipe-out-down",
+      "keyframes": "kf-wipe-out-down",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "iris-open",
+      "className": "kf-iris-open",
+      "keyframes": "kf-iris-open",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "iris-close",
+      "className": "kf-iris-close",
+      "keyframes": "kf-iris-close",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diamond-in",
+      "className": "kf-diamond-in",
+      "keyframes": "kf-diamond-in",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diamond-out",
+      "className": "kf-diamond-out",
+      "keyframes": "kf-diamond-out",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diagonal-slice-in",
+      "className": "kf-diagonal-slice-in",
+      "keyframes": "kf-diagonal-slice-in",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.85s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diagonal-slice-out",
+      "className": "kf-diagonal-slice-out",
+      "keyframes": "kf-diagonal-slice-out",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-split-x",
+      "className": "kf-curtain-split-x",
+      "keyframes": "kf-curtain-split-x",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-split-y",
+      "className": "kf-curtain-split-y",
+      "keyframes": "kf-curtain-split-y",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-close-x",
+      "className": "kf-curtain-close-x",
+      "keyframes": "kf-curtain-close-x",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-close-y",
+      "className": "kf-curtain-close-y",
+      "keyframes": "kf-curtain-close-y",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "shutter-in",
+      "className": "kf-shutter-in",
+      "keyframes": "kf-shutter-in",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "spotlight-reveal",
+      "className": "kf-spotlight-reveal",
+      "keyframes": "kf-spotlight-reveal",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "1s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "inset-expand",
+      "className": "kf-inset-expand",
+      "keyframes": "kf-inset-expand",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "corner-unfold",
+      "className": "kf-corner-unfold",
+      "keyframes": "kf-corner-unfold",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-up",
+      "className": "kf-back-in-up",
+      "keyframes": "kf-back-in-up",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-down",
+      "className": "kf-back-in-down",
+      "keyframes": "kf-back-in-down",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-left",
+      "className": "kf-back-in-left",
+      "keyframes": "kf-back-in-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-right",
+      "className": "kf-back-in-right",
+      "keyframes": "kf-back-in-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-up",
+      "className": "kf-back-out-up",
+      "keyframes": "kf-back-out-up",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-down",
+      "className": "kf-back-out-down",
+      "keyframes": "kf-back-out-down",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-left",
+      "className": "kf-back-out-left",
+      "keyframes": "kf-back-out-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-right",
+      "className": "kf-back-out-right",
+      "keyframes": "kf-back-out-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-in",
+      "className": "kf-elastic-in",
+      "keyframes": "kf-elastic-in",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.95s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-out",
+      "className": "kf-elastic-out",
+      "keyframes": "kf-elastic-out",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.85s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-in-x",
+      "className": "kf-elastic-in-x",
+      "keyframes": "kf-elastic-in-x",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-in-y",
+      "className": "kf-elastic-in-y",
+      "keyframes": "kf-elastic-in-y",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-in-right",
+      "className": "kf-light-speed-in-right",
+      "keyframes": "kf-light-speed-in-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-in-left",
+      "className": "kf-light-speed-in-left",
+      "keyframes": "kf-light-speed-in-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-out-right",
+      "className": "kf-light-speed-out-right",
+      "keyframes": "kf-light-speed-out-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-out-left",
+      "className": "kf-light-speed-out-left",
+      "keyframes": "kf-light-speed-out-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "snap-in",
+      "className": "kf-snap-in",
+      "keyframes": "kf-snap-in",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "cubic-bezier(0.2, 0.9, 0.3, 1.15",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "snap-out",
+      "className": "kf-snap-out",
+      "keyframes": "kf-snap-out",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.35s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "error-shake",
+      "className": "kf-error-shake",
+      "keyframes": "kf-error-shake",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.5s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "check-pop",
+      "className": "kf-check-pop",
+      "keyframes": "kf-check-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "badge-pop",
+      "className": "kf-badge-pop",
+      "keyframes": "kf-badge-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "badge-ping",
+      "className": "kf-badge-ping",
+      "keyframes": "kf-badge-ping",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.8s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "toast-in-up",
+      "className": "kf-toast-in-up",
+      "keyframes": "kf-toast-in-up",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.35s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "toast-in-right",
+      "className": "kf-toast-in-right",
+      "keyframes": "kf-toast-in-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "toast-out-right",
+      "className": "kf-toast-out-right",
+      "keyframes": "kf-toast-out-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.3s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "modal-pop",
+      "className": "kf-modal-pop",
+      "keyframes": "kf-modal-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.32s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "modal-drop",
+      "className": "kf-modal-drop",
+      "keyframes": "kf-modal-drop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "drawer-in-left",
+      "className": "kf-drawer-in-left",
+      "keyframes": "kf-drawer-in-left",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "drawer-in-right",
+      "className": "kf-drawer-in-right",
+      "keyframes": "kf-drawer-in-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "tooltip-pop",
+      "className": "kf-tooltip-pop",
+      "keyframes": "kf-tooltip-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.22s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "fab-spin",
+      "className": "kf-fab-spin",
+      "keyframes": "kf-fab-spin",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.42s",
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "button-press",
+      "className": "kf-button-press",
+      "keyframes": "kf-button-press",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.28s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "card-lift",
+      "className": "kf-card-lift",
+      "keyframes": "kf-card-lift",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "shadow paint"
+      ],
+      "defaults": {
+        "duration": "1.6s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "swipe-out-left",
+      "className": "kf-swipe-out-left",
+      "keyframes": "kf-swipe-out-left",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "swipe-out-right",
+      "className": "kf-swipe-out-right",
+      "keyframes": "kf-swipe-out-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    }
+  ]
+}

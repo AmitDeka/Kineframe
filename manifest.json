@@ -1,0 +1,3461 @@
+{
+  "name": "kineframe",
+  "version": "1.5.0",
+  "prefix": "kf-",
+  "totalAnimations": 176,
+  "freeAnimations": 119,
+  "proAnimations": 57,
+  "totalCategories": 8,
+  "browserslist": [
+    "> 0.5%",
+    "last 4 versions",
+    "Firefox ESR",
+    "Safari >= 12",
+    "iOS >= 12",
+    "Android >= 7",
+    "Samsung >= 10",
+    "not dead"
+  ],
+  "categories": [
+    {
+      "id": "attention",
+      "label": "Attention Seekers",
+      "count": 30,
+      "plan": "free"
+    },
+    {
+      "id": "clip-reveals",
+      "label": "Clip-Path Reveals",
+      "count": 22,
+      "plan": "pro"
+    },
+    {
+      "id": "elastic-back",
+      "label": "Elastic & Back",
+      "count": 18,
+      "plan": "pro"
+    },
+    {
+      "id": "fades",
+      "label": "Fades",
+      "count": 24,
+      "plan": "free"
+    },
+    {
+      "id": "rotations",
+      "label": "Rotations & Rolls",
+      "count": 21,
+      "plan": "free"
+    },
+    {
+      "id": "slides",
+      "label": "Slides",
+      "count": 20,
+      "plan": "free"
+    },
+    {
+      "id": "ui-states",
+      "label": "UI & Component States",
+      "count": 17,
+      "plan": "pro"
+    },
+    {
+      "id": "zooms",
+      "label": "Zooms & Scales",
+      "count": 24,
+      "plan": "free"
+    }
+  ],
+  "animations": [
+    {
+      "name": "pulse",
+      "className": "kf-pulse",
+      "keyframes": "kf-pulse",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.2s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-pulse {\n  0%, 100% { transform: scale3d(1, 1, 1); }\n  50% { transform: scale3d(1.06, 1.06, 1); }\n}\n.kf-pulse {\n  animation: kf-pulse var(--kf-duration, 1.2s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "pulse-soft",
+      "className": "kf-pulse-soft",
+      "keyframes": "kf-pulse-soft",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.8s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-pulse-soft {\n  0%, 100% { transform: scale3d(1, 1, 1); opacity: 1; }\n  50% { transform: scale3d(1.03, 1.03, 1); opacity: 0.82; }\n}\n.kf-pulse-soft {\n  animation: kf-pulse-soft var(--kf-duration, 1.8s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "pulse-strong",
+      "className": "kf-pulse-strong",
+      "keyframes": "kf-pulse-strong",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-pulse-strong {\n  0%, 100% { transform: scale3d(1, 1, 1); }\n  50% { transform: scale3d(1.16, 1.16, 1); }\n}\n.kf-pulse-strong {\n  animation: kf-pulse-strong var(--kf-duration, 0.9s) var(--kf-easing, cubic-bezier(0.34, 1.56, 0.64, 1)) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "heartbeat",
+      "className": "kf-heartbeat",
+      "keyframes": "kf-heartbeat",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.3s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-heartbeat {\n  0%, 28%, 70%, 100% { transform: scale3d(1, 1, 1); }\n  14%, 42% { transform: scale3d(1.22, 1.22, 1); }\n}\n.kf-heartbeat {\n  animation: kf-heartbeat var(--kf-duration, 1.3s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "double-beat",
+      "className": "kf-double-beat",
+      "keyframes": "kf-double-beat",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.4s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-double-beat {\n  0%, 100% { transform: scale3d(1, 1, 1); }\n  12% { transform: scale3d(1.14, 1.14, 1); }\n  22% { transform: scale3d(0.98, 0.98, 1); }\n  34% { transform: scale3d(1.22, 1.22, 1); }\n  50% { transform: scale3d(1, 1, 1); }\n}\n.kf-double-beat {\n  animation: kf-double-beat var(--kf-duration, 1.4s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "bounce",
+      "className": "kf-bounce",
+      "keyframes": "kf-bounce",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1s",
+        "easing": "ease",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-bounce {\n  0%, 20%, 53%, 100% { animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1); transform: translate3d(0, 0, 0); }\n  40%, 43% { animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06); transform: translate3d(0, -26px, 0) scale3d(0.98, 1.06, 1); }\n  70% { animation-timing-function: cubic-bezier(0.755, 0.05, 0.855, 0.06); transform: translate3d(0, -13px, 0) scale3d(0.99, 1.03, 1); }\n  80% { animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1); transform: translate3d(0, 0, 0) scale3d(1.04, 0.95, 1); }\n  90% { transform: translate3d(0, -4px, 0) scale3d(1, 1.01, 1); }\n}\n.kf-bounce {\n  transform-origin: center bottom;\n  animation: kf-bounce var(--kf-duration, 1s) var(--kf-easing, ease) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "flash",
+      "className": "kf-flash",
+      "keyframes": "kf-flash",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-flash {\n  0%, 50%, 100% { opacity: 1; }\n  25%, 75% { opacity: 0.15; }\n}\n.kf-flash {\n  animation: kf-flash var(--kf-duration, 0.9s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rubber-band",
+      "className": "kf-rubber-band",
+      "keyframes": "kf-rubber-band",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rubber-band {\n  0%, 100% { transform: scale3d(1, 1, 1); }\n  30% { transform: scale3d(1.25, 0.75, 1); }\n  40% { transform: scale3d(0.75, 1.25, 1); }\n  50% { transform: scale3d(1.15, 0.85, 1); }\n  65% { transform: scale3d(0.95, 1.05, 1); }\n  75% { transform: scale3d(1.05, 0.95, 1); }\n}\n.kf-rubber-band {\n  animation: kf-rubber-band var(--kf-duration, 0.9s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "shake-x",
+      "className": "kf-shake-x",
+      "keyframes": "kf-shake-x",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-shake-x {\n  0%, 100% { transform: translate3d(0, 0, 0); }\n  10%, 30%, 50%, 70%, 90% { transform: translate3d(-10px, 0, 0); }\n  20%, 40%, 60%, 80% { transform: translate3d(10px, 0, 0); }\n}\n.kf-shake-x {\n  animation: kf-shake-x var(--kf-duration, 0.75s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "shake-y",
+      "className": "kf-shake-y",
+      "keyframes": "kf-shake-y",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-shake-y {\n  0%, 100% { transform: translate3d(0, 0, 0); }\n  10%, 30%, 50%, 70%, 90% { transform: translate3d(0, -10px, 0); }\n  20%, 40%, 60%, 80% { transform: translate3d(0, 10px, 0); }\n}\n.kf-shake-y {\n  animation: kf-shake-y var(--kf-duration, 0.75s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "head-shake",
+      "className": "kf-head-shake",
+      "keyframes": "kf-head-shake",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-head-shake {\n  0%, 50%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }\n  6.5% { transform: translate3d(-6px, 0, 0) rotate(-7deg); }\n  18.5% { transform: translate3d(5px, 0, 0) rotate(5deg); }\n  31.5% { transform: translate3d(-3px, 0, 0) rotate(-3deg); }\n  43.5% { transform: translate3d(2px, 0, 0) rotate(2deg); }\n}\n.kf-head-shake {\n  animation: kf-head-shake var(--kf-duration, 0.9s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "swing",
+      "className": "kf-swing",
+      "keyframes": "kf-swing",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.95s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-swing {\n  20% { transform: rotate(15deg); }\n  40% { transform: rotate(-10deg); }\n  60% { transform: rotate(6deg); }\n  80% { transform: rotate(-4deg); }\n  100% { transform: rotate(0deg); }\n}\n.kf-swing {\n  transform-origin: top center;\n  animation: kf-swing var(--kf-duration, 0.95s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "tada",
+      "className": "kf-tada",
+      "keyframes": "kf-tada",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-tada {\n  0%, 100% { transform: scale3d(1, 1, 1) rotate(0deg); }\n  10%, 20% { transform: scale3d(0.9, 0.9, 1) rotate(-4deg); }\n  30%, 50%, 70%, 90% { transform: scale3d(1.1, 1.1, 1) rotate(4deg); }\n  40%, 60%, 80% { transform: scale3d(1.1, 1.1, 1) rotate(-4deg); }\n}\n.kf-tada {\n  animation: kf-tada var(--kf-duration, 1s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "wobble",
+      "className": "kf-wobble",
+      "keyframes": "kf-wobble",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.95s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-wobble {\n  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }\n  15% { transform: translate3d(-18%, 0, 0) rotate(-5deg); }\n  30% { transform: translate3d(14%, 0, 0) rotate(3deg); }\n  45% { transform: translate3d(-10%, 0, 0) rotate(-3deg); }\n  60% { transform: translate3d(7%, 0, 0) rotate(2deg); }\n  75% { transform: translate3d(-3%, 0, 0) rotate(-1deg); }\n}\n.kf-wobble {\n  animation: kf-wobble var(--kf-duration, 0.95s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "jello",
+      "className": "kf-jello",
+      "keyframes": "kf-jello",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.95s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-jello {\n  0%, 11.1%, 100% { transform: skewX(0deg) skewY(0deg); }\n  22.2% { transform: skewX(-12.5deg) skewY(-12.5deg); }\n  33.3% { transform: skewX(6.25deg) skewY(6.25deg); }\n  44.4% { transform: skewX(-3.125deg) skewY(-3.125deg); }\n  55.5% { transform: skewX(1.5625deg) skewY(1.5625deg); }\n  66.6% { transform: skewX(-0.78deg) skewY(-0.78deg); }\n  77.7% { transform: skewX(0.39deg) skewY(0.39deg); }\n  88.8% { transform: skewX(-0.2deg) skewY(-0.2deg); }\n}\n.kf-jello {\n  transform-origin: center;\n  animation: kf-jello var(--kf-duration, 0.95s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "ping",
+      "className": "kf-ping",
+      "keyframes": "kf-ping",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.2s",
+        "easing": "cubic-bezier(0, 0, 0.2, 1",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-ping {\n  0% { transform: scale3d(1, 1, 1); opacity: 0.9; }\n  75%, 100% { transform: scale3d(1.85, 1.85, 1); opacity: 0; }\n}\n.kf-ping {\n  animation: kf-ping var(--kf-duration, 1.2s) var(--kf-easing, cubic-bezier(0, 0, 0.2, 1)) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "breathe",
+      "className": "kf-breathe",
+      "keyframes": "kf-breathe",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "3.2s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-breathe {\n  0%, 100% { transform: scale3d(1, 1, 1); opacity: 0.95; }\n  50% { transform: scale3d(1.08, 1.08, 1); opacity: 0.72; }\n}\n.kf-breathe {\n  animation: kf-breathe var(--kf-duration, 3.2s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "vibrate",
+      "className": "kf-vibrate",
+      "keyframes": "kf-vibrate",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.3s",
+        "easing": "linear",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-vibrate {\n  0%, 100% { transform: translate3d(0, 0, 0); }\n  20% { transform: translate3d(-2px, 2px, 0); }\n  40% { transform: translate3d(-2px, -2px, 0); }\n  60% { transform: translate3d(2px, 2px, 0); }\n  80% { transform: translate3d(2px, -2px, 0); }\n}\n.kf-vibrate {\n  animation: kf-vibrate var(--kf-duration, 0.3s) var(--kf-easing, linear) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "wiggle",
+      "className": "kf-wiggle",
+      "keyframes": "kf-wiggle",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-wiggle {\n  0%, 100% { transform: rotate(0deg); }\n  25% { transform: rotate(-6deg); }\n  50% { transform: rotate(6deg); }\n  75% { transform: rotate(-3deg); }\n}\n.kf-wiggle {\n  animation: kf-wiggle var(--kf-duration, 0.6s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "float",
+      "className": "kf-float",
+      "keyframes": "kf-float",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "2.8s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-float {\n  0%, 100% { transform: translate3d(0, 0, 0); }\n  50% { transform: translate3d(0, -12px, 0); }\n}\n.kf-float {\n  animation: kf-float var(--kf-duration, 2.8s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "float-diagonal",
+      "className": "kf-float-diagonal",
+      "keyframes": "kf-float-diagonal",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "3.2s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-float-diagonal {\n  0%, 100% { transform: translate3d(0, 0, 0); }\n  50% { transform: translate3d(8px, -10px, 0); }\n}\n.kf-float-diagonal {\n  animation: kf-float-diagonal var(--kf-duration, 3.2s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "bob",
+      "className": "kf-bob",
+      "keyframes": "kf-bob",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.4s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-bob {\n  0%, 100% { transform: translate3d(0, 0, 0); }\n  50% { transform: translate3d(0, -6px, 0); }\n}\n.kf-bob {\n  animation: kf-bob var(--kf-duration, 1.4s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "shiver",
+      "className": "kf-shiver",
+      "keyframes": "kf-shiver",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "linear",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-shiver {\n  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }\n  12% { transform: translate3d(-1.5px, 0, 0) rotate(-1deg); }\n  24% { transform: translate3d(1.5px, 0, 0) rotate(1deg); }\n  36% { transform: translate3d(-2px, 0, 0) rotate(-1.5deg); }\n  48% { transform: translate3d(2px, 0, 0) rotate(1.5deg); }\n  60% { transform: translate3d(-1px, 0, 0) rotate(-0.5deg); }\n  72% { transform: translate3d(1px, 0, 0) rotate(0.5deg); }\n}\n.kf-shiver {\n  animation: kf-shiver var(--kf-duration, 0.45s) var(--kf-easing, linear) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "twitch",
+      "className": "kf-twitch",
+      "keyframes": "kf-twitch",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "2.2s",
+        "easing": "ease-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-twitch {\n  0%, 70%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }\n  74% { transform: translate3d(3px, -2px, 0) rotate(2deg); }\n  78% { transform: translate3d(-3px, 1px, 0) rotate(-2deg); }\n  82% { transform: translate3d(2px, 1px, 0) rotate(1deg); }\n  86% { transform: translate3d(-1px, 0, 0) rotate(0deg); }\n}\n.kf-twitch {\n  animation: kf-twitch var(--kf-duration, 2.2s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "throb",
+      "className": "kf-throb",
+      "keyframes": "kf-throb",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.1s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-throb {\n  0%, 100% { transform: scale3d(1, 1, 1); opacity: 1; }\n  40% { transform: scale3d(0.92, 0.92, 1); opacity: 0.78; }\n  65% { transform: scale3d(1.1, 1.1, 1); opacity: 1; }\n}\n.kf-throb {\n  animation: kf-throb var(--kf-duration, 1.1s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "nod",
+      "className": "kf-nod",
+      "keyframes": "kf-nod",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-nod {\n  0%, 100% { transform: translate3d(0, 0, 0) scale3d(1, 1, 1); }\n  20% { transform: translate3d(0, 8px, 0) scale3d(1.03, 0.96, 1); }\n  40% { transform: translate3d(0, -3px, 0) scale3d(0.99, 1.02, 1); }\n  60% { transform: translate3d(0, 5px, 0) scale3d(1.01, 0.98, 1); }\n  80% { transform: translate3d(0, -1px, 0) scale3d(1, 1, 1); }\n}\n.kf-nod {\n  animation: kf-nod var(--kf-duration, 0.9s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "recoil",
+      "className": "kf-recoil",
+      "keyframes": "kf-recoil",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-recoil {\n  0%, 100% { transform: translate3d(0, 0, 0) scale3d(1, 1, 1); }\n  18% { transform: translate3d(-12px, 0, 0) scale3d(0.92, 1.04, 1); }\n  48% { transform: translate3d(5px, 0, 0) scale3d(1.04, 0.98, 1); }\n  75% { transform: translate3d(-2px, 0, 0) scale3d(0.99, 1, 1); }\n}\n.kf-recoil {\n  animation: kf-recoil var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "blink",
+      "className": "kf-blink",
+      "keyframes": "kf-blink",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1s",
+        "easing": "step-end",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-blink {\n  0%, 49%, 100% { opacity: 1; }\n  50%, 99% { opacity: 0; }\n}\n.kf-blink {\n  animation: kf-blink var(--kf-duration, 1s) var(--kf-easing, step-end) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "tilt",
+      "className": "kf-tilt",
+      "keyframes": "kf-tilt",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.6s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-tilt {\n  0%, 100% { transform: rotate(0deg); }\n  25% { transform: rotate(7deg); }\n  75% { transform: rotate(-7deg); }\n}\n.kf-tilt {\n  animation: kf-tilt var(--kf-duration, 1.6s) var(--kf-easing, ease-in-out) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "buzz",
+      "className": "kf-buzz",
+      "keyframes": "kf-buzz",
+      "category": "attention",
+      "categoryLabel": "Attention Seekers",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "linear",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-buzz {\n  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }\n  10% { transform: translate3d(3px, 0, 0) rotate(1deg); }\n  20% { transform: translate3d(-3px, 0, 0) rotate(-1deg); }\n  30% { transform: translate3d(3px, 0, 0) rotate(1deg); }\n  40% { transform: translate3d(-3px, 0, 0) rotate(-1deg); }\n  50% { transform: translate3d(2px, 0, 0) rotate(0.5deg); }\n  60% { transform: translate3d(-2px, 0, 0) rotate(-0.5deg); }\n  70% { transform: translate3d(1px, 0, 0) rotate(0.25deg); }\n  80% { transform: translate3d(-1px, 0, 0) rotate(-0.25deg); }\n}\n.kf-buzz {\n  animation: kf-buzz var(--kf-duration, 0.7s) var(--kf-easing, linear) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in",
+      "className": "kf-fade-in",
+      "keyframes": "kf-fade-in",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in {\n  from { opacity: 0; }\n  to { opacity: 1; }\n}\n.kf-fade-in {\n  animation: kf-fade-in var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out",
+      "className": "kf-fade-out",
+      "keyframes": "kf-fade-out",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out {\n  from { opacity: 1; }\n  to { opacity: 0; }\n}\n.kf-fade-out {\n  animation: kf-fade-out var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-up",
+      "className": "kf-fade-in-up",
+      "keyframes": "kf-fade-in-up",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-up {\n  from { opacity: 0; transform: translate3d(0, var(--kf-distance, 32px), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-up {\n  animation: kf-fade-in-up var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-down",
+      "className": "kf-fade-in-down",
+      "keyframes": "kf-fade-in-down",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-down {\n  from { opacity: 0; transform: translate3d(0, calc(var(--kf-distance, 32px) * -1), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-down {\n  animation: kf-fade-in-down var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-left",
+      "className": "kf-fade-in-left",
+      "keyframes": "kf-fade-in-left",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-left {\n  from { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), 0, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-left {\n  animation: kf-fade-in-left var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-right",
+      "className": "kf-fade-in-right",
+      "keyframes": "kf-fade-in-right",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-right {\n  from { opacity: 0; transform: translate3d(var(--kf-distance, 32px), 0, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-right {\n  animation: kf-fade-in-right var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-up-left",
+      "className": "kf-fade-in-up-left",
+      "keyframes": "kf-fade-in-up-left",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-up-left {\n  from { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), var(--kf-distance, 32px), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-up-left {\n  animation: kf-fade-in-up-left var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-up-right",
+      "className": "kf-fade-in-up-right",
+      "keyframes": "kf-fade-in-up-right",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-up-right {\n  from { opacity: 0; transform: translate3d(var(--kf-distance, 32px), var(--kf-distance, 32px), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-up-right {\n  animation: kf-fade-in-up-right var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-down-left",
+      "className": "kf-fade-in-down-left",
+      "keyframes": "kf-fade-in-down-left",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-down-left {\n  from { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), calc(var(--kf-distance, 32px) * -1), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-down-left {\n  animation: kf-fade-in-down-left var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-down-right",
+      "className": "kf-fade-in-down-right",
+      "keyframes": "kf-fade-in-down-right",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-down-right {\n  from { opacity: 0; transform: translate3d(var(--kf-distance, 32px), calc(var(--kf-distance, 32px) * -1), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-down-right {\n  animation: kf-fade-in-down-right var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-up",
+      "className": "kf-fade-out-up",
+      "keyframes": "kf-fade-out-up",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-up {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(0, calc(var(--kf-distance, 32px) * -1), 0); }\n}\n.kf-fade-out-up {\n  animation: kf-fade-out-up var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-down",
+      "className": "kf-fade-out-down",
+      "keyframes": "kf-fade-out-down",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-down {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(0, var(--kf-distance, 32px), 0); }\n}\n.kf-fade-out-down {\n  animation: kf-fade-out-down var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-left",
+      "className": "kf-fade-out-left",
+      "keyframes": "kf-fade-out-left",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-left {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), 0, 0); }\n}\n.kf-fade-out-left {\n  animation: kf-fade-out-left var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-right",
+      "className": "kf-fade-out-right",
+      "keyframes": "kf-fade-out-right",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-right {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(var(--kf-distance, 32px), 0, 0); }\n}\n.kf-fade-out-right {\n  animation: kf-fade-out-right var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-up-left",
+      "className": "kf-fade-out-up-left",
+      "keyframes": "kf-fade-out-up-left",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-up-left {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), calc(var(--kf-distance, 32px) * -1), 0); }\n}\n.kf-fade-out-up-left {\n  animation: kf-fade-out-up-left var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-up-right",
+      "className": "kf-fade-out-up-right",
+      "keyframes": "kf-fade-out-up-right",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-up-right {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(var(--kf-distance, 32px), calc(var(--kf-distance, 32px) * -1), 0); }\n}\n.kf-fade-out-up-right {\n  animation: kf-fade-out-up-right var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-down-left",
+      "className": "kf-fade-out-down-left",
+      "keyframes": "kf-fade-out-down-left",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-down-left {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(calc(var(--kf-distance, 32px) * -1), var(--kf-distance, 32px), 0); }\n}\n.kf-fade-out-down-left {\n  animation: kf-fade-out-down-left var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-out-down-right",
+      "className": "kf-fade-out-down-right",
+      "keyframes": "kf-fade-out-down-right",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-out-down-right {\n  from { opacity: 1; transform: translate3d(0, 0, 0); }\n  to { opacity: 0; transform: translate3d(var(--kf-distance, 32px), var(--kf-distance, 32px), 0); }\n}\n.kf-fade-out-down-right {\n  animation: kf-fade-out-down-right var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-up-big",
+      "className": "kf-fade-in-up-big",
+      "keyframes": "kf-fade-in-up-big",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-up-big {\n  from { opacity: 0; transform: translate3d(0, var(--kf-distance-big, 120px), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-up-big {\n  animation: kf-fade-in-up-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-down-big",
+      "className": "kf-fade-in-down-big",
+      "keyframes": "kf-fade-in-down-big",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-down-big {\n  from { opacity: 0; transform: translate3d(0, calc(var(--kf-distance-big, 120px) * -1), 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-down-big {\n  animation: kf-fade-in-down-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-left-big",
+      "className": "kf-fade-in-left-big",
+      "keyframes": "kf-fade-in-left-big",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-left-big {\n  from { opacity: 0; transform: translate3d(calc(var(--kf-distance-big, 120px) * -1), 0, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-left-big {\n  animation: kf-fade-in-left-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-in-right-big",
+      "className": "kf-fade-in-right-big",
+      "keyframes": "kf-fade-in-right-big",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-in-right-big {\n  from { opacity: 0; transform: translate3d(var(--kf-distance-big, 120px), 0, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-fade-in-right-big {\n  animation: kf-fade-in-right-big var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-soft-in",
+      "className": "kf-fade-soft-in",
+      "keyframes": "kf-fade-soft-in",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-soft-in {\n  from { opacity: 0; transform: scale3d(0.96, 0.96, 1); }\n  to { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-fade-soft-in {\n  animation: kf-fade-soft-in var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "fade-soft-out",
+      "className": "kf-fade-soft-out",
+      "keyframes": "kf-fade-soft-out",
+      "category": "fades",
+      "categoryLabel": "Fades",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.5s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-fade-soft-out {\n  from { opacity: 1; transform: scale3d(1, 1, 1); }\n  to { opacity: 0; transform: scale3d(0.96, 0.96, 1); }\n}\n.kf-fade-soft-out {\n  animation: kf-fade-soft-out var(--kf-duration, 0.5s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-in",
+      "className": "kf-rotate-in",
+      "keyframes": "kf-rotate-in",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-in {\n  from { opacity: 0; transform: rotate(-200deg); }\n  to { opacity: 1; transform: rotate(0deg); }\n}\n.kf-rotate-in {\n  transform-origin: center;\n  animation: kf-rotate-in var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-out",
+      "className": "kf-rotate-out",
+      "keyframes": "kf-rotate-out",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-out {\n  from { opacity: 1; transform: rotate(0deg); }\n  to { opacity: 0; transform: rotate(200deg); }\n}\n.kf-rotate-out {\n  transform-origin: center;\n  animation: kf-rotate-out var(--kf-duration, 0.6s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-in-down-left",
+      "className": "kf-rotate-in-down-left",
+      "keyframes": "kf-rotate-in-down-left",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-in-down-left {\n  from { opacity: 0; transform: rotate(-45deg); }\n  to { opacity: 1; transform: rotate(0deg); }\n}\n.kf-rotate-in-down-left {\n  transform-origin: left bottom;\n  animation: kf-rotate-in-down-left var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-in-down-right",
+      "className": "kf-rotate-in-down-right",
+      "keyframes": "kf-rotate-in-down-right",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-in-down-right {\n  from { opacity: 0; transform: rotate(45deg); }\n  to { opacity: 1; transform: rotate(0deg); }\n}\n.kf-rotate-in-down-right {\n  transform-origin: right bottom;\n  animation: kf-rotate-in-down-right var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-in-up-left",
+      "className": "kf-rotate-in-up-left",
+      "keyframes": "kf-rotate-in-up-left",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-in-up-left {\n  from { opacity: 0; transform: rotate(45deg); }\n  to { opacity: 1; transform: rotate(0deg); }\n}\n.kf-rotate-in-up-left {\n  transform-origin: left bottom;\n  animation: kf-rotate-in-up-left var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-in-up-right",
+      "className": "kf-rotate-in-up-right",
+      "keyframes": "kf-rotate-in-up-right",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-in-up-right {\n  from { opacity: 0; transform: rotate(-90deg); }\n  to { opacity: 1; transform: rotate(0deg); }\n}\n.kf-rotate-in-up-right {\n  transform-origin: right bottom;\n  animation: kf-rotate-in-up-right var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-out-down-left",
+      "className": "kf-rotate-out-down-left",
+      "keyframes": "kf-rotate-out-down-left",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-out-down-left {\n  from { opacity: 1; transform: rotate(0deg); }\n  to { opacity: 0; transform: rotate(45deg); }\n}\n.kf-rotate-out-down-left {\n  transform-origin: left bottom;\n  animation: kf-rotate-out-down-left var(--kf-duration, 0.6s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-out-down-right",
+      "className": "kf-rotate-out-down-right",
+      "keyframes": "kf-rotate-out-down-right",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-out-down-right {\n  from { opacity: 1; transform: rotate(0deg); }\n  to { opacity: 0; transform: rotate(-45deg); }\n}\n.kf-rotate-out-down-right {\n  transform-origin: right bottom;\n  animation: kf-rotate-out-down-right var(--kf-duration, 0.6s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-out-up-left",
+      "className": "kf-rotate-out-up-left",
+      "keyframes": "kf-rotate-out-up-left",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-out-up-left {\n  from { opacity: 1; transform: rotate(0deg); }\n  to { opacity: 0; transform: rotate(-45deg); }\n}\n.kf-rotate-out-up-left {\n  transform-origin: left bottom;\n  animation: kf-rotate-out-up-left var(--kf-duration, 0.6s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "rotate-out-up-right",
+      "className": "kf-rotate-out-up-right",
+      "keyframes": "kf-rotate-out-up-right",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-rotate-out-up-right {\n  from { opacity: 1; transform: rotate(0deg); }\n  to { opacity: 0; transform: rotate(90deg); }\n}\n.kf-rotate-out-up-right {\n  transform-origin: right bottom;\n  animation: kf-rotate-out-up-right var(--kf-duration, 0.6s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "roll-in-left",
+      "className": "kf-roll-in-left",
+      "keyframes": "kf-roll-in-left",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-roll-in-left {\n  from { opacity: 0; transform: translate3d(-100%, 0, 0) rotate(-120deg); }\n  to { opacity: 1; transform: translate3d(0, 0, 0) rotate(0deg); }\n}\n.kf-roll-in-left {\n  animation: kf-roll-in-left var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "roll-in-right",
+      "className": "kf-roll-in-right",
+      "keyframes": "kf-roll-in-right",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-roll-in-right {\n  from { opacity: 0; transform: translate3d(100%, 0, 0) rotate(120deg); }\n  to { opacity: 1; transform: translate3d(0, 0, 0) rotate(0deg); }\n}\n.kf-roll-in-right {\n  animation: kf-roll-in-right var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "roll-out-left",
+      "className": "kf-roll-out-left",
+      "keyframes": "kf-roll-out-left",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-roll-out-left {\n  from { opacity: 1; transform: translate3d(0, 0, 0) rotate(0deg); }\n  to { opacity: 0; transform: translate3d(-100%, 0, 0) rotate(-120deg); }\n}\n.kf-roll-out-left {\n  animation: kf-roll-out-left var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "roll-out-right",
+      "className": "kf-roll-out-right",
+      "keyframes": "kf-roll-out-right",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-roll-out-right {\n  from { opacity: 1; transform: translate3d(0, 0, 0) rotate(0deg); }\n  to { opacity: 0; transform: translate3d(100%, 0, 0) rotate(120deg); }\n}\n.kf-roll-out-right {\n  animation: kf-roll-out-right var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "swirl-in",
+      "className": "kf-swirl-in",
+      "keyframes": "kf-swirl-in",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-swirl-in {\n  from { opacity: 0; transform: rotate(-540deg) scale3d(0, 0, 1); }\n  to { opacity: 1; transform: rotate(0deg) scale3d(1, 1, 1); }\n}\n.kf-swirl-in {\n  animation: kf-swirl-in var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "swirl-out",
+      "className": "kf-swirl-out",
+      "keyframes": "kf-swirl-out",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-swirl-out {\n  from { opacity: 1; transform: rotate(0deg) scale3d(1, 1, 1); }\n  to { opacity: 0; transform: rotate(540deg) scale3d(0, 0, 1); }\n}\n.kf-swirl-out {\n  animation: kf-swirl-out var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "vortex-in",
+      "className": "kf-vortex-in",
+      "keyframes": "kf-vortex-in",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.85s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-vortex-in {\n  0% { opacity: 0; transform: rotate(-720deg) scale3d(2.2, 2.2, 1); }\n  100% { opacity: 1; transform: rotate(0deg) scale3d(1, 1, 1); }\n}\n.kf-vortex-in {\n  animation: kf-vortex-in var(--kf-duration, 0.85s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "vortex-out",
+      "className": "kf-vortex-out",
+      "keyframes": "kf-vortex-out",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-vortex-out {\n  0% { opacity: 1; transform: rotate(0deg) scale3d(1, 1, 1); }\n  100% { opacity: 0; transform: rotate(720deg) scale3d(2.2, 2.2, 1); }\n}\n.kf-vortex-out {\n  animation: kf-vortex-out var(--kf-duration, 0.75s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "corkscrew-in",
+      "className": "kf-corkscrew-in",
+      "keyframes": "kf-corkscrew-in",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.85s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-corkscrew-in {\n  0% { opacity: 0; transform: translate3d(-60px, -40px, 0) rotate(-360deg) scale3d(0.4, 0.4, 1); }\n  70% { opacity: 1; transform: translate3d(6px, 4px, 0) rotate(12deg) scale3d(1.04, 1.04, 1); }\n  100% { opacity: 1; transform: translate3d(0, 0, 0) rotate(0deg) scale3d(1, 1, 1); }\n}\n.kf-corkscrew-in {\n  animation: kf-corkscrew-in var(--kf-duration, 0.85s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "pinwheel",
+      "className": "kf-pinwheel",
+      "keyframes": "kf-pinwheel",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-pinwheel {\n  0% { opacity: 0; transform: rotate(-270deg) scale3d(0.2, 0.2, 1); }\n  65% { opacity: 1; transform: rotate(15deg) scale3d(1.06, 1.06, 1); }\n  100% { opacity: 1; transform: rotate(0deg) scale3d(1, 1, 1); }\n}\n.kf-pinwheel {\n  animation: kf-pinwheel var(--kf-duration, 0.8s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "whirl",
+      "className": "kf-whirl",
+      "keyframes": "kf-whirl",
+      "category": "rotations",
+      "categoryLabel": "Rotations & Rolls",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.1s",
+        "easing": "cubic-bezier(0.65, 0, 0.35, 1",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-whirl {\n  0% { transform: rotate(0deg); }\n  50% { transform: rotate(180deg) scale3d(0.92, 0.92, 1); }\n  100% { transform: rotate(360deg); }\n}\n.kf-whirl {\n  animation: kf-whirl var(--kf-duration, 1.1s) var(--kf-easing, cubic-bezier(0.65, 0, 0.35, 1)) var(--kf-delay, 0s) var(--kf-iterations, infinite) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-up",
+      "className": "kf-slide-in-up",
+      "keyframes": "kf-slide-in-up",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-up {\n  from { transform: translate3d(0, 100%, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-up {\n  animation: kf-slide-in-up var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-down",
+      "className": "kf-slide-in-down",
+      "keyframes": "kf-slide-in-down",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-down {\n  from { transform: translate3d(0, -100%, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-down {\n  animation: kf-slide-in-down var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-left",
+      "className": "kf-slide-in-left",
+      "keyframes": "kf-slide-in-left",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-left {\n  from { transform: translate3d(-100%, 0, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-left {\n  animation: kf-slide-in-left var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-right",
+      "className": "kf-slide-in-right",
+      "keyframes": "kf-slide-in-right",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-right {\n  from { transform: translate3d(100%, 0, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-right {\n  animation: kf-slide-in-right var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-up-left",
+      "className": "kf-slide-in-up-left",
+      "keyframes": "kf-slide-in-up-left",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-up-left {\n  from { transform: translate3d(-100%, 100%, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-up-left {\n  animation: kf-slide-in-up-left var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-up-right",
+      "className": "kf-slide-in-up-right",
+      "keyframes": "kf-slide-in-up-right",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-up-right {\n  from { transform: translate3d(100%, 100%, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-up-right {\n  animation: kf-slide-in-up-right var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-down-left",
+      "className": "kf-slide-in-down-left",
+      "keyframes": "kf-slide-in-down-left",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-down-left {\n  from { transform: translate3d(-100%, -100%, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-down-left {\n  animation: kf-slide-in-down-left var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-in-down-right",
+      "className": "kf-slide-in-down-right",
+      "keyframes": "kf-slide-in-down-right",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-in-down-right {\n  from { transform: translate3d(100%, -100%, 0); }\n  to { transform: translate3d(0, 0, 0); }\n}\n.kf-slide-in-down-right {\n  animation: kf-slide-in-down-right var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-out-up",
+      "className": "kf-slide-out-up",
+      "keyframes": "kf-slide-out-up",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-out-up {\n  from { transform: translate3d(0, 0, 0); }\n  to { transform: translate3d(0, -100%, 0); }\n}\n.kf-slide-out-up {\n  animation: kf-slide-out-up var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-out-down",
+      "className": "kf-slide-out-down",
+      "keyframes": "kf-slide-out-down",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-out-down {\n  from { transform: translate3d(0, 0, 0); }\n  to { transform: translate3d(0, 100%, 0); }\n}\n.kf-slide-out-down {\n  animation: kf-slide-out-down var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-out-left",
+      "className": "kf-slide-out-left",
+      "keyframes": "kf-slide-out-left",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-out-left {\n  from { transform: translate3d(0, 0, 0); }\n  to { transform: translate3d(-100%, 0, 0); }\n}\n.kf-slide-out-left {\n  animation: kf-slide-out-left var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-out-right",
+      "className": "kf-slide-out-right",
+      "keyframes": "kf-slide-out-right",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-out-right {\n  from { transform: translate3d(0, 0, 0); }\n  to { transform: translate3d(100%, 0, 0); }\n}\n.kf-slide-out-right {\n  animation: kf-slide-out-right var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-spring-up",
+      "className": "kf-slide-spring-up",
+      "keyframes": "kf-slide-spring-up",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-spring-up {\n  0% { opacity: 0; transform: translate3d(0, 60px, 0); }\n  60% { opacity: 1; transform: translate3d(0, -10px, 0); }\n  82% { transform: translate3d(0, 4px, 0); }\n  100% { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-spring-up {\n  animation: kf-slide-spring-up var(--kf-duration, 0.75s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-spring-down",
+      "className": "kf-slide-spring-down",
+      "keyframes": "kf-slide-spring-down",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-spring-down {\n  0% { opacity: 0; transform: translate3d(0, -60px, 0); }\n  60% { opacity: 1; transform: translate3d(0, 10px, 0); }\n  82% { transform: translate3d(0, -4px, 0); }\n  100% { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-spring-down {\n  animation: kf-slide-spring-down var(--kf-duration, 0.75s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-spring-left",
+      "className": "kf-slide-spring-left",
+      "keyframes": "kf-slide-spring-left",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-spring-left {\n  0% { opacity: 0; transform: translate3d(-60px, 0, 0); }\n  60% { opacity: 1; transform: translate3d(10px, 0, 0); }\n  82% { transform: translate3d(-4px, 0, 0); }\n  100% { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-spring-left {\n  animation: kf-slide-spring-left var(--kf-duration, 0.75s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-spring-right",
+      "className": "kf-slide-spring-right",
+      "keyframes": "kf-slide-spring-right",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-spring-right {\n  0% { opacity: 0; transform: translate3d(60px, 0, 0); }\n  60% { opacity: 1; transform: translate3d(-10px, 0, 0); }\n  82% { transform: translate3d(4px, 0, 0); }\n  100% { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-spring-right {\n  animation: kf-slide-spring-right var(--kf-duration, 0.75s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-micro-up",
+      "className": "kf-slide-micro-up",
+      "keyframes": "kf-slide-micro-up",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-micro-up {\n  from { opacity: 0; transform: translate3d(0, 12px, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-micro-up {\n  animation: kf-slide-micro-up var(--kf-duration, 0.4s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-micro-down",
+      "className": "kf-slide-micro-down",
+      "keyframes": "kf-slide-micro-down",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-micro-down {\n  from { opacity: 0; transform: translate3d(0, -12px, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-micro-down {\n  animation: kf-slide-micro-down var(--kf-duration, 0.4s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-micro-left",
+      "className": "kf-slide-micro-left",
+      "keyframes": "kf-slide-micro-left",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-micro-left {\n  from { opacity: 0; transform: translate3d(-12px, 0, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-micro-left {\n  animation: kf-slide-micro-left var(--kf-duration, 0.4s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "slide-micro-right",
+      "className": "kf-slide-micro-right",
+      "keyframes": "kf-slide-micro-right",
+      "category": "slides",
+      "categoryLabel": "Slides",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-slide-micro-right {\n  from { opacity: 0; transform: translate3d(12px, 0, 0); }\n  to { opacity: 1; transform: translate3d(0, 0, 0); }\n}\n.kf-slide-micro-right {\n  animation: kf-slide-micro-right var(--kf-duration, 0.4s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-in",
+      "className": "kf-zoom-in",
+      "keyframes": "kf-zoom-in",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-in {\n  from { opacity: 0; transform: scale3d(0.3, 0.3, 1); }\n  50% { opacity: 1; }\n  to { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-zoom-in {\n  animation: kf-zoom-in var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-out",
+      "className": "kf-zoom-out",
+      "keyframes": "kf-zoom-out",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-out {\n  from { opacity: 1; transform: scale3d(1, 1, 1); }\n  50% { opacity: 0; transform: scale3d(0.3, 0.3, 1); }\n  to { opacity: 0; transform: scale3d(0.25, 0.25, 1); }\n}\n.kf-zoom-out {\n  animation: kf-zoom-out var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-in-up",
+      "className": "kf-zoom-in-up",
+      "keyframes": "kf-zoom-in-up",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-in-up {\n  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(0, 80px, 0); }\n  60% { opacity: 1; transform: scale3d(0.95, 0.95, 1) translate3d(0, -10px, 0); }\n  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }\n}\n.kf-zoom-in-up {\n  animation: kf-zoom-in-up var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-in-down",
+      "className": "kf-zoom-in-down",
+      "keyframes": "kf-zoom-in-down",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-in-down {\n  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(0, -80px, 0); }\n  60% { opacity: 1; transform: scale3d(0.95, 0.95, 1) translate3d(0, 10px, 0); }\n  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }\n}\n.kf-zoom-in-down {\n  animation: kf-zoom-in-down var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-in-left",
+      "className": "kf-zoom-in-left",
+      "keyframes": "kf-zoom-in-left",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-in-left {\n  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(-100px, 0, 0); }\n  60% { opacity: 1; transform: scale3d(0.96, 0.96, 1) translate3d(8px, 0, 0); }\n  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }\n}\n.kf-zoom-in-left {\n  animation: kf-zoom-in-left var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-in-right",
+      "className": "kf-zoom-in-right",
+      "keyframes": "kf-zoom-in-right",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-in-right {\n  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(100px, 0, 0); }\n  60% { opacity: 1; transform: scale3d(0.96, 0.96, 1) translate3d(-8px, 0, 0); }\n  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }\n}\n.kf-zoom-in-right {\n  animation: kf-zoom-in-right var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-out-up",
+      "className": "kf-zoom-out-up",
+      "keyframes": "kf-zoom-out-up",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-out-up {\n  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(0, 24px, 0); }\n  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(0, -120px, 0); }\n}\n.kf-zoom-out-up {\n  animation: kf-zoom-out-up var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-out-down",
+      "className": "kf-zoom-out-down",
+      "keyframes": "kf-zoom-out-down",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-out-down {\n  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(0, -24px, 0); }\n  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(0, 120px, 0); }\n}\n.kf-zoom-out-down {\n  animation: kf-zoom-out-down var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-out-left",
+      "className": "kf-zoom-out-left",
+      "keyframes": "kf-zoom-out-left",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-out-left {\n  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(24px, 0, 0); }\n  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(-120px, 0, 0); }\n}\n.kf-zoom-out-left {\n  animation: kf-zoom-out-left var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "zoom-out-right",
+      "className": "kf-zoom-out-right",
+      "keyframes": "kf-zoom-out-right",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-zoom-out-right {\n  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(-24px, 0, 0); }\n  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(120px, 0, 0); }\n}\n.kf-zoom-out-right {\n  animation: kf-zoom-out-right var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "pop-in",
+      "className": "kf-pop-in",
+      "keyframes": "kf-pop-in",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-pop-in {\n  0% { opacity: 0; transform: scale3d(0.65, 0.65, 1); }\n  65% { opacity: 1; transform: scale3d(1.08, 1.08, 1); }\n  100% { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-pop-in {\n  animation: kf-pop-in var(--kf-duration, 0.45s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "pop-out",
+      "className": "kf-pop-out",
+      "keyframes": "kf-pop-out",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.42s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-pop-out {\n  0% { opacity: 1; transform: scale3d(1, 1, 1); }\n  35% { opacity: 1; transform: scale3d(1.08, 1.08, 1); }\n  100% { opacity: 0; transform: scale3d(0.6, 0.6, 1); }\n}\n.kf-pop-out {\n  animation: kf-pop-out var(--kf-duration, 0.42s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "punch-in",
+      "className": "kf-punch-in",
+      "keyframes": "kf-punch-in",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-punch-in {\n  0% { opacity: 0; transform: scale3d(1.6, 1.6, 1); }\n  70% { opacity: 1; transform: scale3d(0.95, 0.95, 1); }\n  100% { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-punch-in {\n  animation: kf-punch-in var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "punch-out",
+      "className": "kf-punch-out",
+      "keyframes": "kf-punch-out",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-punch-out {\n  0% { opacity: 1; transform: scale3d(1, 1, 1); }\n  100% { opacity: 0; transform: scale3d(1.55, 1.55, 1); }\n}\n.kf-punch-out {\n  animation: kf-punch-out var(--kf-duration, 0.45s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "expand-x",
+      "className": "kf-expand-x",
+      "keyframes": "kf-expand-x",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-expand-x {\n  from { opacity: 0; transform: scale3d(0, 1, 1); }\n  to { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-expand-x {\n  animation: kf-expand-x var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "expand-y",
+      "className": "kf-expand-y",
+      "keyframes": "kf-expand-y",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-expand-y {\n  from { opacity: 0; transform: scale3d(1, 0, 1); }\n  to { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-expand-y {\n  animation: kf-expand-y var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "collapse-x",
+      "className": "kf-collapse-x",
+      "keyframes": "kf-collapse-x",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-collapse-x {\n  from { opacity: 1; transform: scale3d(1, 1, 1); }\n  to { opacity: 0; transform: scale3d(0, 1, 1); }\n}\n.kf-collapse-x {\n  animation: kf-collapse-x var(--kf-duration, 0.45s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "collapse-y",
+      "className": "kf-collapse-y",
+      "keyframes": "kf-collapse-y",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-collapse-y {\n  from { opacity: 1; transform: scale3d(1, 1, 1); }\n  to { opacity: 0; transform: scale3d(1, 0, 1); }\n}\n.kf-collapse-y {\n  animation: kf-collapse-y var(--kf-duration, 0.45s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "squash-in",
+      "className": "kf-squash-in",
+      "keyframes": "kf-squash-in",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-squash-in {\n  0% { opacity: 0; transform: scale3d(1.5, 0.4, 1); }\n  55% { opacity: 1; transform: scale3d(0.88, 1.15, 1); }\n  78% { transform: scale3d(1.05, 0.96, 1); }\n  100% { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-squash-in {\n  animation: kf-squash-in var(--kf-duration, 0.65s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "stretch-in",
+      "className": "kf-stretch-in",
+      "keyframes": "kf-stretch-in",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-stretch-in {\n  0% { opacity: 0; transform: scale3d(0.4, 1.5, 1); }\n  55% { opacity: 1; transform: scale3d(1.15, 0.88, 1); }\n  78% { transform: scale3d(0.96, 1.05, 1); }\n  100% { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-stretch-in {\n  animation: kf-stretch-in var(--kf-duration, 0.65s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "inflate",
+      "className": "kf-inflate",
+      "keyframes": "kf-inflate",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-inflate {\n  0% { transform: scale3d(0.85, 0.85, 1); opacity: 0.7; }\n  50% { transform: scale3d(1.18, 1.18, 1); opacity: 1; }\n  100% { transform: scale3d(1, 1, 1); opacity: 1; }\n}\n.kf-inflate {\n  animation: kf-inflate var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.34, 1.56, 0.64, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "deflate",
+      "className": "kf-deflate",
+      "keyframes": "kf-deflate",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.6s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-deflate {\n  0% { transform: scale3d(1, 1, 1); opacity: 1; }\n  30% { transform: scale3d(1.12, 1.12, 1); opacity: 1; }\n  100% { transform: scale3d(0.45, 0.45, 1); opacity: 0; }\n}\n.kf-deflate {\n  animation: kf-deflate var(--kf-duration, 0.6s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "breathe-in",
+      "className": "kf-breathe-in",
+      "keyframes": "kf-breathe-in",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-breathe-in {\n  from { opacity: 0; transform: scale3d(0.9, 0.9, 1); }\n  to { opacity: 1; transform: scale3d(1, 1, 1); }\n}\n.kf-breathe-in {\n  animation: kf-breathe-in var(--kf-duration, 0.9s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "breathe-out",
+      "className": "kf-breathe-out",
+      "keyframes": "kf-breathe-out",
+      "category": "zooms",
+      "categoryLabel": "Zooms & Scales",
+      "plan": "free",
+      "locked": false,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": "@keyframes kf-breathe-out {\n  from { opacity: 1; transform: scale3d(1, 1, 1); }\n  to { opacity: 0; transform: scale3d(1.08, 1.08, 1); }\n}\n.kf-breathe-out {\n  animation: kf-breathe-out var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);\n  animation-play-state: var(--kf-play-state, running);\n}"
+    },
+    {
+      "name": "wipe-in-right",
+      "className": "kf-wipe-in-right",
+      "keyframes": "kf-wipe-in-right",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-in-left",
+      "className": "kf-wipe-in-left",
+      "keyframes": "kf-wipe-in-left",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-in-down",
+      "className": "kf-wipe-in-down",
+      "keyframes": "kf-wipe-in-down",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-in-up",
+      "className": "kf-wipe-in-up",
+      "keyframes": "kf-wipe-in-up",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-right",
+      "className": "kf-wipe-out-right",
+      "keyframes": "kf-wipe-out-right",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-left",
+      "className": "kf-wipe-out-left",
+      "keyframes": "kf-wipe-out-left",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-up",
+      "className": "kf-wipe-out-up",
+      "keyframes": "kf-wipe-out-up",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "wipe-out-down",
+      "className": "kf-wipe-out-down",
+      "keyframes": "kf-wipe-out-down",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "iris-open",
+      "className": "kf-iris-open",
+      "keyframes": "kf-iris-open",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "iris-close",
+      "className": "kf-iris-close",
+      "keyframes": "kf-iris-close",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diamond-in",
+      "className": "kf-diamond-in",
+      "keyframes": "kf-diamond-in",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diamond-out",
+      "className": "kf-diamond-out",
+      "keyframes": "kf-diamond-out",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diagonal-slice-in",
+      "className": "kf-diagonal-slice-in",
+      "keyframes": "kf-diagonal-slice-in",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.85s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "diagonal-slice-out",
+      "className": "kf-diagonal-slice-out",
+      "keyframes": "kf-diagonal-slice-out",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-split-x",
+      "className": "kf-curtain-split-x",
+      "keyframes": "kf-curtain-split-x",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-split-y",
+      "className": "kf-curtain-split-y",
+      "keyframes": "kf-curtain-split-y",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-close-x",
+      "className": "kf-curtain-close-x",
+      "keyframes": "kf-curtain-close-x",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "curtain-close-y",
+      "className": "kf-curtain-close-y",
+      "keyframes": "kf-curtain-close-y",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.65s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "shutter-in",
+      "className": "kf-shutter-in",
+      "keyframes": "kf-shutter-in",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "spotlight-reveal",
+      "className": "kf-spotlight-reveal",
+      "keyframes": "kf-spotlight-reveal",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "1s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "inset-expand",
+      "className": "kf-inset-expand",
+      "keyframes": "kf-inset-expand",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "corner-unfold",
+      "className": "kf-corner-unfold",
+      "keyframes": "kf-corner-unfold",
+      "category": "clip-reveals",
+      "categoryLabel": "Clip-Path Reveals",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "clip-path + fallback"
+      ],
+      "defaults": {
+        "duration": "0.8s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-up",
+      "className": "kf-back-in-up",
+      "keyframes": "kf-back-in-up",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-down",
+      "className": "kf-back-in-down",
+      "keyframes": "kf-back-in-down",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-left",
+      "className": "kf-back-in-left",
+      "keyframes": "kf-back-in-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-in-right",
+      "className": "kf-back-in-right",
+      "keyframes": "kf-back-in-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.75s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-up",
+      "className": "kf-back-out-up",
+      "keyframes": "kf-back-out-up",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-down",
+      "className": "kf-back-out-down",
+      "keyframes": "kf-back-out-down",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-left",
+      "className": "kf-back-out-left",
+      "keyframes": "kf-back-out-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "back-out-right",
+      "className": "kf-back-out-right",
+      "keyframes": "kf-back-out-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-in",
+      "className": "kf-elastic-in",
+      "keyframes": "kf-elastic-in",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.95s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-out",
+      "className": "kf-elastic-out",
+      "keyframes": "kf-elastic-out",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.85s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-in-x",
+      "className": "kf-elastic-in-x",
+      "keyframes": "kf-elastic-in-x",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "elastic-in-y",
+      "className": "kf-elastic-in-y",
+      "keyframes": "kf-elastic-in-y",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.9s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-in-right",
+      "className": "kf-light-speed-in-right",
+      "keyframes": "kf-light-speed-in-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-in-left",
+      "className": "kf-light-speed-in-left",
+      "keyframes": "kf-light-speed-in-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.7s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-out-right",
+      "className": "kf-light-speed-out-right",
+      "keyframes": "kf-light-speed-out-right",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "light-speed-out-left",
+      "className": "kf-light-speed-out-left",
+      "keyframes": "kf-light-speed-out-left",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.55s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "snap-in",
+      "className": "kf-snap-in",
+      "keyframes": "kf-snap-in",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "cubic-bezier(0.2, 0.9, 0.3, 1.15",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "snap-out",
+      "className": "kf-snap-out",
+      "keyframes": "kf-snap-out",
+      "category": "elastic-back",
+      "categoryLabel": "Elastic & Back",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.35s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "error-shake",
+      "className": "kf-error-shake",
+      "keyframes": "kf-error-shake",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.5s",
+        "easing": "ease-in-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "check-pop",
+      "className": "kf-check-pop",
+      "keyframes": "kf-check-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "badge-pop",
+      "className": "kf-badge-pop",
+      "keyframes": "kf-badge-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.4s",
+        "easing": "ease-out",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "badge-ping",
+      "className": "kf-badge-ping",
+      "keyframes": "kf-badge-ping",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "1.8s",
+        "easing": "ease-in-out",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "toast-in-up",
+      "className": "kf-toast-in-up",
+      "keyframes": "kf-toast-in-up",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.35s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "toast-in-right",
+      "className": "kf-toast-in-right",
+      "keyframes": "kf-toast-in-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "toast-out-right",
+      "className": "kf-toast-out-right",
+      "keyframes": "kf-toast-out-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.3s",
+        "easing": "cubic-bezier(0.55, 0, 1, 0.45",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "modal-pop",
+      "className": "kf-modal-pop",
+      "keyframes": "kf-modal-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.32s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "modal-drop",
+      "className": "kf-modal-drop",
+      "keyframes": "kf-modal-drop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "drawer-in-left",
+      "className": "kf-drawer-in-left",
+      "keyframes": "kf-drawer-in-left",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "drawer-in-right",
+      "className": "kf-drawer-in-right",
+      "keyframes": "kf-drawer-in-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.38s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "tooltip-pop",
+      "className": "kf-tooltip-pop",
+      "keyframes": "kf-tooltip-pop",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.22s",
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "fab-spin",
+      "className": "kf-fab-spin",
+      "keyframes": "kf-fab-spin",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.42s",
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "button-press",
+      "className": "kf-button-press",
+      "keyframes": "kf-button-press",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.28s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "card-lift",
+      "className": "kf-card-lift",
+      "keyframes": "kf-card-lift",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "B",
+      "compatibility": "prefixed-fallback",
+      "notes": [
+        "shadow paint"
+      ],
+      "defaults": {
+        "duration": "1.6s",
+        "easing": "cubic-bezier(0.22, 1, 0.36, 1",
+        "iterations": "infinite",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "swipe-out-left",
+      "className": "kf-swipe-out-left",
+      "keyframes": "kf-swipe-out-left",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    },
+    {
+      "name": "swipe-out-right",
+      "className": "kf-swipe-out-right",
+      "keyframes": "kf-swipe-out-right",
+      "category": "ui-states",
+      "categoryLabel": "UI & Component States",
+      "plan": "pro",
+      "locked": true,
+      "tier": "A",
+      "compatibility": "universal",
+      "notes": [],
+      "defaults": {
+        "duration": "0.45s",
+        "easing": "ease-in",
+        "iterations": "1",
+        "direction": "normal"
+      },
+      "snippet": null
+    }
+  ]
+}

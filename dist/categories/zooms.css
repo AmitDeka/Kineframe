@@ -1,0 +1,234 @@
+/* ==========================================================================
+   Kineframe Category: Zooms & Scales
+   ========================================================================== */
+
+@keyframes kf-zoom-in {
+  from { opacity: 0; transform: scale3d(0.3, 0.3, 1); }
+  50% { opacity: 1; }
+  to { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-zoom-in {
+  animation: kf-zoom-in var(--kf-duration, 0.65s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-out {
+  from { opacity: 1; transform: scale3d(1, 1, 1); }
+  50% { opacity: 0; transform: scale3d(0.3, 0.3, 1); }
+  to { opacity: 0; transform: scale3d(0.25, 0.25, 1); }
+}
+.kf-zoom-out {
+  animation: kf-zoom-out var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-in-up {
+  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(0, 80px, 0); }
+  60% { opacity: 1; transform: scale3d(0.95, 0.95, 1) translate3d(0, -10px, 0); }
+  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }
+}
+.kf-zoom-in-up {
+  animation: kf-zoom-in-up var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-in-down {
+  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(0, -80px, 0); }
+  60% { opacity: 1; transform: scale3d(0.95, 0.95, 1) translate3d(0, 10px, 0); }
+  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }
+}
+.kf-zoom-in-down {
+  animation: kf-zoom-in-down var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-in-left {
+  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(-100px, 0, 0); }
+  60% { opacity: 1; transform: scale3d(0.96, 0.96, 1) translate3d(8px, 0, 0); }
+  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }
+}
+.kf-zoom-in-left {
+  animation: kf-zoom-in-left var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-in-right {
+  from { opacity: 0; transform: scale3d(0.35, 0.35, 1) translate3d(100px, 0, 0); }
+  60% { opacity: 1; transform: scale3d(0.96, 0.96, 1) translate3d(-8px, 0, 0); }
+  to { opacity: 1; transform: scale3d(1, 1, 1) translate3d(0, 0, 0); }
+}
+.kf-zoom-in-right {
+  animation: kf-zoom-in-right var(--kf-duration, 0.75s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-out-up {
+  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(0, 24px, 0); }
+  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(0, -120px, 0); }
+}
+.kf-zoom-out-up {
+  animation: kf-zoom-out-up var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-out-down {
+  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(0, -24px, 0); }
+  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(0, 120px, 0); }
+}
+.kf-zoom-out-down {
+  animation: kf-zoom-out-down var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-out-left {
+  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(24px, 0, 0); }
+  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(-120px, 0, 0); }
+}
+.kf-zoom-out-left {
+  animation: kf-zoom-out-left var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-zoom-out-right {
+  40% { opacity: 1; transform: scale3d(0.5, 0.5, 1) translate3d(-24px, 0, 0); }
+  to { opacity: 0; transform: scale3d(0.2, 0.2, 1) translate3d(120px, 0, 0); }
+}
+.kf-zoom-out-right {
+  animation: kf-zoom-out-right var(--kf-duration, 0.65s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-pop-in {
+  0% { opacity: 0; transform: scale3d(0.65, 0.65, 1); }
+  65% { opacity: 1; transform: scale3d(1.08, 1.08, 1); }
+  100% { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-pop-in {
+  animation: kf-pop-in var(--kf-duration, 0.45s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-pop-out {
+  0% { opacity: 1; transform: scale3d(1, 1, 1); }
+  35% { opacity: 1; transform: scale3d(1.08, 1.08, 1); }
+  100% { opacity: 0; transform: scale3d(0.6, 0.6, 1); }
+}
+.kf-pop-out {
+  animation: kf-pop-out var(--kf-duration, 0.42s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-punch-in {
+  0% { opacity: 0; transform: scale3d(1.6, 1.6, 1); }
+  70% { opacity: 1; transform: scale3d(0.95, 0.95, 1); }
+  100% { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-punch-in {
+  animation: kf-punch-in var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-punch-out {
+  0% { opacity: 1; transform: scale3d(1, 1, 1); }
+  100% { opacity: 0; transform: scale3d(1.55, 1.55, 1); }
+}
+.kf-punch-out {
+  animation: kf-punch-out var(--kf-duration, 0.45s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-expand-x {
+  from { opacity: 0; transform: scale3d(0, 1, 1); }
+  to { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-expand-x {
+  animation: kf-expand-x var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-expand-y {
+  from { opacity: 0; transform: scale3d(1, 0, 1); }
+  to { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-expand-y {
+  animation: kf-expand-y var(--kf-duration, 0.55s) var(--kf-easing, cubic-bezier(0.16, 1, 0.3, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-collapse-x {
+  from { opacity: 1; transform: scale3d(1, 1, 1); }
+  to { opacity: 0; transform: scale3d(0, 1, 1); }
+}
+.kf-collapse-x {
+  animation: kf-collapse-x var(--kf-duration, 0.45s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-collapse-y {
+  from { opacity: 1; transform: scale3d(1, 1, 1); }
+  to { opacity: 0; transform: scale3d(1, 0, 1); }
+}
+.kf-collapse-y {
+  animation: kf-collapse-y var(--kf-duration, 0.45s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-squash-in {
+  0% { opacity: 0; transform: scale3d(1.5, 0.4, 1); }
+  55% { opacity: 1; transform: scale3d(0.88, 1.15, 1); }
+  78% { transform: scale3d(1.05, 0.96, 1); }
+  100% { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-squash-in {
+  animation: kf-squash-in var(--kf-duration, 0.65s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-stretch-in {
+  0% { opacity: 0; transform: scale3d(0.4, 1.5, 1); }
+  55% { opacity: 1; transform: scale3d(1.15, 0.88, 1); }
+  78% { transform: scale3d(0.96, 1.05, 1); }
+  100% { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-stretch-in {
+  animation: kf-stretch-in var(--kf-duration, 0.65s) var(--kf-easing, ease-out) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-inflate {
+  0% { transform: scale3d(0.85, 0.85, 1); opacity: 0.7; }
+  50% { transform: scale3d(1.18, 1.18, 1); opacity: 1; }
+  100% { transform: scale3d(1, 1, 1); opacity: 1; }
+}
+.kf-inflate {
+  animation: kf-inflate var(--kf-duration, 0.7s) var(--kf-easing, cubic-bezier(0.34, 1.56, 0.64, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-deflate {
+  0% { transform: scale3d(1, 1, 1); opacity: 1; }
+  30% { transform: scale3d(1.12, 1.12, 1); opacity: 1; }
+  100% { transform: scale3d(0.45, 0.45, 1); opacity: 0; }
+}
+.kf-deflate {
+  animation: kf-deflate var(--kf-duration, 0.6s) var(--kf-easing, ease-in) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-breathe-in {
+  from { opacity: 0; transform: scale3d(0.9, 0.9, 1); }
+  to { opacity: 1; transform: scale3d(1, 1, 1); }
+}
+.kf-breathe-in {
+  animation: kf-breathe-in var(--kf-duration, 0.9s) var(--kf-easing, cubic-bezier(0.22, 1, 0.36, 1)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}
+
+@keyframes kf-breathe-out {
+  from { opacity: 1; transform: scale3d(1, 1, 1); }
+  to { opacity: 0; transform: scale3d(1.08, 1.08, 1); }
+}
+.kf-breathe-out {
+  animation: kf-breathe-out var(--kf-duration, 0.8s) var(--kf-easing, cubic-bezier(0.55, 0, 1, 0.45)) var(--kf-delay, 0s) var(--kf-iterations, 1) var(--kf-direction, normal) var(--kf-fill-mode, both);
+  animation-play-state: var(--kf-play-state, running);
+}

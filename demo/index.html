@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Kineframe is a pure-CSS @keyframes animation library with 119 free core animations and 57 Pro FX across 8 categories, precision timing scrubber, and zero runtime JavaScript." />
+  <title>Kineframe: Pure CSS @keyframes Animation Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../dist/kineframe.min.css" />
+  <link rel="stylesheet" href="./grid/site.css" />
+</head>
+<body>
+  <header class="grid-nav">
+    <div class="container grid-nav-inner">
+      <a class="wordmark" href="./index.html" aria-label="Kineframe home">
+        <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Kineframe</span>
+      </a>
+      <nav class="grid-nav-links" aria-label="Primary">
+        <a class="nav-link active" href="./index.html">Playground</a>
+        <a class="nav-link" href="#timing">Timing</a>
+        <a class="nav-link" href="#archive">Catalogue</a>
+        <a class="nav-link" href="#pricing">Pricing</a>
+        <a class="nav-link" href="./docs.html">Docs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="poster-hero" aria-label="Poster hero">
+      <div class="hero-left">
+        <h1>Pure CSS motion, indexed</h1>
+        <div>
+          <p class="hero-sub">119 free GPU-composited @keyframes + 57 Pro FX across 8 categories, 4.8&nbsp;KB gzip. More animations coming soon.</p>
+          <div class="hero-actions" style="margin-top:var(--space-lg);">
+            <a class="btn btn--primary" href="#archive">Open catalogue</a>
+            <button type="button" class="btn btn--secondary" id="btnHeroUnlock">Get Pro</button>
+            <a class="btn btn--secondary" href="./docs.html">Documentation</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-field">
+        <div class="hero-field-stage" id="heroFieldStage" role="button" tabindex="0" aria-label="Replay hero specimen">
+          <div class="field-specimen kf-fade-in-up" id="heroSpecimen"></div>
+          <span class="field-caption" id="heroSpecCaption">kf-fade-in-up, click to replay</span>
+        </div>
+        <div>
+          <div class="hero-big-num">119</div>
+          <div class="hero-big-label">free keyframes + 57 Pro FX, more coming soon</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mark-band-wrap" id="timing" aria-label="Timing scrubber">
+      <div class="mark-band">
+        <div class="container">
+          <div class="mark-grid">
+            <div>
+              <h2>Precision timing</h2>
+              <p>Drag to override --kf-duration and --kf-delay live across every preview.</p>
+              <div class="mark-live-track">
+                <div class="mark-live-box kf-fade-in-up" id="markLiveBox"></div>
+                <div class="mark-live-info">
+                  <strong id="markLiveLabel">kf-fade-in-up</strong>
+                  <span id="markLiveMeta">0.70s duration, 0.0s delay</span>
+                </div>
+              </div>
+              <div class="hero-actions">
+                <button type="button" class="btn btn--primary" id="btnMarkReplay">Replay preview</button>
+                <button type="button" class="btn btn--secondary btn--on-mark" id="btnMarkReset">Reset timing</button>
+              </div>
+            </div>
+
+            <div>
+              <div class="scrubber-head">
+                <div class="mark-num" id="markDurationNum">0.70s</div>
+                <div class="preset-strip" id="presetStrip" aria-label="Duration presets">
+                  <button type="button" class="preset-btn" data-dur="0.3">0.3s</button>
+                  <button type="button" class="preset-btn active" data-dur="0.7">0.7s</button>
+                  <button type="button" class="preset-btn" data-dur="1.2">1.2s</button>
+                  <button type="button" class="preset-btn" data-dur="2.0">2.0s</button>
+                </div>
+              </div>
+
+              <div class="swiss-slider-wrap">
+                <div class="swiss-track-bg">
+                  <div class="swiss-track-fill" id="durFill"></div>
+                </div>
+                <label for="markSlider" class="visually-hidden">Animation duration in seconds</label>
+                <input class="swiss-range" id="markSlider" type="range" min="0.2" max="2.5" step="0.05" value="0.7" />
+              </div>
+
+              <div class="mark-ticks" id="durTicks">
+                <button type="button" class="mark-tick-btn is-edge-start" data-dur="0.2" style="--pos: 0;">0.2s</button>
+                <button type="button" class="mark-tick-btn" data-dur="0.7" style="--pos: 0.21739;">0.7s</button>
+                <button type="button" class="mark-tick-btn" data-dur="1.2" style="--pos: 0.43478;">1.2s</button>
+                <button type="button" class="mark-tick-btn" data-dur="1.8" style="--pos: 0.69565;">1.8s</button>
+                <button type="button" class="mark-tick-btn is-edge-end" data-dur="2.5" style="--pos: 1;">2.5s</button>
+              </div>
+
+              <div class="delay-row">
+                <label for="delaySlider">Delay</label>
+                <div class="swiss-slider-wrap">
+                  <div class="swiss-track-bg">
+                    <div class="swiss-track-fill" id="delayFill"></div>
+                  </div>
+                  <input class="swiss-range" id="delaySlider" type="range" min="0" max="1.5" step="0.1" value="0" />
+                </div>
+                <strong id="delayNum">0.0s</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-section" aria-label="Browser compatibility">
+      <div class="container">
+        <div class="statement-grid">
+          <div aria-hidden="true"></div>
+          <p class="statement-text">Every animation targets <a href="./docs.html#compatibility">Safari 12, iOS 12, Firefox ESR, Android 7, and Samsung 10</a> without JavaScript, linear easing, or Houdini dependencies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalogue-section" id="archive" aria-label="Animation catalogue">
+      <div class="container">
+        <div class="cat-head">
+          <h2>The catalogue, by category</h2>
+          <p>Choose a category from the index, filter by tier or plan, and preview any record live.</p>
+        </div>
+
+        <div class="quick-filters">
+          <div class="filter-pills" id="tierFilters" aria-label="Compatibility and plan filters">
+            <button type="button" class="qf-btn active" data-filter="all">All</button>
+            <button type="button" class="qf-btn" data-filter="tier-A">Tier A universal</button>
+            <button type="button" class="qf-btn" data-filter="tier-B">Tier B prefixed</button>
+            <button type="button" class="qf-btn" data-filter="plan-free">Free core</button>
+            <button type="button" class="qf-btn" data-filter="plan-pro">Pro FX</button>
+            <button type="button" class="qf-btn" data-filter="saved" id="btnSavedFilter">Saved (0)</button>
+          </div>
+          <div class="filter-pills">
+            <button type="button" class="qf-btn" id="btnLoopToggle">Loop: once</button>
+            <button type="button" class="qf-btn" id="btnReduceToggle">Reduce motion</button>
+            <button type="button" class="qf-btn" id="btnResetFilters">Reset filters</button>
+          </div>
+        </div>
+
+        <div class="cat-directory" id="catDirectory" aria-label="Category directory"></div>
+
+        <div class="search-bar-row">
+          <div>
+            <label for="archiveSearch" class="visually-hidden">Search animations</label>
+            <input class="search-line" id="archiveSearch" type="search" placeholder="Search animations…" />
+            <div class="kbd-hint">Shortcuts: press / to search, Space to replay, Arrow keys to step, S to save</div>
+          </div>
+          <span class="results-summary" id="resultsSummary">Loading index…</span>
+        </div>
+
+        <div class="archive-split">
+          <div class="preview-well" aria-label="Selected animation preview">
+            <div class="well-toolbar">
+              <div class="subject-strip" id="subjectStrip" aria-label="Preview subject">
+                <button type="button" class="sub-btn active" data-subject="auto">Auto</button>
+                <button type="button" class="sub-btn" data-subject="box">Box</button>
+                <button type="button" class="sub-btn" data-subject="button">Button</button>
+                <button type="button" class="sub-btn" data-subject="card">Card</button>
+                <button type="button" class="sub-btn" data-subject="text">Text</button>
+              </div>
+              <button type="button" class="sub-btn" id="btnSaveAnim">Save</button>
+            </div>
+
+            <div class="preview-stage" id="previewStage" role="button" tabindex="0" aria-label="Replay selected animation">
+              <div class="pv-box pv-target kf-fade-in-up" id="pvTarget"></div>
+            </div>
+            <div class="pro-preview-bar" id="proPreviewBar">
+              <span>Animated WebP preview — CSS excluded from DevTools</span>
+              <button type="button" class="btn btn--primary btn--sm" id="btnBarUnlock">Unlock Pro</button>
+            </div>
+
+            <div class="well-title-row">
+              <h3 id="pvTitle" style="font-size:var(--text-xl);">kf-fade-in-up</h3>
+              <span id="pvPosition" class="results-summary">1 / 176</span>
+            </div>
+            <div class="preview-meta">
+              <span id="pvCat">Fades</span>
+              <span id="pvTier">Tier A, Free</span>
+            </div>
+
+            <div class="well-controls">
+              <label class="well-field">
+                <span>Easing</span>
+                <select class="well-select" id="easingSelect">
+                  <option value="">Default</option>
+                  <option value="linear">Linear</option>
+                  <option value="cubic-bezier(0.16, 1, 0.3, 1)">Ease out</option>
+                  <option value="cubic-bezier(0.22, 1, 0.36, 1)">Smooth</option>
+                  <option value="cubic-bezier(0.34, 1.56, 0.64, 1)">Spring</option>
+                  <option value="cubic-bezier(0.2, 0.9, 0.3, 1.15)">Snappy</option>
+                  <option value="cubic-bezier(0.65, 0, 0.35, 1)">Ease in out</option>
+                </select>
+              </label>
+              <label class="well-field">
+                <span>Direction</span>
+                <select class="well-select" id="dirSelect">
+                  <option value="">Normal</option>
+                  <option value="reverse">Reverse</option>
+                  <option value="alternate">Alternate</option>
+                  <option value="alternate-reverse">Alternate reverse</option>
+                </select>
+              </label>
+            </div>
+
+            <div class="step-row">
+              <button type="button" class="btn btn--secondary btn--sm" id="btnPrev">Prev</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnReplay">Replay</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnPause">Pause</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnNext">Next</button>
+            </div>
+
+            <pre class="preview-code" id="pvCode"></pre>
+            <div class="preview-actions">
+              <button type="button" class="btn btn--primary btn--sm" id="btnCopyHtml">Copy HTML</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnCopyClass">Copy class</button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnCopyCss">Copy CSS</button>
+            </div>
+          </div>
+
+          <ul class="archive-list" id="archiveList" aria-label="Animation index"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing-section" id="pricing" aria-label="Pricing and plan comparison">
+      <div class="container">
+        <div class="cat-head">
+          <h2>Simple, one-time pricing</h2>
+          <p>Start free with 119 MIT-licensed keyframes. Unlock all 57 Pro FX animations for $15 — with more animations coming in future updates.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-col">
+            <div class="pricing-name-row">
+              <h3 class="pricing-tier-name">Free Core</h3>
+              <span class="pricing-tag">MIT</span>
+            </div>
+            <div class="pricing-price-block">
+              <span class="pricing-price">$0</span>
+            </div>
+            <div class="pricing-cadence">Free forever · No account required</div>
+            <p class="pricing-desc">Core CSS @keyframes for everyday entrances, exits, attention cues, and rotations.</p>
+            <ul class="pricing-features">
+              <li>119 core animations (5 categories)</li>
+              <li>dist/kineframe.min.css (4.83 KB gzip)</li>
+              <li>Interactive playground &amp; timing scrubber</li>
+              <li>Broad Browserslist support, zero JS</li>
+              <li>Personal &amp; commercial use (MIT)</li>
+            </ul>
+            <a class="btn btn--secondary pricing-cta" href="#archive">Browse free catalogue</a>
+          </div>
+
+          <div class="pricing-col is-featured">
+            <div class="pricing-name-row">
+              <h3 class="pricing-tier-name">Kineframe Pro</h3>
+              <span class="pricing-tag is-mark">One-time</span>
+            </div>
+            <div class="pricing-price-block">
+              <span class="pricing-price">$15</span>
+            </div>
+            <div class="pricing-cadence">One-time payment · Lifetime commercial use</div>
+            <p class="pricing-desc">All-in-one kit for solo developers, teams, and agencies shipping commercial and client websites.</p>
+            <ul class="pricing-features">
+              <li>176 animations included (119 Core + 57 Pro FX)</li>
+              <li>kineframe-all.min.css (6.96 KB gzip, 1 file)</li>
+              <li>Unlimited personal, commercial &amp; client projects</li>
+              <li>1 year of updates — more animations coming soon</li>
+            </ul>
+            <a class="btn btn--primary pricing-cta" href="https://codeblocstudio.gumroad.com/l/kineframe-pro" target="_blank" rel="noopener">Get Kineframe Pro</a>
+          </div>
+        </div>
+
+        <div class="pricing-compare-head">
+          <h3>Compare Free vs. Pro</h3>
+          <span>One price, zero subscriptions · Pro CSS is excluded from public bundles</span>
+        </div>
+
+        <div class="pricing-compare-wrap">
+          <table class="pricing-compare">
+            <thead>
+              <tr>
+                <th>Feature</th>
+                <th class="is-col-tier">Free Core</th>
+                <th class="is-col-tier">Kineframe Pro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Price</strong></td>
+                <td>$0</td>
+                <td class="is-col-pro">$15 (one-time)</td>
+              </tr>
+              <tr>
+                <td><strong>Animations in v1.5.0 (live)</strong></td>
+                <td>119</td>
+                <td class="is-col-pro">176 (all-in-one)</td>
+              </tr>
+              <tr>
+                <td><strong>Categories included</strong></td>
+                <td>5 core</td>
+                <td class="is-col-pro">All 8</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Core keyframes (v1.5.0)</strong>
+                  <span class="cmp-feature-note">attention, fades, slides, zooms, rotations</span>
+                </td>
+                <td class="cmp-yes">Included</td>
+                <td class="cmp-yes is-col-pro">Included</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Pro FX keyframes (v1.5.0)</strong>
+                  <span class="cmp-feature-note">clip-reveals, elastic-back, ui-states</span>
+                </td>
+                <td class="cmp-no">WebP preview only</td>
+                <td class="cmp-yes is-col-pro">Full CSS source</td>
+              </tr>
+              <tr>
+                <td><strong>Playground &amp; timing controls</strong></td>
+                <td class="cmp-yes">Included</td>
+                <td class="cmp-yes is-col-pro">Included</td>
+              </tr>
+              <tr>
+                <td><strong>Zero runtime JS &amp; Browserslist compat</strong></td>
+                <td class="cmp-yes">Included</td>
+                <td class="cmp-yes is-col-pro">Included</td>
+              </tr>
+              <tr>
+                <td><strong>Copy / export Pro CSS rules</strong></td>
+                <td class="cmp-no">Locked</td>
+                <td class="cmp-yes is-col-pro">Included</td>
+              </tr>
+              <tr>
+                <td><strong>Personal, commercial &amp; client projects</strong></td>
+                <td>Core animations only</td>
+                <td class="cmp-yes is-col-pro">Unlimited (all releases)</td>
+              </tr>
+              <tr>
+                <td><strong>Updates &amp; support</strong></td>
+                <td>Community</td>
+                <td class="is-col-pro">1 year of updates (more coming soon)</td>
+              </tr>
+              <tr>
+                <td><strong>License</strong></td>
+                <td>MIT License</td>
+                <td class="is-col-pro">Commercial License</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="pricing-footnote">One-time payment, no recurring fees. More animation packs are added in future updates and included free during your 1-year update window. Pro CSS files live in a private package (kineframe-pro) and are never loaded in public demos or browser DevTools.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="grid-footer">
+    <div class="container">
+      <div class="footer-cols">
+        <div>
+          <a class="wordmark" href="./index.html" aria-label="Kineframe home">
+            <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Kineframe</span>
+          </a>
+          <p class="footer-note">CSS motion you drop in and ship. 119 free keyframes + 57 Pro FX across 8 categories, with more animations coming in future updates and zero JavaScript required.</p>
+        </div>
+        <div>
+          <div class="footer-title">Library</div>
+          <ul class="footer-list">
+            <li><a href="./index.html">Playground</a></li>
+            <li><a href="#timing">Timing controls</a></li>
+            <li><a href="#archive">All animations</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="./docs.html">Documentation</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Resources</div>
+          <ul class="footer-list">
+            <li><a href="../DOCUMENTATION.md">Full guide</a></li>
+            <li><a href="../CHANGELOG.md">Changelog</a></li>
+            <li><a href="../manifest.json">Manifest JSON</a></li>
+            <li><a href="../LICENSE">MIT License</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Kineframe 1.5.0. Built for the web, not a single framework.</span>
+        <span>Open source under MIT.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="pro-modal-backdrop" id="proModal" role="dialog" aria-modal="true" aria-labelledby="proModalTitle">
+    <div class="pro-modal">
+      <div class="pro-modal-head">
+        <div>
+          <h2 id="proModalTitle">Unlock Kineframe Pro</h2>
+          <p style="margin:4px 0 0;font-size:var(--text-sm);color:var(--color-muted);">Get all 57 Pro FX + 119 Free Core in one package — with more animations coming soon.</p>
+        </div>
+        <button type="button" class="pro-modal-close" id="btnCloseProModal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="pro-modal-tiers">
+        <div class="pro-tier-card is-featured">
+          <strong>Kineframe Pro — One-Time License</strong>
+          <div class="pro-tier-price">$15</div>
+          <ul>
+            <li>176 animations included (kineframe-all.min.css, 6.96 KB gzip)</li>
+            <li>Pro standalone &amp; add-on bundles + source CSS</li>
+            <li>Unlimited personal, commercial &amp; client projects</li>
+            <li>1 year of updates — more animations coming soon</li>
+          </ul>
+          <a class="btn btn--primary btn--sm" href="https://codeblocstudio.gumroad.com/l/kineframe-pro" target="_blank" rel="noopener">Get Kineframe Pro</a>
+        </div>
+      </div>
+      <p style="margin:0;font-size:var(--text-xs);color:var(--color-muted);">Pro CSS files live in a private package and are never exposed in public bundles or browser DevTools.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
+
+  <script src="./manifest-data.js"></script>
+  <script>
+    (function () {
+      const data = window.KINEFRAME_MANIFEST;
+      if (!data || !Array.isArray(data.animations)) return;
+
+      const toast = document.getElementById('toast');
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(showToast._t);
+        showToast._t = setTimeout(() => toast.classList.remove('show'), 1400);
+      }
+      function copyText(text, label) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => {});
+        }
+      }
+
+      const heroSeq = ['kf-fade-in-up', 'kf-zoom-in', 'kf-swirl-in', 'kf-slide-in-right', 'kf-pulse'];
+      let heroIdx = 0;
+      const heroSpecimen = document.getElementById('heroSpecimen');
+      const heroCaption = document.getElementById('heroSpecCaption');
+      function cycleHero() {
+        const cls = heroSeq[heroIdx % heroSeq.length];
+        heroIdx += 1;
+        heroSpecimen.className = 'field-specimen';
+        void heroSpecimen.offsetWidth;
+        heroSpecimen.className = `field-specimen ${cls}`;
+        heroCaption.textContent = `${cls}, click to replay`;
+      }
+      document.getElementById('heroFieldStage').addEventListener('click', cycleHero);
+      document.getElementById('heroFieldStage').addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); cycleHero(); }
+      });
+
+      const STORAGE_KEY = 'kineframe_saved_v1';
+      let savedSet = new Set();
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) savedSet = new Set(JSON.parse(raw));
+      } catch (e) {}
+
+      function persistSaved() {
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...savedSet])); } catch (e) {}
+        document.getElementById('btnSavedFilter').textContent = `Saved (${savedSet.size})`;
+        const saveBtn = document.getElementById('btnSaveAnim');
+        const isSaved = savedSet.has(state.selected.className);
+        saveBtn.textContent = isSaved ? 'Saved' : 'Save';
+        saveBtn.classList.toggle('active', isSaved);
+      }
+
+      const state = {
+        cat: 'all',
+        quickFilter: 'all',
+        q: '',
+        duration: 0.7,
+        delay: 0,
+        easing: '',
+        direction: '',
+        subject: 'auto',
+        loop: false,
+        paused: false,
+        reduceMotion: false,
+        filtered: [],
+        selected: data.animations.find((a) => a.className === 'kf-fade-in-up') || data.animations[0],
+      };
+
+      const catDirectory = document.getElementById('catDirectory');
+      const archiveList = document.getElementById('archiveList');
+      const previewStage = document.getElementById('previewStage');
+      const pvTitle = document.getElementById('pvTitle');
+      const pvPosition = document.getElementById('pvPosition');
+      const pvCat = document.getElementById('pvCat');
+      const pvTier = document.getElementById('pvTier');
+      const pvCode = document.getElementById('pvCode');
+      const resultsSummary = document.getElementById('resultsSummary');
+      const searchInput = document.getElementById('archiveSearch');
+      const btnPause = document.getElementById('btnPause');
+
+      const markSlider = document.getElementById('markSlider');
+      const delaySlider = document.getElementById('delaySlider');
+      const markNum = document.getElementById('markDurationNum');
+      const delayNum = document.getElementById('delayNum');
+      const durFill = document.getElementById('durFill');
+      const delayFill = document.getElementById('delayFill');
+      const markLiveBox = document.getElementById('markLiveBox');
+      const markLiveLabel = document.getElementById('markLiveLabel');
+      const markLiveMeta = document.getElementById('markLiveMeta');
+
+      function fillScale(trackEl, ratio) {
+        const clamped = Math.max(0, Math.min(1, ratio));
+        const w = trackEl.parentElement.getBoundingClientRect().width;
+        if (!w) return clamped;
+        const thumbHalf = 12;
+        return (thumbHalf + (w - thumbHalf * 2) * clamped) / w;
+      }
+
+      function syncSliders() {
+        const durRatio = (state.duration - 0.2) / (2.5 - 0.2);
+        const delRatio = state.delay / 1.5;
+        durFill.style.transform = `scaleX(${fillScale(durFill, durRatio)})`;
+        delayFill.style.transform = `scaleX(${fillScale(delayFill, delRatio)})`;
+        markNum.textContent = `${state.duration.toFixed(2)}s`;
+        delayNum.textContent = `${state.delay.toFixed(1)}s`;
+        markLiveMeta.textContent = `${state.duration.toFixed(2)}s duration, ${state.delay.toFixed(1)}s delay`;
+        markSlider.value = state.duration;
+        delaySlider.value = state.delay;
+        document.querySelectorAll('.preset-btn').forEach((b) => {
+          b.classList.toggle('active', Math.abs(parseFloat(b.dataset.dur) - state.duration) < 0.01);
+        });
+        document.querySelectorAll('.mark-tick-btn').forEach((b) => {
+          b.classList.toggle('active', Math.abs(parseFloat(b.dataset.dur) - state.duration) < 0.01);
+        });
+      }
+      window.addEventListener('resize', syncSliders);
+
+      function applyLiveVars(el) {
+        el.style.setProperty('--kf-duration', `${state.duration}s`);
+        el.style.setProperty('--kf-delay', `${state.delay}s`);
+        if (state.easing) el.style.setProperty('--kf-easing', state.easing);
+        else el.style.removeProperty('--kf-easing');
+        if (state.direction) el.style.setProperty('--kf-direction', state.direction);
+        else el.style.removeProperty('--kf-direction');
+        el.style.setProperty('--kf-iterations', state.loop ? 'infinite' : '1');
+        el.style.setProperty('--kf-play-state', state.paused ? 'paused' : 'running');
+      }
+
+      function buildHtmlSnippet(anim) {
+        const parts = [`--kf-duration: ${state.duration.toFixed(2)}s`];
+        if (state.delay > 0) parts.push(`--kf-delay: ${state.delay.toFixed(1)}s`);
+        if (state.easing) parts.push(`--kf-easing: ${state.easing}`);
+        if (state.direction) parts.push(`--kf-direction: ${state.direction}`);
+        if (state.loop) parts.push('--kf-iterations: infinite');
+        const label = state.subject === 'button' ? 'Action' : 'Kineframe';
+        const tag = state.subject === 'button' ? 'button' : 'div';
+        return `<${tag} class="${anim.className}" style="${parts.join('; ')};">${label}</${tag}>`;
+      }
+
+      const LOCK_SVG = '<svg class="lock-ico" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5 6V4.5a3 3 0 0 1 6 0V6h1.25c.41 0 .75.34.75.75v6.5c0 .41-.34.75-.75.75h-8.5A.75.75 0 0 1 3 13.25v-6.5C3 6.34 3.34 6 3.75 6H5Zm1.5 0h3V4.5a1.5 1.5 0 0 0-3 0V6Z"/></svg>';
+      const proModal = document.getElementById('proModal');
+      function openProModal() { proModal.classList.add('open'); }
+      function closeProModal() { proModal.classList.remove('open'); }
+      document.getElementById('btnCloseProModal').addEventListener('click', closeProModal);
+      document.getElementById('btnHeroUnlock').addEventListener('click', openProModal);
+      proModal.addEventListener('click', (e) => { if (e.target === proModal) closeProModal(); });
+
+      function isLocked(anim) {
+        return anim.plan === 'pro' || anim.locked === true;
+      }
+
+      function replayMarkBox() {
+        const a = state.selected;
+        if (isLocked(a)) {
+          markLiveLabel.textContent = `${a.className} (Pro locked)`;
+          markLiveBox.className = 'mark-live-box';
+          return;
+        }
+        markLiveLabel.textContent = a.className;
+        markLiveBox.className = 'mark-live-box';
+        void markLiveBox.offsetWidth;
+        markLiveBox.className = `mark-live-box ${a.className}`;
+        applyLiveVars(markLiveBox);
+      }
+
+      function buildPv(anim) {
+        let el;
+        if (state.subject === 'box') {
+          el = document.createElement('div');
+          el.className = `pv-box pv-target ${anim.className}`;
+        } else if (state.subject === 'button') {
+          el = document.createElement('button');
+          el.type = 'button';
+          el.className = `pv-button-demo pv-target ${anim.className}`;
+          el.textContent = 'Continue';
+        } else if (state.subject === 'card') {
+          el = document.createElement('div');
+          el.className = `pv-card-demo pv-target ${anim.className}`;
+          el.innerHTML = '<strong>Kineframe card</strong><span>Preview UI states, entrances, and exits.</span>';
+        } else if (state.subject === 'text') {
+          el = document.createElement('div');
+          el.className = `pv-text pv-target ${anim.className}`;
+          el.textContent = 'Kineframe';
+        } else if (anim.category === 'typography') {
+          el = document.createElement('div');
+          el.className = `pv-text pv-target ${anim.className}`;
+          el.textContent = 'Kineframe';
+        } else if (anim.category === 'backgrounds' && /gradient|aurora|grid|spotlight/.test(anim.name)) {
+          el = document.createElement('div');
+          el.className = `pv-bg pv-target ${anim.className}`;
+        } else if (anim.category === 'svg-borders' && /stroke|dash/.test(anim.name)) {
+          const ns = 'http://www.w3.org/2000/svg';
+          el = document.createElementNS(ns, 'svg');
+          el.setAttribute('viewBox', '0 0 80 80');
+          el.setAttribute('class', 'pv-svg');
+          el.setAttribute('aria-hidden', 'true');
+          const c = document.createElementNS(ns, 'circle');
+          c.setAttribute('cx', '40');
+          c.setAttribute('cy', '40');
+          c.setAttribute('r', '26');
+          c.setAttribute('pathLength', '100');
+          c.setAttribute('class', `pv-target ${anim.className}`);
+          el.appendChild(c);
+        } else if (anim.category === 'loaders' && /spin|dual-ring/.test(anim.name)) {
+          el = document.createElement('div');
+          el.className = `pv-ring pv-target ${anim.className}`;
+        } else {
+          el = document.createElement('div');
+          el.className = `pv-box pv-target ${anim.className}`;
+        }
+        applyLiveVars(el);
+        return el;
+      }
+
+      const btnCopyHtml = document.getElementById('btnCopyHtml');
+      const btnCopyClass = document.getElementById('btnCopyClass');
+      const btnCopyCss = document.getElementById('btnCopyCss');
+      const proPreviewBar = document.getElementById('proPreviewBar');
+      const easingSelect = document.getElementById('easingSelect');
+      const dirSelect = document.getElementById('dirSelect');
+      const subjectBtns = Array.from(document.querySelectorAll('#subjectStrip .sub-btn'));
+      document.getElementById('btnBarUnlock').addEventListener('click', openProModal);
+
+      function renderLockedFallback(anim) {
+        const box = document.createElement('div');
+        box.className = 'pv-locked-stage';
+        box.innerHTML = `
+          <span class="pv-locked-badge">${LOCK_SVG} Pro Animation</span>
+          <h4 class="pv-locked-title">${anim.className}</h4>
+          <p class="pv-locked-desc">This Pro animation is excluded from the public bundle and cannot be inspected in DevTools.</p>
+          <button type="button" class="btn btn--primary btn--sm" id="btnStageUnlock">Unlock Kineframe Pro</button>
+        `;
+        box.querySelector('#btnStageUnlock').addEventListener('click', (e) => {
+          e.stopPropagation();
+          openProModal();
+        });
+        return box;
+      }
+
+      function renderPreview(scrollIntoView) {
+        const a = state.selected;
+        const locked = isLocked(a);
+        pvTitle.textContent = a.className;
+        pvCat.textContent = a.categoryLabel;
+        pvTier.textContent = `Tier ${a.tier}, ${locked ? 'Pro (Locked)' : 'Free'}`;
+        const idx = state.filtered.findIndex((x) => x.className === a.className);
+        pvPosition.textContent = idx >= 0 ? `${idx + 1} / ${state.filtered.length}` : `${state.filtered.length} shown`;
+
+        if (locked) {
+          if (previewStage.dataset.lockedCls !== a.className || !previewStage.querySelector('img.pv-locked-webp')) {
+            previewStage.innerHTML = '';
+            previewStage.dataset.lockedCls = a.className;
+            previewStage.classList.add('is-locked-stage');
+            previewStage.setAttribute('aria-label', `Preview ${a.className} (Pro locked) — click to unlock`);
+            const img = document.createElement('img');
+            img.className = 'pv-locked-webp';
+            img.src = `./previews/pro/${a.className}.webp`;
+            img.alt = `${a.className} animated preview`;
+            img.width = 400;
+            img.height = 200;
+            img.draggable = false;
+            img.addEventListener('error', () => {
+              previewStage.classList.remove('is-locked-stage');
+              previewStage.dataset.lockedCls = '';
+              previewStage.innerHTML = '';
+              previewStage.appendChild(renderLockedFallback(a));
+            });
+            const badge = document.createElement('span');
+            badge.className = 'pv-locked-corner';
+            badge.innerHTML = `${LOCK_SVG} Pro Preview`;
+            previewStage.appendChild(img);
+            previewStage.appendChild(badge);
+          }
+          proPreviewBar.classList.add('visible');
+
+          pvCode.classList.add('is-locked');
+          pvCode.textContent = `/* Pro animation (${a.className}) — animated WebP preview only. Unlock Kineframe Pro for @keyframes & CSS. */`;
+          btnCopyHtml.disabled = true;
+          btnCopyClass.disabled = true;
+          btnCopyCss.disabled = true;
+          easingSelect.disabled = true;
+          dirSelect.disabled = true;
+          btnPause.disabled = true;
+          subjectBtns.forEach((b) => { b.disabled = true; });
+        } else {
+          previewStage.dataset.lockedCls = '';
+          previewStage.innerHTML = '';
+          previewStage.classList.remove('is-locked-stage');
+          previewStage.setAttribute('aria-label', 'Replay selected animation');
+          proPreviewBar.classList.remove('visible');
+
+          pvCode.classList.remove('is-locked');
+          pvCode.textContent = `${buildHtmlSnippet(a)}\n\n${a.snippet}`;
+          btnCopyHtml.disabled = false;
+          btnCopyClass.disabled = false;
+          btnCopyCss.disabled = false;
+          easingSelect.disabled = false;
+          dirSelect.disabled = false;
+          btnPause.disabled = false;
+          subjectBtns.forEach((b) => { b.disabled = false; });
+          previewStage.appendChild(buildPv(a));
+        }
+
+        replayMarkBox();
+        persistSaved();
+        document.querySelectorAll('.archive-row').forEach((r) => {
+          const active = r.dataset.cls === a.className;
+          r.classList.toggle('active', active);
+          if (active && scrollIntoView) r.scrollIntoView({ block: 'nearest' });
+        });
+      }
+
+      function renderDirectory() {
+        catDirectory.innerHTML = '';
+        const items = [
+          { id: 'all', label: 'All categories', count: data.totalAnimations, plan: 'all' },
+          ...data.categories,
+        ];
+        items.forEach((it) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          const isProCat = it.plan === 'pro';
+          b.className = `cat-cell${isProCat ? ' is-pro' : ''}${state.cat === it.id ? ' active' : ''}`;
+          const meta = it.plan === 'all'
+            ? `${it.count}`
+            : isProCat
+              ? `${LOCK_SVG} ${it.count} · Pro`
+              : `${it.count} · Free`;
+          b.innerHTML = `<span class="cat-cell-name">${it.label}</span><span class="cat-cell-meta">${meta}</span>`;
+          b.addEventListener('click', () => {
+            state.cat = it.id;
+            renderDirectory();
+            renderList();
+          });
+          catDirectory.appendChild(b);
+        });
+      }
+
+      function resetAllFilters() {
+        state.cat = 'all';
+        state.quickFilter = 'all';
+        state.q = '';
+        searchInput.value = '';
+        document.querySelectorAll('#tierFilters .qf-btn').forEach((b) => {
+          b.classList.toggle('active', b.dataset.filter === 'all');
+        });
+        renderDirectory();
+        renderList();
+      }
+
+      function renderList() {
+        const q = state.q.trim().toLowerCase();
+        const rows = data.animations.filter((a) => {
+          if (state.cat !== 'all' && a.category !== state.cat) return false;
+          if (state.quickFilter === 'tier-A' && a.tier !== 'A') return false;
+          if (state.quickFilter === 'tier-B' && a.tier !== 'B') return false;
+          if (state.quickFilter === 'plan-free' && a.plan !== 'free') return false;
+          if (state.quickFilter === 'plan-pro' && a.plan !== 'pro') return false;
+          if (state.quickFilter === 'saved' && !savedSet.has(a.className)) return false;
+          if (q && !a.name.includes(q) && !a.className.includes(q) && !a.categoryLabel.toLowerCase().includes(q)) return false;
+          return true;
+        });
+        state.filtered = rows;
+        resultsSummary.textContent = `${rows.length} of ${data.totalAnimations} animations`;
+        const curIdx = rows.findIndex((x) => x.className === state.selected.className);
+        pvPosition.textContent = curIdx >= 0 ? `${curIdx + 1} / ${rows.length}` : `0 / ${rows.length}`;
+        archiveList.innerHTML = '';
+        if (rows.length === 0) {
+          const li = document.createElement('li');
+          li.className = 'empty-row';
+          li.innerHTML = `<span>${state.quickFilter === 'saved' ? 'No saved animations yet. Select any animation and press Save.' : 'No animations match your filters.'}</span>`;
+          const resetBtn = document.createElement('button');
+          resetBtn.type = 'button';
+          resetBtn.className = 'btn btn--secondary btn--sm';
+          resetBtn.textContent = 'Reset filters';
+          resetBtn.addEventListener('click', resetAllFilters);
+          li.appendChild(resetBtn);
+          archiveList.appendChild(li);
+          return;
+        }
+        const frag = document.createDocumentFragment();
+        rows.forEach((a) => {
+          const li = document.createElement('li');
+          const btn = document.createElement('button');
+          const locked = isLocked(a);
+          btn.type = 'button';
+          btn.className = `archive-row${locked ? ' is-locked' : ''}${state.selected.className === a.className ? ' active' : ''}`;
+          btn.dataset.cls = a.className;
+          const savedTag = savedSet.has(a.className) ? ' (Saved)' : '';
+          const lockHtml = locked ? `${LOCK_SVG}<span class="pro-pill">Pro</span>` : '';
+          btn.innerHTML = `<span class="ar-name">${lockHtml}${a.name}${savedTag}</span><span class="ar-cat">${a.categoryLabel}</span><span class="ar-tier">Tier ${a.tier}</span><span class="ar-dur">${a.defaults.duration}</span>`;
+          btn.addEventListener('click', () => { state.selected = a; renderPreview(false); });
+          li.appendChild(btn);
+          frag.appendChild(li);
+        });
+        archiveList.appendChild(frag);
+      }
+
+      function stepAnimation(delta) {
+        if (!state.filtered.length) return;
+        const idx = state.filtered.findIndex((a) => a.className === state.selected.className);
+        const nextIdx = idx < 0 ? 0 : (idx + delta + state.filtered.length) % state.filtered.length;
+        state.selected = state.filtered[nextIdx];
+        renderPreview(true);
+      }
+
+      function toggleSave() {
+        const cls = state.selected.className;
+        if (savedSet.has(cls)) {
+          savedSet.delete(cls);
+          showToast(`Removed ${cls}`);
+        } else {
+          savedSet.add(cls);
+          showToast(`Saved ${cls}`);
+        }
+        persistSaved();
+        renderList();
+      }
+
+      function setDuration(val) {
+        state.duration = val;
+        syncSliders();
+        renderPreview(false);
+      }
+
+      markSlider.addEventListener('input', (e) => setDuration(parseFloat(e.target.value)));
+      delaySlider.addEventListener('input', (e) => {
+        state.delay = parseFloat(e.target.value);
+        syncSliders();
+        renderPreview(false);
+      });
+      document.querySelectorAll('[data-dur]').forEach((btn) => {
+        btn.addEventListener('click', () => setDuration(parseFloat(btn.dataset.dur)));
+      });
+      document.getElementById('btnMarkReplay').addEventListener('click', () => { renderPreview(false); cycleHero(); });
+      document.getElementById('btnMarkReset').addEventListener('click', () => {
+        state.duration = 0.7;
+        state.delay = 0;
+        state.easing = '';
+        state.direction = '';
+        document.getElementById('easingSelect').value = '';
+        document.getElementById('dirSelect').value = '';
+        syncSliders();
+        renderPreview(false);
+      });
+
+      document.querySelectorAll('#tierFilters .qf-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.quickFilter = btn.dataset.filter;
+          document.querySelectorAll('#tierFilters .qf-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderList();
+        });
+      });
+
+      document.querySelectorAll('#subjectStrip .sub-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.subject = btn.dataset.subject;
+          document.querySelectorAll('#subjectStrip .sub-btn').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          renderPreview(false);
+        });
+      });
+
+      document.getElementById('easingSelect').addEventListener('change', (e) => {
+        state.easing = e.target.value;
+        renderPreview(false);
+      });
+      document.getElementById('dirSelect').addEventListener('change', (e) => {
+        state.direction = e.target.value;
+        renderPreview(false);
+      });
+      document.getElementById('btnPrev').addEventListener('click', () => stepAnimation(-1));
+      document.getElementById('btnNext').addEventListener('click', () => stepAnimation(1));
+      document.getElementById('btnPause').addEventListener('click', () => {
+        state.paused = !state.paused;
+        btnPause.textContent = state.paused ? 'Play' : 'Pause';
+        previewStage.querySelectorAll('.pv-target').forEach(applyLiveVars);
+        applyLiveVars(markLiveBox);
+      });
+      document.getElementById('btnSaveAnim').addEventListener('click', toggleSave);
+      document.getElementById('btnResetFilters').addEventListener('click', resetAllFilters);
+
+      document.getElementById('btnLoopToggle').addEventListener('click', (e) => {
+        state.loop = !state.loop;
+        e.target.classList.toggle('active', state.loop);
+        e.target.textContent = state.loop ? 'Loop: infinite' : 'Loop: once';
+        renderPreview(false);
+      });
+
+      document.getElementById('btnReduceToggle').addEventListener('click', (e) => {
+        state.reduceMotion = !state.reduceMotion;
+        document.body.classList.toggle('reduce-motion-sim', state.reduceMotion);
+        e.target.classList.toggle('active', state.reduceMotion);
+        e.target.textContent = state.reduceMotion ? 'Motion reduced' : 'Reduce motion';
+      });
+
+      searchInput.addEventListener('input', (e) => { state.q = e.target.value; renderList(); });
+      document.getElementById('btnReplay').addEventListener('click', () => renderPreview(false));
+      previewStage.addEventListener('click', () => {
+        if (isLocked(state.selected)) openProModal();
+        else renderPreview(false);
+      });
+      previewStage.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          if (isLocked(state.selected)) openProModal();
+          else renderPreview(false);
+        }
+      });
+      btnCopyHtml.addEventListener('click', () => {
+        if (isLocked(state.selected)) { openProModal(); return; }
+        copyText(buildHtmlSnippet(state.selected), 'Copied HTML snippet');
+      });
+      btnCopyClass.addEventListener('click', () => {
+        if (isLocked(state.selected)) { openProModal(); return; }
+        copyText(state.selected.className, `Copied ${state.selected.className}`);
+      });
+      btnCopyCss.addEventListener('click', () => {
+        if (isLocked(state.selected)) { openProModal(); return; }
+        copyText(state.selected.snippet, 'Copied CSS rule');
+      });
+
+      // Keyboard shortcuts (ignored while typing inside inputs/selects)
+      document.addEventListener('keydown', (e) => {
+        const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+        if (tag === 'input' || tag === 'textarea' || tag === 'select') return;
+        if (e.key === '/') {
+          e.preventDefault();
+          searchInput.focus();
+        } else if (e.key === ' ') {
+          e.preventDefault();
+          renderPreview(false);
+        } else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+          e.preventDefault();
+          stepAnimation(1);
+        } else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+          e.preventDefault();
+          stepAnimation(-1);
+        } else if (e.key.toLowerCase() === 's') {
+          e.preventDefault();
+          toggleSave();
+        }
+      });
+
+      syncSliders();
+      renderDirectory();
+      renderList();
+      renderPreview(false);
+    })();
+  </script>
+</body>
+</html>
