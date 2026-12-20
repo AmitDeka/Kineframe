@@ -8,7 +8,11 @@ const SITE = path.join(ROOT, 'site');
 const SITE_DIST = path.join(SITE, 'dist');
 
 const DEFAULT_BASE_URL = 'https://amitdeka.github.io/Kineframe/demo/';
-const RAW_SITE_URL = (process.env.SITE_URL || '').trim();
+const RAW_SITE_URL = (
+  process.env.SITE_URL ||
+  (process.env.NETLIFY === 'true' ? process.env.URL : '') ||
+  ''
+).trim();
 const NORMALIZED_SITE_URL = RAW_SITE_URL
   ? `${RAW_SITE_URL.replace(/\/+$/, '')}/`
   : '';
@@ -42,18 +46,23 @@ const HEADERS_CONTENT = `/*
 
 function rewriteHtml(html) {
   let out = html
-    .replaceAll('../dist/', './dist/')
+    .replaceAll('href="../dist/', 'href="/dist/')
+    .replaceAll('href="./favicon.svg"', 'href="/favicon.svg"')
+    .replaceAll('href="./grid/', 'href="/grid/')
+    .replaceAll('src="./grid/', 'src="/grid/')
+    .replaceAll('src="./manifest-data.js"', 'src="/manifest-data.js"')
+    .replaceAll('`./previews/pro/', '`/previews/pro/')
     .replaceAll('href="./index.html#', 'href="/#')
     .replaceAll('href="./index.html"', 'href="/"')
-    .replaceAll('href="./docs.html#', 'href="/docs#')
-    .replaceAll('href="./docs.html"', 'href="/docs"')
-    .replaceAll('href="./cheatsheet.html#', 'href="/cheatsheet#')
-    .replaceAll('href="./cheatsheet.html"', 'href="/cheatsheet"');
+    .replaceAll('href="./docs.html#', 'href="/docs/#')
+    .replaceAll('href="./docs.html"', 'href="/docs/"')
+    .replaceAll('href="./cheatsheet.html#', 'href="/cheatsheet/#')
+    .replaceAll('href="./cheatsheet.html"', 'href="/cheatsheet/"');
 
   if (NORMALIZED_SITE_URL) {
     out = out
-      .replaceAll(`${DEFAULT_BASE_URL}docs.html`, `${NORMALIZED_SITE_URL}docs`)
-      .replaceAll(`${DEFAULT_BASE_URL}cheatsheet.html`, `${NORMALIZED_SITE_URL}cheatsheet`)
+      .replaceAll(`${DEFAULT_BASE_URL}docs.html`, `${NORMALIZED_SITE_URL}docs/`)
+      .replaceAll(`${DEFAULT_BASE_URL}cheatsheet.html`, `${NORMALIZED_SITE_URL}cheatsheet/`)
       .replaceAll(DEFAULT_BASE_URL, NORMALIZED_SITE_URL);
   }
 
@@ -63,8 +72,8 @@ function rewriteHtml(html) {
 function rewriteSeoFile(content) {
   if (!NORMALIZED_SITE_URL) return content;
   return content
-    .replaceAll(`${DEFAULT_BASE_URL}docs.html`, `${NORMALIZED_SITE_URL}docs`)
-    .replaceAll(`${DEFAULT_BASE_URL}cheatsheet.html`, `${NORMALIZED_SITE_URL}cheatsheet`)
+    .replaceAll(`${DEFAULT_BASE_URL}docs.html`, `${NORMALIZED_SITE_URL}docs/`)
+    .replaceAll(`${DEFAULT_BASE_URL}cheatsheet.html`, `${NORMALIZED_SITE_URL}cheatsheet/`)
     .replaceAll(DEFAULT_BASE_URL, NORMALIZED_SITE_URL);
 }
 
@@ -83,10 +92,17 @@ async function buildSite() {
     throw new Error(`Pro/backlog files leaked into site/dist/categories: ${leaks.join(', ')}`);
   }
 
-  for (const file of ['index.html', 'docs.html', 'cheatsheet.html']) {
-    const filePath = path.join(SITE, file);
-    const html = await fs.readFile(filePath, 'utf8');
-    await fs.writeFile(filePath, rewriteHtml(html), 'utf8');
+  // Output /docs/ and /cheatsheet/ folder indexes so Netlify Pretty URLs serve 200 with zero 301s
+  const indexHtml = await fs.readFile(path.join(SITE, 'index.html'), 'utf8');
+  await fs.writeFile(path.join(SITE, 'index.html'), rewriteHtml(indexHtml), 'utf8');
+
+  for (const name of ['docs', 'cheatsheet']) {
+    const srcHtmlPath = path.join(SITE, `${name}.html`);
+    const html = await fs.readFile(srcHtmlPath, 'utf8');
+    const dir = path.join(SITE, name);
+    await fs.mkdir(dir, { recursive: true });
+    await fs.writeFile(path.join(dir, 'index.html'), rewriteHtml(html), 'utf8');
+    await fs.rm(srcHtmlPath);
   }
 
   for (const file of ['robots.txt', 'sitemap.xml']) {
@@ -97,8 +113,8 @@ async function buildSite() {
 
   await fs.writeFile(path.join(SITE, '_headers'), HEADERS_CONTENT, 'utf8');
 
-  console.log(`Built Cloudflare site output in ./site/`);
-  console.log(`  SEO base URL: ${NORMALIZED_SITE_URL || `${DEFAULT_BASE_URL} (set SITE_URL env var to override)`}`);
+  console.log(`Built static site output in ./site/`);
+  console.log(`  SEO base URL: ${NORMALIZED_SITE_URL || `${DEFAULT_BASE_URL} (set SITE_URL or Netlify URL env var to override)`}`);
 }
 
 buildSite().catch((err) => {
