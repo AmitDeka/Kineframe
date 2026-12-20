@@ -1,4 +1,4 @@
-# Kineframe Documentation (v1.5.0)
+# Kineframe Documentation (v1.5.1)
 
 Complete guide to installing, configuring, customizing, and shipping **Kineframe** — a pure-CSS `@keyframes` animation library with **176 animations across 8 categories** (`119` Free Core + `57` Pro FX), zero JavaScript dependency, broad cross-browser compatibility, and more animations coming in future updates.
 
@@ -25,7 +25,7 @@ Complete guide to installing, configuring, customizing, and shipping **Kineframe
 
 ## 1. Overview & Metrics
 
-- **Total animations (v1.5.0):** `176` `.kf-*` classes (`178` `@keyframes`, including 2 self-contained `@supports` fallbacks)
+- **Total animations (v1.5.1):** `176` `.kf-*` classes (`178` `@keyframes`, including 2 self-contained `@supports` fallbacks)
 - **Categories:** `8` modular stylesheets (`5` Free Core + `3` Pro FX)
 - **Compatibility Tiers:**
   - **Tier A (`universal`):** `153` animations using pure `transform` and `opacity`
@@ -48,10 +48,10 @@ Copy `dist/kineframe.min.css` into your project and include it in `<head>`:
 ### Option B — CDN (after publishing to npm/GitHub)
 ```html
 <!-- jsDelivr -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/kineframe@1.5.0/dist/kineframe.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/kineframe@1.5.1/dist/kineframe.min.css" />
 
 <!-- unpkg -->
-<link rel="stylesheet" href="https://unpkg.com/kineframe@1.5.0/dist/kineframe.min.css" />
+<link rel="stylesheet" href="https://unpkg.com/kineframe@1.5.1/dist/kineframe.min.css" />
 ```
 
 ### Option C — npm / pnpm / yarn
@@ -386,9 +386,9 @@ import 'kineframe/categories/fades/min'; // Single standalone category
 ```
 
 ### CDNs (`jsDelivr`, `unpkg`, `cdnjs`)
-- **jsDelivr & unpkg** mirror npm releases automatically once published (pin `@1.5.0` for immutable caching):
-  - `https://cdn.jsdelivr.net/npm/kineframe@1.5.0/dist/kineframe.min.css`
-  - `https://unpkg.com/kineframe@1.5.0/dist/kineframe.min.css`
+- **jsDelivr & unpkg** mirror npm releases automatically once published (pin `@1.5.1` for immutable caching):
+  - `https://cdn.jsdelivr.net/npm/kineframe@1.5.1/dist/kineframe.min.css`
+  - `https://unpkg.com/kineframe@1.5.1/dist/kineframe.min.css`
 - **cdnjs** uses manual submission with adoption thresholds and will follow after the npm release.
 
 ### Source Maps (`.map`)

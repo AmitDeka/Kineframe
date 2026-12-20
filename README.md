@@ -24,9 +24,9 @@ import 'kineframe/categories/fades/min'; // Single standalone category
 
 ### CDN (jsDelivr / unpkg)
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/kineframe@1.5.0/dist/kineframe.min.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/kineframe@1.5.1/dist/kineframe.min.css" />
 <!-- or -->
-<link rel="stylesheet" href="https://unpkg.com/kineframe@1.5.0/dist/kineframe.min.css" />
+<link rel="stylesheet" href="https://unpkg.com/kineframe@1.5.1/dist/kineframe.min.css" />
 ```
 
 ### HTML Drop-In

@@ -2,6 +2,15 @@
 
 All notable changes to Kineframe are documented in this file.
 
+## [1.5.1] - 2026-12-20
+
+### Fixed & Updated
+- Updated `package.json` `homepage` and `README.md` live links to `https://kineframe.netlify.app/` (ready for npm metadata refresh on publish).
+- Synced `demo/robots.txt` and root `robots.txt` (`Allow: /`, `Disallow: /pro/`, `Sitemap: https://kineframe.netlify.app/sitemap.xml`) and updated `sitemap.xml` URLs.
+- Shortened homepage meta description to `139` chars for Bing/Google snippet limits and added Google Search Console verification tag.
+- Added Netlify deployment config (`netlify.toml`, `scripts/build-site.mjs`), external `.map` source maps on Free Core minified CSS bundles, and refocused docs on vanilla CSS, npm, and CDN delivery.
+- Fixed mobile playground overflow on `375px` viewports and added responsive mobile menu drawer + Kineframe scroll-reveal animations.
+
 ## [1.5.0] - 2026-12-19
 
 ### Added
