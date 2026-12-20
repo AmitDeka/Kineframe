@@ -269,9 +269,10 @@ async function build() {
   const freeCount = animations.filter((a) => a.plan === 'free').length;
   const proCount = animations.filter((a) => a.plan === 'pro').length;
 
+  const pkg = JSON.parse(await fs.readFile(path.join(ROOT, 'package.json'), 'utf8'));
   const manifest = {
     name: 'kineframe',
-    version: '1.5.1',
+    version: pkg.version,
     prefix: 'kf-',
     totalAnimations: animations.length,
     freeAnimations: freeCount,
@@ -299,7 +300,7 @@ async function build() {
     'utf8'
   );
 
-  console.log(`Built Kineframe v1.5.1 successfully:`);
+  console.log(`Built Kineframe v${pkg.version} successfully:`);
   console.log(`  Animations: ${animations.length} (${freeCount} free, ${proCount} pro locked) across ${categoriesSummary.length} categories`);
   console.log(`  Tier A (universal): ${animations.filter((a) => a.tier === 'A').length}`);
   console.log(`  Tier B (prefixed+fallback): ${animations.filter((a) => a.tier === 'B').length}`);

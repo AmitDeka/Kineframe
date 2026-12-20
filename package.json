@@ -58,6 +58,8 @@
     "build:site": "npm run build && node scripts/build-site.mjs",
     "check": "node scripts/check.mjs",
     "verify": "npm run build && npm run check",
+    "sync-version": "node scripts/sync-version.mjs",
+    "version": "node scripts/sync-version.mjs && npm run build && git add README.md DOCUMENTATION.md demo/index.html demo/docs.html demo/cheatsheet.html manifest.json demo/manifest-data.js",
     "prepublishOnly": "npm run verify"
   },
   "publishConfig": {

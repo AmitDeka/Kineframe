@@ -100,7 +100,7 @@ Copy only the files you need from `dist/categories/`:
 | `dist/kineframe.modern.css` | No | No | 60.60 KB | 5.82 KB | Debugging clean unprefixed CSS |
 | `dist/categories/*.min.css` | Yes | Yes | ~1–12 KB | ~0.5–2 KB | Ultra-lean pages needing only 1–2 categories |
 
-### Kineframe Pro Bundles (Inside the `kineframe-pro-v1.5.0.zip` Package)
+### Kineframe Pro Bundles (Inside the `kineframe-pro-v1.5.1.zip` Package)
 
 | Pro ZIP File | What’s Inside | Size (Raw / Gzip) | When to Use It |
 | :--- | :--- | :---: | :--- |
