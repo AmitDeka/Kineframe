@@ -66,10 +66,10 @@ You don’t need to link category files in HTML — just link `dist/kineframe.mi
 - **Tier B (`prefixed-fallback`):** Uses `clip-path`, `filter`, 3D `perspective`, or SVG strokes with `-webkit-` prefixes and safe `@supports` fallbacks.
 
 ## Documentation
-For full installation options, bundle sizes, CSS custom properties, every utility/modifier class, vanilla CSS/npm/CDN delivery, source maps, accessibility, and troubleshooting, open the styled in-site docs at [amitdeka.github.io/Kineframe/demo/docs.html](https://amitdeka.github.io/Kineframe/demo/docs.html) or read [DOCUMENTATION.md](https://github.com/AmitDeka/Kineframe/blob/main/DOCUMENTATION.md).
+For full installation options, bundle sizes, CSS custom properties, every utility/modifier class, vanilla CSS/npm/CDN delivery, source maps, accessibility, and troubleshooting, open the styled in-site docs at [kineframe.netlify.app/docs/](https://kineframe.netlify.app/docs/) or read [DOCUMENTATION.md](https://github.com/AmitDeka/Kineframe/blob/main/DOCUMENTATION.md).
 
 ## Interactive Playground
-Try the live playground at [amitdeka.github.io/Kineframe/demo/](https://amitdeka.github.io/Kineframe/demo/) (or open `demo/index.html` locally) to browse, search, filter, tune speed/easing/delay, inspect browser tier badges, toggle reduced-motion, and copy ready-to-use CSS/HTML snippets.
+Try the live playground at [kineframe.netlify.app](https://kineframe.netlify.app/) (or open `demo/index.html` locally) to browse, search, filter, tune speed/easing/delay, inspect browser tier badges, toggle reduced-motion, and copy ready-to-use CSS/HTML snippets.
 
 ## Free vs. Pro
 - **Free Core (`$0`, MIT):** `119` animations across `5` categories in `dist/kineframe.min.css` (`4.88 KB` gzip).

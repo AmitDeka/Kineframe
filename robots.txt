@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /pro/
 
-Sitemap: https://amitdeka.github.io/Kineframe/sitemap.xml
+Sitemap: https://kineframe.netlify.app/sitemap.xml

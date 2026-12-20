@@ -7,7 +7,7 @@ const DIST = path.join(ROOT, 'dist');
 const SITE = path.join(ROOT, 'site');
 const SITE_DIST = path.join(SITE, 'dist');
 
-const DEFAULT_BASE_URL = 'https://amitdeka.github.io/Kineframe/demo/';
+const DEFAULT_BASE_URL = 'https://kineframe.netlify.app/';
 const RAW_SITE_URL = (
   process.env.SITE_URL ||
   (process.env.NETLIFY === 'true' ? process.env.URL : '') ||
@@ -60,10 +60,7 @@ function rewriteHtml(html) {
     .replaceAll('href="./cheatsheet.html"', 'href="/cheatsheet/"');
 
   if (NORMALIZED_SITE_URL) {
-    out = out
-      .replaceAll(`${DEFAULT_BASE_URL}docs.html`, `${NORMALIZED_SITE_URL}docs/`)
-      .replaceAll(`${DEFAULT_BASE_URL}cheatsheet.html`, `${NORMALIZED_SITE_URL}cheatsheet/`)
-      .replaceAll(DEFAULT_BASE_URL, NORMALIZED_SITE_URL);
+    out = out.replaceAll(DEFAULT_BASE_URL, NORMALIZED_SITE_URL);
   }
 
   return out;
@@ -71,10 +68,7 @@ function rewriteHtml(html) {
 
 function rewriteSeoFile(content) {
   if (!NORMALIZED_SITE_URL) return content;
-  return content
-    .replaceAll(`${DEFAULT_BASE_URL}docs.html`, `${NORMALIZED_SITE_URL}docs/`)
-    .replaceAll(`${DEFAULT_BASE_URL}cheatsheet.html`, `${NORMALIZED_SITE_URL}cheatsheet/`)
-    .replaceAll(DEFAULT_BASE_URL, NORMALIZED_SITE_URL);
+  return content.replaceAll(DEFAULT_BASE_URL, NORMALIZED_SITE_URL);
 }
 
 async function buildSite() {
