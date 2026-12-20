@@ -1,16 +1,80 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Kineframe is a pure-CSS @keyframes animation library with 119 free core animations and 57 Pro FX across 8 categories, precision timing scrubber, and zero runtime JavaScript." />
+  <meta name="description"
+    content="Kineframe is a pure-CSS @keyframes animation library with 119 free core animations and 57 Pro FX across 8 categories, precision timing scrubber, and zero runtime JavaScript." />
+  <meta name="keywords"
+    content="css animation library, css keyframes, pure css animations, zero js animations, gpu composited css, micro-interactions, kineframe, animate css alternative" />
+  <meta name="author" content="Amit Deka" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#1f47c8" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="canonical" href="https://amitdeka.github.io/Kineframe/demo/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Kineframe" />
+  <meta property="og:title" content="Kineframe: Pure CSS @keyframes Animation Library" />
+  <meta property="og:description"
+    content="119 free GPU-composited @keyframes + 57 Pro FX across 8 categories. Broad cross-browser support, interactive playground, and zero runtime JavaScript." />
+  <meta property="og:url" content="https://amitdeka.github.io/Kineframe/demo/" />
+  <meta property="og:image" content="https://amitdeka.github.io/Kineframe/demo/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Kineframe pure CSS keyframes animation library preview" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kineframe: Pure CSS @keyframes Animation Library" />
+  <meta name="twitter:description"
+    content="119 free GPU-composited @keyframes + 57 Pro FX across 8 categories. Zero runtime JavaScript." />
+  <meta name="twitter:image" content="https://amitdeka.github.io/Kineframe/demo/og-image.png" />
   <title>Kineframe: Pure CSS @keyframes Animation Library</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Kineframe",
+      "description": "Pure-CSS @keyframes animation library with 119 free core animations and 57 Pro FX across 8 standalone categories, broad Browserslist support, and zero runtime JavaScript.",
+      "url": "https://amitdeka.github.io/Kineframe/demo/",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Any (Web Browser)",
+      "softwareVersion": "1.5.0",
+      "author": {
+        "@type": "Person",
+        "name": "Amit Deka"
+      },
+      "image": "https://amitdeka.github.io/Kineframe/demo/og-image.png",
+      "license": "https://github.com/AmitDeka/Kineframe/blob/main/LICENSE",
+      "codeRepository": "https://github.com/AmitDeka/Kineframe",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Kineframe Free Core",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://github.com/AmitDeka/Kineframe"
+        },
+        {
+          "@type": "Offer",
+          "name": "Kineframe Pro",
+          "price": "15",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": "https://codeblocstudio.gumroad.com/l/kineframe-pro"
+        }
+      ]
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="../dist/kineframe.min.css" />
   <link rel="stylesheet" href="./grid/site.css" />
 </head>
+
 <body>
   <header class="grid-nav">
     <div class="container grid-nav-inner">
@@ -18,7 +82,11 @@
         <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>Kineframe</span>
       </a>
-      <nav class="grid-nav-links" aria-label="Primary">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="grid-nav-links" id="primaryNav" aria-label="Primary">
         <a class="nav-link active" href="./index.html">Playground</a>
         <a class="nav-link" href="#archive">Catalogue</a>
         <a class="nav-link" href="./cheatsheet.html">Cheatsheet</a>
@@ -31,10 +99,11 @@
   <main>
     <section class="poster-hero" aria-label="Poster hero">
       <div class="hero-left">
-        <h1>Pure CSS motion, indexed</h1>
+        <h1 class="kf-fade-in-up kf-fast">Pure CSS motion, indexed</h1>
         <div>
-          <p class="hero-sub">119 free GPU-composited @keyframes + 57 Pro FX across 8 categories, 4.8&nbsp;KB gzip. More animations coming soon.</p>
-          <div class="hero-actions" style="margin-top:var(--space-lg);">
+          <p class="hero-sub kf-fade-in-up kf-fast kf-delay-1">119 free GPU-composited @keyframes + 57 Pro FX across 8 categories, 4.8&nbsp;KB gzip. More
+            animations coming soon.</p>
+          <div class="hero-actions kf-fade-in-up kf-fast kf-delay-2" style="margin-top:var(--space-lg);">
             <a class="btn btn--primary" href="#archive">Open catalogue</a>
             <button type="button" class="btn btn--secondary" id="btnHeroUnlock">Get Pro</button>
             <a class="btn btn--secondary" href="./docs.html">Documentation</a>
@@ -48,13 +117,13 @@
           <span class="field-caption" id="heroSpecCaption">kf-fade-in-up, click to replay</span>
         </div>
         <div>
-          <div class="hero-big-num">119</div>
-          <div class="hero-big-label">free keyframes + 57 Pro FX, more coming soon</div>
+          <div class="hero-big-num kf-zoom-in kf-fast kf-delay-2">119</div>
+          <div class="hero-big-label kf-fade-in-up kf-fast kf-delay-3">free keyframes + 57 Pro FX, more coming soon</div>
         </div>
       </div>
     </section>
 
-    <section class="mark-band-wrap" id="timing" aria-label="Timing scrubber">
+    <section class="mark-band-wrap" id="timing" aria-label="Timing scrubber" data-kf-reveal="kf-fade-in-up">
       <div class="mark-band">
         <div class="container">
           <div class="mark-grid">
@@ -117,11 +186,12 @@
       </div>
     </section>
 
-    <section class="statement-section" aria-label="Browser compatibility">
+    <section class="statement-section" aria-label="Browser compatibility" data-kf-reveal="kf-fade-in-up">
       <div class="container">
         <div class="statement-grid">
           <div aria-hidden="true"></div>
-          <p class="statement-text">Every animation targets <a href="./docs.html#compatibility">Safari 12, iOS 12, Firefox ESR, Android 7, and Samsung 10</a> without JavaScript, linear easing, or Houdini dependencies.</p>
+          <p class="statement-text">Every animation targets <a href="./docs.html#compatibility">Safari 12, iOS 12,
+              Firefox ESR, Android 7, and Samsung 10</a> without JavaScript, linear easing, or Houdini dependencies.</p>
         </div>
       </div>
     </section>
@@ -173,7 +243,8 @@
               <button type="button" class="sub-btn" id="btnSaveAnim">Save</button>
             </div>
 
-            <div class="preview-stage" id="previewStage" role="button" tabindex="0" aria-label="Replay selected animation">
+            <div class="preview-stage" id="previewStage" role="button" tabindex="0"
+              aria-label="Replay selected animation">
               <div class="pv-box pv-target kf-fade-in-up" id="pvTarget"></div>
             </div>
             <div class="pro-preview-bar" id="proPreviewBar">
@@ -236,13 +307,14 @@
 
     <section class="pricing-section" id="pricing" aria-label="Pricing and plan comparison">
       <div class="container">
-        <div class="cat-head">
+        <div class="cat-head" data-kf-reveal="kf-fade-in-up">
           <h2>Simple, one-time pricing</h2>
-          <p>Start free with 119 MIT-licensed keyframes. Unlock all 57 Pro FX animations for $15 — with more animations coming in future updates.</p>
+          <p>Start free with 119 MIT-licensed keyframes. Unlock all 57 Pro FX animations for $15 — with more animations
+            coming in future updates.</p>
         </div>
 
         <div class="pricing-grid">
-          <div class="pricing-col">
+          <div class="pricing-col" data-kf-reveal="kf-fade-in-up">
             <div class="pricing-name-row">
               <h3 class="pricing-tier-name">Free Core</h3>
               <span class="pricing-tag">MIT</span>
@@ -251,10 +323,11 @@
               <span class="pricing-price">$0</span>
             </div>
             <div class="pricing-cadence">Free forever · No account required</div>
-            <p class="pricing-desc">Core CSS @keyframes for everyday entrances, exits, attention cues, and rotations.</p>
+            <p class="pricing-desc">Core CSS @keyframes for everyday entrances, exits, attention cues, and rotations.
+            </p>
             <ul class="pricing-features">
               <li>119 core animations (5 categories)</li>
-              <li>dist/kineframe.min.css (4.83 KB gzip)</li>
+              <li>dist/kineframe.min.css (4.88 KB gzip)</li>
               <li>Interactive playground &amp; timing scrubber</li>
               <li>Broad Browserslist support, zero JS</li>
               <li>Personal &amp; commercial use (MIT)</li>
@@ -262,7 +335,7 @@
             <a class="btn btn--secondary pricing-cta" href="#archive">Browse free catalogue</a>
           </div>
 
-          <div class="pricing-col is-featured">
+          <div class="pricing-col is-featured" data-kf-reveal="kf-fade-in-up" data-kf-delay="kf-delay-1">
             <div class="pricing-name-row">
               <h3 class="pricing-tier-name">Kineframe Pro</h3>
               <span class="pricing-tag is-mark">One-time</span>
@@ -271,14 +344,16 @@
               <span class="pricing-price">$15</span>
             </div>
             <div class="pricing-cadence">One-time payment · Lifetime commercial use</div>
-            <p class="pricing-desc">All-in-one kit for solo developers, teams, and agencies shipping commercial and client websites.</p>
+            <p class="pricing-desc">All-in-one kit for solo developers, teams, and agencies shipping commercial and
+              client websites.</p>
             <ul class="pricing-features">
               <li>176 animations included (119 Core + 57 Pro FX)</li>
               <li>kineframe-all.min.css (6.96 KB gzip, 1 file)</li>
               <li>Unlimited personal, commercial &amp; client projects</li>
               <li>1 year of updates — more animations coming soon</li>
             </ul>
-            <a class="btn btn--primary pricing-cta" href="https://codeblocstudio.gumroad.com/l/kineframe-pro" target="_blank" rel="noopener">Get Kineframe Pro</a>
+            <a class="btn btn--primary pricing-cta" href="https://codeblocstudio.gumroad.com/l/kineframe-pro"
+              target="_blank" rel="noopener">Get Kineframe Pro</a>
           </div>
         </div>
 
@@ -300,10 +375,10 @@
               <tr>
                 <td><strong>Price</strong></td>
                 <td>$0</td>
-                <td class="is-col-pro">$15 (one-time)</td>
+                <td class="is-col-pro">$15</td>
               </tr>
               <tr>
-                <td><strong>Animations in v1.5.0 (live)</strong></td>
+                <td><strong>Animations</strong></td>
                 <td>119</td>
                 <td class="is-col-pro">176 (all-in-one)</td>
               </tr>
@@ -314,7 +389,7 @@
               </tr>
               <tr>
                 <td>
-                  <strong>Core keyframes (v1.5.0)</strong>
+                  <strong>Core keyframes</strong>
                   <span class="cmp-feature-note">attention, fades, slides, zooms, rotations</span>
                 </td>
                 <td class="cmp-yes">Included</td>
@@ -322,7 +397,7 @@
               </tr>
               <tr>
                 <td>
-                  <strong>Pro FX keyframes (v1.5.0)</strong>
+                  <strong>Pro FX keyframes</strong>
                   <span class="cmp-feature-note">clip-reveals, elastic-back, ui-states</span>
                 </td>
                 <td class="cmp-no">WebP preview only</td>
@@ -346,7 +421,7 @@
               <tr>
                 <td><strong>Personal, commercial &amp; client projects</strong></td>
                 <td>Core animations only</td>
-                <td class="cmp-yes is-col-pro">Unlimited (all releases)</td>
+                <td class="cmp-yes is-col-pro">Unlimited</td>
               </tr>
               <tr>
                 <td><strong>Updates &amp; support</strong></td>
@@ -362,7 +437,9 @@
           </table>
         </div>
 
-        <p class="pricing-footnote">One-time payment, no recurring fees. More animation packs are added in future updates and included free during your 1-year update window. Pro CSS files live in a private package (kineframe-pro) and are never loaded in public demos or browser DevTools.</p>
+        <p class="pricing-footnote">One-time payment, no recurring fees. More animation packs are added in future
+          updates and included free during your 1-year update window. Pro CSS files live in a private package
+          (kineframe-pro) and are never loaded in public demos or browser DevTools.</p>
       </div>
     </section>
   </main>
@@ -375,7 +452,8 @@
             <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>Kineframe</span>
           </a>
-          <p class="footer-note">CSS motion you drop in and ship. 119 free keyframes + 57 Pro FX across 8 categories, with more animations coming in future updates and zero JavaScript required.</p>
+          <p class="footer-note">CSS motion you drop in and ship. 119 free keyframes + 57 Pro FX across 8 categories,
+            with more animations coming in future updates and zero JavaScript required.</p>
         </div>
         <div>
           <div class="footer-title">Library</div>
@@ -410,7 +488,8 @@
       <div class="pro-modal-head">
         <div>
           <h2 id="proModalTitle">Unlock Kineframe Pro</h2>
-          <p style="margin:4px 0 0;font-size:var(--text-sm);color:var(--color-muted);">Get all 57 Pro FX + 119 Free Core in one package — with more animations coming soon.</p>
+          <p style="margin:4px 0 0;font-size:var(--text-sm);color:var(--color-muted);">Get all 57 Pro FX + 119 Free Core
+            in one package — with more animations coming soon.</p>
         </div>
         <button type="button" class="pro-modal-close" id="btnCloseProModal" aria-label="Close modal">&times;</button>
       </div>
@@ -424,15 +503,18 @@
             <li>Unlimited personal, commercial &amp; client projects</li>
             <li>1 year of updates — more animations coming soon</li>
           </ul>
-          <a class="btn btn--primary btn--sm" href="https://codeblocstudio.gumroad.com/l/kineframe-pro" target="_blank" rel="noopener">Get Kineframe Pro</a>
+          <a class="btn btn--primary btn--sm" href="https://codeblocstudio.gumroad.com/l/kineframe-pro" target="_blank"
+            rel="noopener">Get Kineframe Pro</a>
         </div>
       </div>
-      <p style="margin:0;font-size:var(--text-xs);color:var(--color-muted);">Pro CSS files live in a private package and are never exposed in public bundles or browser DevTools.</p>
+      <p style="margin:0;font-size:var(--text-xs);color:var(--color-muted);">Pro CSS files live in a private package and
+        are never exposed in public bundles or browser DevTools.</p>
     </div>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
+  <script src="./grid/site.js"></script>
   <script src="./manifest-data.js"></script>
   <script>
     (function () {
@@ -448,7 +530,7 @@
       }
       function copyText(text, label) {
         if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => {});
+          navigator.clipboard.writeText(text).then(() => showToast(label)).catch(() => { });
         }
       }
 
@@ -474,10 +556,10 @@
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) savedSet = new Set(JSON.parse(raw));
-      } catch (e) {}
+      } catch (e) { }
 
       function persistSaved() {
-        try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...savedSet])); } catch (e) {}
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify([...savedSet])); } catch (e) { }
         document.getElementById('btnSavedFilter').textContent = `Saved (${savedSet.size})`;
         const saveBtn = document.getElementById('btnSaveAnim');
         const isSaved = savedSet.has(state.selected.className);
@@ -824,7 +906,13 @@
           const savedTag = savedSet.has(a.className) ? ' (Saved)' : '';
           const lockHtml = locked ? `${LOCK_SVG}<span class="pro-pill">Pro</span>` : '';
           btn.innerHTML = `<span class="ar-name">${lockHtml}${a.name}${savedTag}</span><span class="ar-cat">${a.categoryLabel}</span><span class="ar-tier">Tier ${a.tier}</span><span class="ar-dur">${a.defaults.duration}</span>`;
-          btn.addEventListener('click', () => { state.selected = a; renderPreview(false); });
+          btn.addEventListener('click', () => {
+            state.selected = a;
+            renderPreview(false);
+            if (window.innerWidth <= 960) {
+              document.querySelector('.preview-well').scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
           li.appendChild(btn);
           frag.appendChild(li);
         });
@@ -985,4 +1073,5 @@
     })();
   </script>
 </body>
+
 </html>

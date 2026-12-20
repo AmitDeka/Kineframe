@@ -14,7 +14,7 @@ Complete guide to installing, configuring, customizing, and shipping **Kineframe
 6. [Complete Utility & Modifier Reference](#6-complete-utility--modifier-reference)
 7. [Category Reference (176 Animations)](#7-category-reference-176-animations)
 8. [Triggering & Replaying Animations](#8-triggering--replaying-animations)
-9. [Framework & Platform Guides](#9-framework--platform-guides)
+9. [Vanilla CSS, npm & CDN Delivery](#9-vanilla-css-npm--cdn-delivery)
 10. [Browser Compatibility & Fallback Strategy](#10-browser-compatibility--fallback-strategy)
 11. [Accessibility (`prefers-reduced-motion`)](#11-accessibility-prefers-reduced-motion)
 12. [Performance Best Practices](#12-performance-best-practices)
@@ -94,9 +94,9 @@ Copy only the files you need from `dist/categories/`:
 
 | File | Prefixed? | Minified? | Size (Raw) | Size (Gzip) | Best For |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| `dist/kineframe.min.css` | Yes | Yes | 50.10 KB | **4.83 KB** | Free Core (119 animations) — production worldwide |
+| `dist/kineframe.min.css` | Yes | Yes | 50.15 KB | **4.88 KB** | Free Core (119 animations) — production worldwide (includes `.map`) |
 | `dist/kineframe.css` | Yes | No | 60.65 KB | 5.83 KB | Debugging cross-browser prefixed output |
-| `dist/kineframe.modern.min.css` | No | Yes | 50.07 KB | **4.82 KB** | Evergreen-only web apps |
+| `dist/kineframe.modern.min.css` | No | Yes | 50.12 KB | **4.87 KB** | Evergreen-only web apps (includes `.map`) |
 | `dist/kineframe.modern.css` | No | No | 60.60 KB | 5.82 KB | Debugging clean unprefixed CSS |
 | `dist/categories/*.min.css` | Yes | Yes | ~1–12 KB | ~0.5–2 KB | Ultra-lean pages needing only 1–2 categories |
 
@@ -363,48 +363,36 @@ document.querySelectorAll('[data-kf]').forEach((el) => observer.observe(el));
 
 ---
 
-## 9. Framework & Platform Guides
+## 9. Vanilla CSS, npm & CDN Delivery
 
-### React / Next.js
-```jsx
-import 'kineframe';
+This release focuses on pure CSS delivery with zero build-tool lock-in. Dedicated framework and platform guides will be added in a future update.
 
-export function Card({ children }) {
-  return (
-    <div
-      className="kf-fade-in-up kf-fast"
-      style={{ '--kf-delay': '0.15s' }}
-    >
-      {children}
-    </div>
-  );
-}
-```
-> To replay an animation in React, change the element's `key` prop.
-
-### Vue 3
-```vue
-<script setup>
-import 'kineframe';
-</script>
-
-<template>
-  <div class="kf-pop-in kf-ease-spring">Saved!</div>
-</template>
-```
-
-### Tailwind CSS
-Kineframe uses the `kf-` prefix specifically so it **never conflicts** with Tailwind's `animate-*` utilities:
+### Vanilla HTML & CSS
+Link `dist/kineframe.min.css` in `<head>` and apply any `.kf-*` class directly — no preprocessor, SCSS, or JS runtime required:
 
 ```html
-<div class="rounded-xl bg-indigo-600 p-6 text-white kf-fade-in-up kf-delay-2">
-  Works cleanly alongside Tailwind utility classes.
-</div>
+<link rel="stylesheet" href="./dist/kineframe.min.css" />
+<div class="kf-fade-in-up kf-fast">Ready</div>
 ```
 
-### WordPress / Shopify / Webflow / Static HTML
-1. Upload `dist/kineframe.min.css` to your theme assets or link via CDN.
-2. Add any class (e.g., `kf-fade-in-up kf-slow`) directly to blocks, sections, buttons, or badges in the editor.
+### npm Package (`npmjs.com`)
+Once published to npm, install with `npm install kineframe` and import the bundle you need via `package.json` subpath exports:
+
+```js
+import 'kineframe';                    // Prefixed + minified (default)
+import 'kineframe/css';                // Prefixed + unminified
+import 'kineframe/modern/min';         // Unprefixed + minified
+import 'kineframe/categories/fades/min'; // Single standalone category
+```
+
+### CDNs (`jsDelivr`, `unpkg`, `cdnjs`)
+- **jsDelivr & unpkg** mirror npm releases automatically once published (pin `@1.5.0` for immutable caching):
+  - `https://cdn.jsdelivr.net/npm/kineframe@1.5.0/dist/kineframe.min.css`
+  - `https://unpkg.com/kineframe@1.5.0/dist/kineframe.min.css`
+- **cdnjs** uses manual submission with adoption thresholds and will follow after the npm release.
+
+### Source Maps (`.map`)
+All Free Core minified CSS files ship external source maps (`dist/kineframe.min.css.map`, `dist/kineframe.modern.min.css.map`, and `dist/categories/*.min.css.map`) pointing back to `src/`. Browsers only download `.map` files when DevTools is open, adding `0 KB` to regular page loads.
 
 ---
 

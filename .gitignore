@@ -1,6 +1,7 @@
 node_modules/
 .hallmark/
 /pro/
+/site/
 .DS_Store
 Thumbs.db
 *.log

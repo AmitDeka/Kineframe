@@ -4,18 +4,33 @@
   "description": "A massive, pure-CSS @keyframes animation library engineered for universal cross-browser support and zero JS runtime overhead.",
   "keywords": [
     "css",
+    "css-animations",
     "animations",
     "keyframes",
+    "keyframe-animations",
+    "pure-css",
     "motion",
     "ui",
     "micro-interactions",
     "cross-browser",
     "zero-dependency"
   ],
+  "author": "AmitDeka",
   "license": "MIT",
+  "homepage": "https://amitdeka.github.io/Kineframe/demo/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AmitDeka/Kineframe.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AmitDeka/Kineframe/issues"
+  },
   "type": "module",
   "main": "./dist/kineframe.min.css",
   "style": "./dist/kineframe.min.css",
+  "sideEffects": [
+    "*.css"
+  ],
   "exports": {
     ".": "./dist/kineframe.min.css",
     "./css": "./dist/kineframe.css",
@@ -24,7 +39,9 @@
     "./modern/min": "./dist/kineframe.modern.min.css",
     "./manifest.json": "./manifest.json",
     "./categories/*": "./dist/categories/*.css",
-    "./categories/*/min": "./dist/categories/*.min.css"
+    "./categories/*/min": "./dist/categories/*.min.css",
+    "./dist/*": "./dist/*",
+    "./package.json": "./package.json"
   },
   "files": [
     "dist",
@@ -38,8 +55,13 @@
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
+    "build:site": "npm run build && node scripts/build-site.mjs",
     "check": "node scripts/check.mjs",
-    "verify": "npm run build && npm run check"
+    "verify": "npm run build && npm run check",
+    "prepublishOnly": "npm run verify"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "devDependencies": {
     "autoprefixer": "^10.4.20",

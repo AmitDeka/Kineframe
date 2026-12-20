@@ -4,7 +4,81 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="Reference documentation for Kineframe: installation, bundle sizes, CSS custom properties, utility classes, browser fallbacks, and accessibility." />
+  <meta name="keywords" content="kineframe documentation, css animation docs, css keyframes installation, prefers-reduced-motion, css animation modifiers" />
+  <meta name="author" content="Amit Deka" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#1f47c8" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="canonical" href="https://amitdeka.github.io/Kineframe/demo/docs.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Kineframe" />
+  <meta property="og:title" content="Documentation: Kineframe Pure CSS @keyframes" />
+  <meta property="og:description" content="Complete reference for installing, tuning, and shipping Kineframe pure-CSS @keyframes animations across browsers." />
+  <meta property="og:url" content="https://amitdeka.github.io/Kineframe/demo/docs.html" />
+  <meta property="og:image" content="https://amitdeka.github.io/Kineframe/demo/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Documentation: Kineframe Pure CSS @keyframes" />
+  <meta name="twitter:description" content="Installation, bundle sizes, CSS variables, utility classes, browser support, and accessibility." />
+  <meta name="twitter:image" content="https://amitdeka.github.io/Kineframe/demo/og-image.png" />
   <title>Documentation: Kineframe Pure CSS @keyframes</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "TechArticle",
+          "headline": "Documentation: Kineframe Pure CSS @keyframes",
+          "description": "Reference documentation for Kineframe: installation, bundle sizes, CSS custom properties, utility classes, browser fallbacks, and accessibility.",
+          "url": "https://amitdeka.github.io/Kineframe/demo/docs.html",
+          "image": "https://amitdeka.github.io/Kineframe/demo/og-image.png",
+          "author": {
+            "@type": "Person",
+            "name": "Amit Deka"
+          },
+          "dateModified": "2026-12-20"
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Why did .kf-fast not override my animation?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Confirm the full bundle (dist/kineframe.min.css) is loaded. Standalone category files omit _modifiers.css to keep payloads minimal."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why does an entrance animation run once?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Entrances and exits default to 1 iteration. Add .kf-infinite or set --kf-iterations: infinite to loop."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does Kineframe require JavaScript?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Every animation is pure CSS @keyframes. JavaScript is only needed for click replays or scroll triggers."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Why do these pages work offline via file://?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "npm run build emits demo/manifest-data.js alongside manifest.json to avoid browser CORS blocks on local files."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
@@ -18,7 +92,11 @@
         <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>Kineframe</span>
       </a>
-      <nav class="grid-nav-links" aria-label="Primary">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="grid-nav-links" id="primaryNav" aria-label="Primary">
         <a class="nav-link" href="./index.html">Playground</a>
         <a class="nav-link" href="./index.html#archive">Catalogue</a>
         <a class="nav-link" href="./cheatsheet.html">Cheatsheet</a>
@@ -31,8 +109,8 @@
   <main>
     <section class="docs-hero-field" aria-label="Documentation header">
       <div class="container">
-        <h1>Documentation</h1>
-        <p>Install, configure, and ship 119 free pure-CSS @keyframes animations (+ 57 Pro FX) with zero runtime JavaScript. More animations coming soon.</p>
+        <h1 class="kf-fade-in-up kf-fast">Documentation</h1>
+        <p class="kf-fade-in-up kf-fast kf-delay-1">Install, configure, and ship 119 free pure-CSS @keyframes animations (+ 57 Pro FX) with zero runtime JavaScript. More animations coming soon.</p>
       </div>
     </section>
 
@@ -48,7 +126,7 @@
             <li><a class="toc-link" href="#utilities">Utility classes</a></li>
             <li><a class="toc-link" href="#categories">Categories (8)</a></li>
             <li><a class="toc-link" href="#triggers">Replay and scroll</a></li>
-            <li><a class="toc-link" href="#frameworks">Frameworks</a></li>
+            <li><a class="toc-link" href="#delivery">Vanilla, npm &amp; CDN</a></li>
             <li><a class="toc-link" href="#compatibility">Browser support</a></li>
             <li><a class="toc-link" href="#accessibility">Accessibility</a></li>
             <li><a class="toc-link" href="#performance">Performance</a></li>
@@ -62,8 +140,8 @@
           <div class="docs-metrics">
             <div><div class="docs-metric-num">119</div><div class="docs-metric-label">Free Animations</div></div>
             <div><div class="docs-metric-num">57</div><div class="docs-metric-label">Pro Animations</div></div>
-            <div><div class="docs-metric-num">4.83 KB</div><div class="docs-metric-label">Minified gzip</div></div>
-            <div><div class="docs-metric-num">223 / 93</div><div class="docs-metric-label">Tier A / Tier B</div></div>
+            <div><div class="docs-metric-num">4.88 KB</div><div class="docs-metric-label">Minified gzip</div></div>
+            <div><div class="docs-metric-num">153 / 23</div><div class="docs-metric-label">Tier A / Tier B</div></div>
           </div>
 
           <section class="doc-section" id="installation">
@@ -123,9 +201,9 @@ import 'kineframe/categories/fades/min';</pre>
                   <tr><th>File</th><th>Prefixed</th><th>Minified</th><th>Raw</th><th>Gzip</th><th>Use case</th></tr>
                 </thead>
                 <tbody>
-                  <tr><td><code>dist/kineframe.min.css</code></td><td>Yes</td><td>Yes</td><td class="num">50.10 KB</td><td class="num"><strong>4.83 KB</strong></td><td>Production worldwide</td></tr>
+                  <tr><td><code>dist/kineframe.min.css</code></td><td>Yes</td><td>Yes</td><td class="num">50.15 KB</td><td class="num"><strong>4.88 KB</strong></td><td>Production worldwide (includes <code>.map</code>)</td></tr>
                   <tr><td><code>dist/kineframe.css</code></td><td>Yes</td><td>No</td><td class="num">60.65 KB</td><td class="num">5.83 KB</td><td>Prefixed inspection</td></tr>
-                  <tr><td><code>dist/kineframe.modern.min.css</code></td><td>No</td><td>Yes</td><td class="num">50.07 KB</td><td class="num"><strong>4.82 KB</strong></td><td>Evergreen-only apps</td></tr>
+                  <tr><td><code>dist/kineframe.modern.min.css</code></td><td>No</td><td>Yes</td><td class="num">50.12 KB</td><td class="num"><strong>4.87 KB</strong></td><td>Evergreen-only apps (includes <code>.map</code>)</td></tr>
                   <tr><td><code>dist/kineframe.modern.css</code></td><td>No</td><td>No</td><td class="num">60.60 KB</td><td class="num">5.82 KB</td><td>Unprefixed source</td></tr>
                   <tr><td><code>dist/categories/*.min.css</code></td><td>Yes</td><td>Yes</td><td class="num">1 to 12 KB</td><td class="num">0.5 to 2 KB</td><td>Single category pages</td></tr>
                 </tbody>
@@ -244,35 +322,37 @@ document.querySelectorAll('[data-kf]').forEach((el) =&gt; observer.observe(el));
             </div>
           </section>
 
-          <section class="doc-section" id="frameworks">
-            <h2>Frameworks and platforms</h2>
+          <section class="doc-section" id="delivery">
+            <h2>Vanilla CSS, npm, and CDN</h2>
+            <p>This release focuses on pure CSS delivery with zero build-tool lock-in. Dedicated framework guides will be added in a future update.</p>
             <div class="fw-grid">
               <div class="fw-item">
-                <h3>React and Next.js</h3>
-                <p>Import once at the root layout. Override tokens with <code>style</code>, and change <code>key</code> to replay.</p>
-                <div class="code-block"><pre>&lt;div
-  className="kf-fade-in-up kf-fast"
-  style={{ '--kf-delay': '0.15s' }}
-/&gt;</pre></div>
+                <h3>Vanilla HTML &amp; CSS</h3>
+                <p>Link the compiled stylesheet once in <code>&lt;head&gt;</code> and add any <code>kf-*</code> class directly in your HTML.</p>
+                <div class="code-block"><pre>&lt;link rel="stylesheet" href="./dist/kineframe.min.css" /&gt;
+&lt;div class="kf-fade-in-up kf-fast"&gt;Ready&lt;/div&gt;</pre></div>
               </div>
               <div class="fw-item">
-                <h3>Vue 3</h3>
-                <p>Import <code>kineframe</code> inside <code>main.js</code> or a component and bind classes normally.</p>
-                <div class="code-block"><pre>&lt;div class="kf-pop-in kf-ease-spring"&gt;
-  Saved
-&lt;/div&gt;</pre></div>
+                <h3>npm package (npmjs.com)</h3>
+                <p>Install via npm once published. Subpath exports give you compat, unprefixed, or single-category bundles.</p>
+                <div class="code-block"><pre>npm install kineframe
+
+import 'kineframe';
+import 'kineframe/modern/min';
+import 'kineframe/categories/fades/min';</pre></div>
               </div>
               <div class="fw-item">
-                <h3>Tailwind CSS</h3>
-                <p>The <code>kf-</code> prefix avoids conflicts with Tailwind’s <code>animate-*</code> utilities.</p>
-                <div class="code-block"><pre>&lt;div class="rounded-lg p-6 kf-fade-in-up"&gt;
-  Zero conflict
-&lt;/div&gt;</pre></div>
+                <h3>jsDelivr &amp; unpkg CDNs</h3>
+                <p>Automatically mirrored once published to npm. Pin the exact version for immutable caching.</p>
+                <div class="code-block"><pre>https://cdn.jsdelivr.net/npm/kineframe@1.5.0/dist/kineframe.min.css
+https://unpkg.com/kineframe@1.5.0/dist/kineframe.min.css</pre></div>
               </div>
               <div class="fw-item">
-                <h3>WordPress, Shopify, Webflow</h3>
-                <p>Upload <code>dist/kineframe.min.css</code> to assets or link via CDN, then attach <code>kf-*</code> classes.</p>
-                <div class="code-block"><pre>kf-fade-in-up kf-slow kf-delay-2</pre></div>
+                <h3>cdnjs &amp; source maps</h3>
+                <p><code>cdnjs</code> listing follows after npm adoption. Free minified bundles ship external <code>.map</code> files mapping DevTools back to <code>src/</code> at zero runtime cost.</p>
+                <div class="code-block"><pre>dist/kineframe.min.css.map
+dist/kineframe.modern.min.css.map
+dist/categories/*.min.css.map</pre></div>
               </div>
             </div>
           </section>
@@ -291,8 +371,8 @@ Samsung &gt;= 10
 not dead</pre>
             </div>
             <ul>
-              <li><strong>Tier A (223 FX):</strong> Pure <code>transform</code> and <code>opacity</code> for universal compositor performance.</li>
-              <li><strong>Tier B (93 FX):</strong> Autoprefixed (<code>-webkit-clip-path</code>, <code>-webkit-backface-visibility</code>, <code>-webkit-background-clip</code>) with self-contained <code>@supports</code> fallbacks.</li>
+              <li><strong>Tier A (153 FX):</strong> Pure <code>transform</code> and <code>opacity</code> for universal compositor performance.</li>
+              <li><strong>Tier B (23 FX):</strong> Autoprefixed (<code>-webkit-clip-path</code>, <code>-webkit-backface-visibility</code>, <code>-webkit-background-clip</code>) with self-contained <code>@supports</code> fallbacks.</li>
               <li><strong>Excluded non-universal syntax:</strong> No <code>linear()</code> easing, no required <code>@property</code>, no <code>animation-timeline</code>, no <code>offset-path</code>, and no standalone <code>translate</code>, <code>rotate</code>, or <code>scale</code> properties.</li>
             </ul>
           </section>
@@ -440,6 +520,7 @@ npm run verify</pre>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
+  <script src="./grid/site.js"></script>
   <script src="./manifest-data.js"></script>
   <script>
     (function () {

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /pro/
+
+Sitemap: https://amitdeka.github.io/Kineframe/sitemap.xml

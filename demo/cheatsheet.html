@@ -4,10 +4,44 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="One-page printable cheat sheet for Kineframe CSS @keyframes animations: all 176 classes, utility modifiers, CSS custom properties, and copy-paste snippets." />
+  <meta name="keywords" content="kineframe cheat sheet, css animation cheat sheet, css keyframes reference, css utility classes, kf-fade-in-up" />
+  <meta name="author" content="Amit Deka" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#1f47c8" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="canonical" href="https://amitdeka.github.io/Kineframe/demo/cheatsheet.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Kineframe" />
+  <meta property="og:title" content="Kineframe Cheat Sheet: CSS @keyframes Reference" />
+  <meta property="og:description" content="Printable one-page reference for all 176 Kineframe classes, modifiers, CSS custom properties, and copy-paste recipes." />
+  <meta property="og:url" content="https://amitdeka.github.io/Kineframe/demo/cheatsheet.html" />
+  <meta property="og:image" content="https://amitdeka.github.io/Kineframe/demo/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Kineframe Cheat Sheet: CSS @keyframes Reference" />
+  <meta name="twitter:description" content="Printable one-page reference for all 176 Kineframe classes, modifiers, CSS variables, and recipes." />
+  <meta name="twitter:image" content="https://amitdeka.github.io/Kineframe/demo/og-image.png" />
   <title>Cheat Sheet — Kineframe</title>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "TechArticle",
+      "headline": "Kineframe Cheat Sheet: CSS @keyframes Reference",
+      "description": "One-page printable cheat sheet for Kineframe CSS @keyframes animations: all 176 classes, utility modifiers, CSS custom properties, and copy-paste snippets.",
+      "url": "https://amitdeka.github.io/Kineframe/demo/cheatsheet.html",
+      "image": "https://amitdeka.github.io/Kineframe/demo/og-image.png",
+      "author": {
+        "@type": "Person",
+        "name": "Amit Deka"
+      },
+      "dateModified": "2026-12-20"
+    }
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Radio+Canada+Big:wght@400;700&family=Radio+Canada:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../dist/kineframe.min.css" />
   <link rel="stylesheet" href="./grid/site.css" />
 </head>
 <body>
@@ -17,7 +51,11 @@
         <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
         <span>Kineframe</span>
       </a>
-      <nav class="grid-nav-links" aria-label="Primary">
+      <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="primaryNav">
+        <span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="nav-toggle-label">Menu</span>
+      </button>
+      <nav class="grid-nav-links" id="primaryNav" aria-label="Primary">
         <a class="nav-link" href="./index.html">Playground</a>
         <a class="nav-link" href="./index.html#archive">Catalogue</a>
         <a class="nav-link active" href="./cheatsheet.html">Cheatsheet</a>
@@ -31,10 +69,10 @@
     <section class="cs-hero" aria-label="Cheat sheet header">
       <div class="container cs-hero-grid">
         <div>
-          <h1>Kineframe Cheat Sheet</h1>
-          <p>One-page reference for all 119 Free Core + 57 Pro FX classes, utility modifiers, CSS custom properties, and copy-paste recipes. Click any chip to copy.</p>
+          <h1 class="kf-fade-in-up kf-fast">Kineframe Cheat Sheet</h1>
+          <p class="kf-fade-in-up kf-fast kf-delay-1">One-page reference for all 119 Free Core + 57 Pro FX classes, utility modifiers, CSS custom properties, and copy-paste recipes. Click any chip to copy.</p>
         </div>
-        <div class="cs-hero-actions">
+        <div class="cs-hero-actions kf-fade-in-up kf-fast kf-delay-2">
           <button type="button" class="btn btn--secondary btn--sm" id="btnPrintSheet">Print / Save PDF</button>
           <a class="btn btn--primary btn--sm" href="./index.html#archive">Open playground</a>
         </div>
@@ -49,7 +87,7 @@
         </div>
         <div class="cs-setup-grid">
           <div class="code-block">
-            <div class="code-head"><span>Free Core (119 animations · 4.83 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
+            <div class="code-head"><span>Free Core (119 animations · 4.88 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
             <pre>&lt;link rel="stylesheet" href="./dist/kineframe.min.css" /&gt;</pre>
           </div>
           <div class="code-block">
@@ -84,7 +122,7 @@
       </div>
     </section>
 
-    <section class="cs-section" id="modifiers" aria-label="Utility modifiers">
+    <section class="cs-section" id="modifiers" aria-label="Utility modifiers" data-kf-reveal="kf-fade-in-up">
       <div class="container">
         <div class="cs-section-head">
           <h2>2. Utility Modifiers</h2>
@@ -94,7 +132,7 @@
       </div>
     </section>
 
-    <section class="cs-section" id="variables" aria-label="CSS custom properties">
+    <section class="cs-section" id="variables" aria-label="CSS custom properties" data-kf-reveal="kf-fade-in-up">
       <div class="container">
         <div class="cs-section-head">
           <h2>3. CSS Custom Properties (<code>--kf-*</code>)</h2>
@@ -126,7 +164,7 @@
       </div>
     </section>
 
-    <section class="cs-section" id="recipes" aria-label="Copy-paste recipes">
+    <section class="cs-section" id="recipes" aria-label="Copy-paste recipes" data-kf-reveal="kf-fade-in-up">
       <div class="container">
         <div class="cs-section-head">
           <h2>4. Copy-Paste Recipes</h2>
@@ -170,7 +208,7 @@
       </div>
     </section>
 
-    <section class="cs-section" id="classes" aria-label="All animation classes">
+    <section class="cs-section" id="classes" aria-label="All animation classes" data-kf-reveal="kf-fade-in-up">
       <div class="container">
         <div class="cs-section-head">
           <h2>5. All Animation Classes (176)</h2>
@@ -233,6 +271,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
+  <script src="./grid/site.js"></script>
   <script src="./manifest-data.js"></script>
   <script>
     (function () {

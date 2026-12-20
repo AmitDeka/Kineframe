@@ -12,7 +12,24 @@
 
 ## Quick Start
 
-### HTML / CDN Drop-In
+### npm
+```bash
+npm install kineframe
+```
+```js
+import 'kineframe';                    // Prefixed + minified (default)
+import 'kineframe/modern/min';         // Unprefixed + minified
+import 'kineframe/categories/fades/min'; // Single standalone category
+```
+
+### CDN (jsDelivr / unpkg)
+```html
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/kineframe@1.5.0/dist/kineframe.min.css" />
+<!-- or -->
+<link rel="stylesheet" href="https://unpkg.com/kineframe@1.5.0/dist/kineframe.min.css" />
+```
+
+### HTML Drop-In
 ```html
 <link rel="stylesheet" href="./dist/kineframe.min.css" />
 
@@ -49,13 +66,13 @@ You don’t need to link category files in HTML — just link `dist/kineframe.mi
 - **Tier B (`prefixed-fallback`):** Uses `clip-path`, `filter`, 3D `perspective`, or SVG strokes with `-webkit-` prefixes and safe `@supports` fallbacks.
 
 ## Documentation
-For full installation options, bundle sizes, CSS custom properties, every utility/modifier class, framework guides (React, Vue, Tailwind, WordPress/Shopify/Webflow), accessibility, and troubleshooting, open the styled in-site docs at [demo/docs.html](./demo/docs.html) or read [DOCUMENTATION.md](./DOCUMENTATION.md).
+For full installation options, bundle sizes, CSS custom properties, every utility/modifier class, vanilla CSS/npm/CDN delivery, source maps, accessibility, and troubleshooting, open the styled in-site docs at [amitdeka.github.io/Kineframe/demo/docs.html](https://amitdeka.github.io/Kineframe/demo/docs.html) or read [DOCUMENTATION.md](https://github.com/AmitDeka/Kineframe/blob/main/DOCUMENTATION.md).
 
 ## Interactive Playground
-Open `demo/index.html` directly in any browser to browse, search, filter, tune speed/easing/delay, inspect browser tier badges, toggle reduced-motion, and copy ready-to-use CSS/HTML snippets.
+Try the live playground at [amitdeka.github.io/Kineframe/demo/](https://amitdeka.github.io/Kineframe/demo/) (or open `demo/index.html` locally) to browse, search, filter, tune speed/easing/delay, inspect browser tier badges, toggle reduced-motion, and copy ready-to-use CSS/HTML snippets.
 
 ## Free vs. Pro
-- **Free Core (`$0`, MIT):** `119` animations across `5` categories in `dist/kineframe.min.css` (`4.83 KB` gzip).
+- **Free Core (`$0`, MIT):** `119` animations across `5` categories in `dist/kineframe.min.css` (`4.88 KB` gzip).
 - **Kineframe Pro (`$15` one-time):** Adds `57` Pro FX (`clip-reveals`, `elastic-back`, `ui-states`) — [get it on Gumroad](https://codeblocstudio.gumroad.com/l/kineframe-pro).
   - `dist/kineframe-all.min.css` — Free + Pro + base helpers *(1 file, easiest)*
   - `dist/kineframe-pro.addon.min.css` — Pro only, stack under Free `kineframe.min.css`

@@ -126,9 +126,24 @@ function parseDefaultMeta(ruleNode) {
   return { duration, easing, iterations, direction };
 }
 
-async function processCss(sourceCss, fromPath, plugins) {
-  const result = await postcss(plugins).process(sourceCss, { from: fromPath });
-  return result.css;
+async function processCss(sourceCss, fromPath, plugins, options = {}) {
+  const result = await postcss(plugins).process(sourceCss, { from: fromPath, ...options });
+  return result;
+}
+
+async function buildMinWithMap(sourceCss, sourceFrom, sourceMapPrev, outPath) {
+  const minResult = await processCss(sourceCss, sourceFrom, [safeCssnano], {
+    to: outPath,
+    map: {
+      prev: sourceMapPrev ? sourceMapPrev.toJSON() : undefined,
+      inline: false,
+      annotation: true,
+    },
+  });
+  await fs.writeFile(outPath, minResult.css, 'utf8');
+  if (minResult.map) {
+    await fs.writeFile(`${outPath}.map`, minResult.map.toString(), 'utf8');
+  }
 }
 
 async function build() {
@@ -138,17 +153,25 @@ async function build() {
   const entryPath = path.join(SRC, 'index.css');
   const entryCss = await fs.readFile(entryPath, 'utf8');
 
-  // 1. Combined Broad-Compat (prefixed) + Minified
-  const compatCss = await processCss(entryCss, entryPath, [postcssImport(), autoprefixer()]);
-  const compatMinCss = await processCss(compatCss, entryPath, [safeCssnano]);
-  await fs.writeFile(path.join(DIST, 'kineframe.css'), compatCss, 'utf8');
-  await fs.writeFile(path.join(DIST, 'kineframe.min.css'), compatMinCss, 'utf8');
+  // 1. Combined Broad-Compat (prefixed) + Minified + Source Map
+  const compatOutPath = path.join(DIST, 'kineframe.css');
+  const compatMinOutPath = path.join(DIST, 'kineframe.min.css');
+  const compatResult = await processCss(entryCss, entryPath, [postcssImport(), autoprefixer()], {
+    to: compatOutPath,
+    map: { inline: false, annotation: false },
+  });
+  await fs.writeFile(compatOutPath, compatResult.css, 'utf8');
+  await buildMinWithMap(compatResult.css, compatOutPath, compatResult.map, compatMinOutPath);
 
-  // 2. Combined Modern (unprefixed) + Minified
-  const modernCss = await processCss(entryCss, entryPath, [postcssImport()]);
-  const modernMinCss = await processCss(modernCss, entryPath, [safeCssnano]);
-  await fs.writeFile(path.join(DIST, 'kineframe.modern.css'), modernCss, 'utf8');
-  await fs.writeFile(path.join(DIST, 'kineframe.modern.min.css'), modernMinCss, 'utf8');
+  // 2. Combined Modern (unprefixed) + Minified + Source Map
+  const modernOutPath = path.join(DIST, 'kineframe.modern.css');
+  const modernMinOutPath = path.join(DIST, 'kineframe.modern.min.css');
+  const modernResult = await processCss(entryCss, entryPath, [postcssImport()], {
+    to: modernOutPath,
+    map: { inline: false, annotation: false },
+  });
+  await fs.writeFile(modernOutPath, modernResult.css, 'utf8');
+  await buildMinWithMap(modernResult.css, modernOutPath, modernResult.map, modernMinOutPath);
 
   // 3. Per-category standalone bundles + manifest metadata
   const catFiles = (await fs.readdir(CAT_SRC))
@@ -163,10 +186,14 @@ async function build() {
     const catPath = path.join(CAT_SRC, file);
     const rawCss = await fs.readFile(catPath, 'utf8');
 
-    const catOut = await processCss(rawCss, catPath, [autoprefixer()]);
-    const catMinOut = await processCss(catOut, catPath, [safeCssnano]);
-    await fs.writeFile(path.join(CAT_DIST, file), catOut, 'utf8');
-    await fs.writeFile(path.join(CAT_DIST, `${catId}.min.css`), catMinOut, 'utf8');
+    const catOutPath = path.join(CAT_DIST, file);
+    const catMinOutPath = path.join(CAT_DIST, `${catId}.min.css`);
+    const catResult = await processCss(rawCss, catPath, [autoprefixer()], {
+      to: catOutPath,
+      map: { inline: false, annotation: false },
+    });
+    await fs.writeFile(catOutPath, catResult.css, 'utf8');
+    await buildMinWithMap(catResult.css, catOutPath, catResult.map, catMinOutPath);
 
     // Parse AST for manifest
     const ast = postcss.parse(rawCss, { from: catPath });
