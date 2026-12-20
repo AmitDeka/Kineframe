@@ -3,6 +3,7 @@ node_modules/
 /pro/
 /site/
 .netlify
+/AGENTS.md
 .DS_Store
 Thumbs.db
 *.log
