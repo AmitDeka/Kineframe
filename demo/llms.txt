@@ -1,0 +1,44 @@
+# Kineframe
+
+> Pure-CSS `@keyframes` animation library engineered for broad cross-browser compatibility, GPU-composited performance, and zero runtime JavaScript. Current release: v1.5.1 (119 Free Core MIT animations + 57 optional Pro FX = 176 total across 8 categories).
+
+Kineframe avoids modern-only CSS animation syntax (no required `@property`, no `linear()` easing, no `offset-path`, no `animation-timeline`, and no standalone `translate`/`rotate`/`scale` properties) so animations work reliably on Safari >= 12, iOS >= 12, Firefox ESR, Android >= 7, Samsung >= 10, and modern desktop browsers. Built-in `@media (prefers-reduced-motion: reduce)` handling is included in the core stylesheet.
+
+## Installation
+
+- **npm:** `npm install kineframe` (`kineframe@1.5.1`)
+- **jsDelivr CDN:** `https://cdn.jsdelivr.net/npm/kineframe@1.5.1/dist/kineframe.min.css`
+- **unpkg CDN:** `https://unpkg.com/kineframe@1.5.1/dist/kineframe.min.css`
+- **HTML drop-in:** `<link rel="stylesheet" href="./dist/kineframe.min.css" />`
+- **Free Core bundle size:** `50.15 KB` raw / `4.88 KB` gzip (`kineframe.modern.min.css`: `50.12 KB` raw / `4.87 KB` gzip), plus external `.map` source maps on minified Free Core bundles.
+- **Standalone category imports:** `kineframe/categories/fades/min`, `slides/min`, `zooms/min`, `rotations/min`, `attention/min`.
+
+## Core Usage
+
+- Every `.kf-*` animation class works standalone — no base class required (`.kf` is optional).
+- Customize timing without `!important` using CSS custom properties: `--kf-duration`, `--kf-delay`, `--kf-easing`, `--kf-iterations`, `--kf-direction`, `--kf-fill-mode`, `--kf-play-state`, `--kf-distance`, `--kf-scale`, `--kf-angle`, `--kf-blur`, `--kf-perspective`.
+- Utility modifiers include speed (`kf-instant`, `kf-faster`, `kf-fast`, `kf-normal`, `kf-slow`, `kf-slower`, `kf-ultra-slow`), delays (`kf-delay-0` to `kf-delay-10`, `kf-delay-15`, `kf-delay-20`, `kf-delay-30`), easing (`kf-ease-linear`, `kf-ease-in`, `kf-ease-out`, `kf-ease-in-out`, `kf-ease-smooth`, `kf-ease-snappy`, `kf-ease-spring`, `kf-ease-bounce`), repeat/direction/fill/play-state, distance (`kf-dist-sm`, `kf-dist-md`, `kf-dist-lg`, `kf-dist-xl`), transform origins, `kf-gpu`, and `kf-3d`.
+- Compatibility tiers: **Tier A (153)** uses pure `transform` and `opacity`; **Tier B (23)** adds `-webkit-` prefixes and `@supports` fallbacks for `clip-path`, `filter`, 3D perspective, SVG strokes, shadows, or background paint.
+
+## Categories
+
+- **Free Core (5 categories, 119 animations, MIT):** Attention Seekers (`attention`, 30), Fades (`fades`, 24), Zooms & Scales (`zooms`, 24), Rotations & Rolls (`rotations`, 21), Slides (`slides`, 20).
+- **Pro FX (3 categories, 57 animations, optional $15 one-time commercial license):** Clip-Path Reveals (`clip-reveals`, 22), Elastic & Back (`elastic-back`, 18), UI & Component States (`ui-states`, 17). Previewed via animated WebP in the public playground; CSS is not bundled in the public repo or npm package.
+
+## Key Pages
+
+- [Playground](https://kineframe.netlify.app/): Interactive catalogue, timing scrubber, easing/direction controls, filter chips, reduced-motion toggle, and copyable snippets.
+- [Documentation](https://kineframe.netlify.app/docs/): Installation, bundle sizes, CSS custom properties, utility classes, replay/scroll triggers, browser support, accessibility, performance, and Free vs. Pro bundles.
+- [Cheat Sheet](https://kineframe.netlify.app/cheatsheet/): One-page printable reference of all 176 classes, modifiers, tokens, and copy-paste snippets.
+
+## Source & Distribution
+
+- [GitHub Repository](https://github.com/AmitDeka/Kineframe): MIT-licensed Free Core source CSS, PostCSS build scripts, verification checks, `manifest.json`, and documentation.
+- [npm Package](https://www.npmjs.com/package/kineframe): `kineframe@1.5.1` (auto-mirrored on jsDelivr and unpkg).
+- [Kineframe Pro (Gumroad)](https://codeblocstudio.gumroad.com/l/kineframe-pro): Optional $15 one-time package containing `kineframe-all.min.css` (Free + Pro), `kineframe-pro.addon.min.css` (Pro add-on), and `kineframe-pro.min.css` (Pro standalone).
+
+## Optional
+
+- [Sitemap](https://kineframe.netlify.app/sitemap.xml): Canonical list of public documentation and playground URLs.
+- [Full Markdown Docs](https://github.com/AmitDeka/Kineframe/blob/main/DOCUMENTATION.md): Complete Markdown reference on GitHub.
+- [Changelog](https://github.com/AmitDeka/Kineframe/blob/main/CHANGELOG.md): Release history from v1.0.0 through v1.5.1.

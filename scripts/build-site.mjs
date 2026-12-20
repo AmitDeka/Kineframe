@@ -42,6 +42,9 @@ const HEADERS_CONTENT = `/*
 
 /sitemap.xml
   Cache-Control: public, max-age=3600
+
+/llms.txt
+  Cache-Control: public, max-age=3600
 `;
 
 function rewriteHtml(html) {
@@ -99,7 +102,7 @@ async function buildSite() {
     await fs.rm(srcHtmlPath);
   }
 
-  for (const file of ['robots.txt', 'sitemap.xml']) {
+  for (const file of ['robots.txt', 'sitemap.xml', 'llms.txt']) {
     const filePath = path.join(SITE, file);
     const content = await fs.readFile(filePath, 'utf8');
     await fs.writeFile(filePath, rewriteSeoFile(content), 'utf8');

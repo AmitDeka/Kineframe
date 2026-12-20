@@ -66,6 +66,14 @@ const TARGETS = [
       { regex: /(<span>Kineframe )\d+\.\d+\.\d+(\. Built for the web)/g, replace: `$1${version}$2` },
     ],
   },
+  {
+    file: 'demo/llms.txt',
+    rules: [
+      { regex: /kineframe@\d+\.\d+\.\d+/g, replace: `kineframe@${version}` },
+      { regex: /(Current release: v)\d+\.\d+\.\d+/g, replace: `$1${version}` },
+      { regex: /(through v)\d+\.\d+\.\d+/g, replace: `$1${version}` },
+    ],
+  },
   ...(hasLocalPro
     ? [
         {
