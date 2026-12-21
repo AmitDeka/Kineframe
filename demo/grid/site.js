@@ -39,6 +39,7 @@
   if (reduced || !targets.length || !('IntersectionObserver' in window)) return;
 
   targets.forEach((el) => el.classList.add('kf-reveal-hidden'));
+  document.documentElement.classList.add('js');
 
   const observer = new IntersectionObserver(
     (entries) => {

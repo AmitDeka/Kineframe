@@ -22,7 +22,7 @@
   <meta name="twitter:title" content="Kineframe Cheat Sheet: CSS @keyframes Reference" />
   <meta name="twitter:description" content="Printable one-page reference for all 176 Kineframe classes, modifiers, CSS variables, and recipes." />
   <meta name="twitter:image" content="https://kineframe.netlify.app/og-image.png" />
-  <title>Cheat Sheet — Kineframe</title>
+  <title>Cheat Sheet | Kineframe</title>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -58,9 +58,9 @@
       <nav class="grid-nav-links" id="primaryNav" aria-label="Primary">
         <a class="nav-link" href="./index.html">Playground</a>
         <a class="nav-link" href="./index.html#archive">Catalogue</a>
+        <a class="nav-link" href="./docs.html">Docs</a>
         <a class="nav-link active" href="./cheatsheet.html">Cheatsheet</a>
         <a class="nav-link" href="./index.html#pricing">Pricing</a>
-        <a class="nav-link" href="./docs.html">Docs</a>
       </nav>
     </div>
   </header>
@@ -83,15 +83,15 @@
       <div class="container">
         <div class="cs-section-head">
           <h2>1. Drop-in CSS (one file)</h2>
-          <span>Category files are optional — no need to link them in HTML</span>
+          <span>Category files are optional, no need to link them in HTML</span>
         </div>
         <div class="cs-setup-grid">
           <div class="code-block">
-            <div class="code-head"><span>Free Core (119 animations · 4.88 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
+            <div class="code-head"><span>Free Core (119 animations, 4.88 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
             <pre>&lt;link rel="stylesheet" href="./dist/kineframe.min.css" /&gt;</pre>
           </div>
           <div class="code-block">
-            <div class="code-head"><span>Pro All-in-One (all 176 · 6.96 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
+            <div class="code-head"><span>Pro All-in-One (all 176, 6.96 KB gzip)</span><button type="button" class="code-copy">Copy</button></div>
             <pre>&lt;link rel="stylesheet" href="./dist/kineframe-all.min.css" /&gt;</pre>
           </div>
         </div>
@@ -104,7 +104,7 @@
               <tr>
                 <td><code>dist/kineframe-all.min.css</code></td>
                 <td>Free + Pro + base helpers (176)</td>
-                <td>New project — drop in <strong>1 file</strong> and everything works.</td>
+                <td>New project: drop in <strong>1 file</strong> and everything works.</td>
               </tr>
               <tr>
                 <td><code>dist/kineframe-pro.addon.min.css</code></td>
@@ -136,7 +136,7 @@
       <div class="container">
         <div class="cs-section-head">
           <h2>3. CSS Custom Properties (<code>--kf-*</code>)</h2>
-          <span>Override inline or in CSS — no <code>!important</code> needed</span>
+          <span>Override inline or in CSS, no <code>!important</code> needed</span>
         </div>
         <div class="doc-table-wrap">
           <table class="doc-table">
@@ -247,9 +247,9 @@
           <ul class="footer-list">
             <li><a href="./index.html">Playground</a></li>
             <li><a href="./index.html#archive">All animations</a></li>
+            <li><a href="./docs.html">Documentation</a></li>
             <li><a href="./cheatsheet.html">Cheatsheet</a></li>
             <li><a href="./index.html#pricing">Pricing</a></li>
-            <li><a href="./docs.html">Documentation</a></li>
           </ul>
         </div>
         <div>
@@ -411,7 +411,7 @@
           block.innerHTML = `
             <div class="cs-cat-head">
               <h3>${cat.label} ${isPro ? `<span class="pro-pill">${LOCK_SVG} Pro</span>` : ''}</h3>
-              <span>${items.length} ${items.length === 1 ? 'class' : 'classes'} · ${isPro ? 'Pro ZIP' : `dist/categories/${cat.id}.min.css`}</span>
+              <span>${items.length} ${items.length === 1 ? 'class' : 'classes'}, ${isPro ? 'Pro ZIP' : `dist/categories/${cat.id}.min.css`}</span>
             </div>
             <div class="cs-class-grid"></div>
           `;
@@ -423,10 +423,10 @@
             btn.innerHTML = isPro
               ? `${LOCK_SVG} ${a.className} <small>Tier ${a.tier}</small>`
               : `${a.className} <small>${a.defaults.duration}</small>`;
-            btn.title = isPro ? 'Pro FX — click to view Kineframe Pro' : `Click to copy ${a.className}`;
+            btn.title = isPro ? 'Pro FX: click to view Kineframe Pro' : `Click to copy ${a.className}`;
             btn.addEventListener('click', () => {
               if (isPro) {
-                showToast('Pro FX — opening Kineframe Pro');
+                showToast('Pro FX: opening Kineframe Pro');
                 window.open(PRO_URL, '_blank', 'noopener');
               } else {
                 copyText(a.className, `Copied ${a.className}`);

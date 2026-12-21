@@ -60,7 +60,11 @@ function rewriteHtml(html) {
     .replaceAll('href="./docs.html#', 'href="/docs/#')
     .replaceAll('href="./docs.html"', 'href="/docs/"')
     .replaceAll('href="./cheatsheet.html#', 'href="/cheatsheet/#')
-    .replaceAll('href="./cheatsheet.html"', 'href="/cheatsheet/"');
+    .replaceAll('href="./cheatsheet.html"', 'href="/cheatsheet/"')
+    .replaceAll('href="../DOCUMENTATION.md"', 'href="https://github.com/AmitDeka/Kineframe/blob/main/DOCUMENTATION.md"')
+    .replaceAll('href="../CHANGELOG.md"', 'href="https://github.com/AmitDeka/Kineframe/blob/main/CHANGELOG.md"')
+    .replaceAll('href="../manifest.json"', 'href="https://github.com/AmitDeka/Kineframe/blob/main/manifest.json"')
+    .replaceAll('href="../LICENSE"', 'href="https://github.com/AmitDeka/Kineframe/blob/main/LICENSE"');
 
   if (NORMALIZED_SITE_URL) {
     out = out.replaceAll(DEFAULT_BASE_URL, NORMALIZED_SITE_URL);
