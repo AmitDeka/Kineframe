@@ -229,6 +229,16 @@ h1, h2, h3 {
   align-items: center;
   gap: var(--space-md);
 }
+.ph-badge {
+  display: inline-block;
+  margin-top: var(--space-lg);
+  line-height: 0;
+}
+.ph-badge img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 
 .hero-field {
   background: var(--color-field);
