@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Reference documentation for Kineframe: installation, bundle sizes, CSS custom properties, utility classes, browser fallbacks, and accessibility." />
-  <meta name="keywords" content="kineframe documentation, css animation docs, css keyframes installation, prefers-reduced-motion, css animation modifiers" />
+  <meta name="description" content="Install and use Kineframe, a zero-JS CSS animation library. Guides for npm, CDN, CSS variables, utility classes, browser support, and accessibility." />
+  <meta name="keywords" content="kineframe documentation, css animation library docs, zero js css animations, css keyframes installation, prefers-reduced-motion, css animation classes" />
   <meta name="author" content="Amit Deka" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#1f47c8" />
@@ -12,32 +12,32 @@
   <link rel="canonical" href="https://kineframe.netlify.app/docs/" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Kineframe" />
-  <meta property="og:title" content="Documentation: Kineframe Pure CSS @keyframes" />
-  <meta property="og:description" content="Complete reference for installing, tuning, and shipping Kineframe pure-CSS @keyframes animations across browsers." />
+  <meta property="og:title" content="Docs: Kineframe CSS-Only Animation Library" />
+  <meta property="og:description" content="How to install and use Kineframe: npm, CDN, CSS variables, utility classes, browser fallbacks, and reduced motion." />
   <meta property="og:url" content="https://kineframe.netlify.app/docs/" />
   <meta property="og:image" content="https://kineframe.netlify.app/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Documentation: Kineframe Pure CSS @keyframes" />
-  <meta name="twitter:description" content="Installation, bundle sizes, CSS variables, utility classes, browser support, and accessibility." />
+  <meta name="twitter:title" content="Docs: Kineframe CSS-Only Animation Library" />
+  <meta name="twitter:description" content="Install via npm or CDN and tweak CSS-only @keyframes with variables. Zero JavaScript needed." />
   <meta name="twitter:image" content="https://kineframe.netlify.app/og-image.png" />
-  <title>Documentation: Kineframe Pure CSS @keyframes</title>
+  <title>Docs: Kineframe CSS-Only Animation Library</title>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "TechArticle",
-          "headline": "Documentation: Kineframe Pure CSS @keyframes",
-          "description": "Reference documentation for Kineframe: installation, bundle sizes, CSS custom properties, utility classes, browser fallbacks, and accessibility.",
+          "headline": "Docs: Kineframe CSS-Only Animation Library",
+          "description": "Install and use Kineframe, a zero-JS CSS animation library. Guides for npm, CDN, CSS variables, utility classes, browser support, and accessibility.",
           "url": "https://kineframe.netlify.app/docs/",
           "image": "https://kineframe.netlify.app/og-image.png",
           "author": {
             "@type": "Person",
             "name": "Amit Deka"
           },
-          "dateModified": "2026-12-20"
+          "dateModified": "2026-12-26"
         },
         {
           "@type": "FAQPage",
@@ -110,7 +110,7 @@
     <section class="docs-hero-field" aria-label="Documentation header">
       <div class="container">
         <h1 class="kf-fade-in-up kf-fast">Documentation</h1>
-        <p class="kf-fade-in-up kf-fast kf-delay-1">Install, configure, and ship 119 free pure-CSS @keyframes animations (+ 57 Pro FX) with zero runtime JavaScript. More animations coming soon.</p>
+        <p class="kf-fade-in-up kf-fast kf-delay-1">How to install and use Kineframe: 119 free CSS-only animations (+ 57 Pro FX), no JavaScript required.</p>
       </div>
     </section>
 
@@ -146,7 +146,7 @@
 
           <section class="doc-section" id="installation">
             <h2>Installation</h2>
-            <p>Drop in the compiled CSS, import via npm, or include a single standalone category file.</p>
+            <p>Drop in the compiled CSS file, grab it from npm, or load a single category.</p>
 
             <div class="tab-strip" role="tablist">
               <button type="button" class="tab-btn active" data-tab="install-html">HTML drop-in</button>
@@ -163,7 +163,7 @@
             </div>
             <div class="tab-panel" id="install-cdn">
               <div class="code-block">
-                <div class="code-head"><span>jsDelivr / unpkg (after publish)</span><button type="button" class="code-copy">Copy</button></div>
+                <div class="code-head"><span>jsDelivr / unpkg (live now)</span><button type="button" class="code-copy">Copy</button></div>
                 <pre>&lt;!-- jsDelivr --&gt;
 &lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/kineframe@1.5.1/dist/kineframe.min.css" /&gt;
 
@@ -213,7 +213,7 @@ import 'kineframe/categories/fades/min';</pre>
 
           <section class="doc-section" id="usage">
             <h2>Basic usage</h2>
-            <p>Every animation class runs standalone without a base class. Add modifiers or inline CSS custom properties when overriding timing or travel distance.</p>
+            <p>Every class works on its own, no base class needed. Add helper classes or inline CSS variables whenever you want to tweak timing or distance.</p>
             <div class="inline-demo">
               <div class="demo-tile kf-float" id="inlineTile"></div>
               <div style="flex:1;min-width:200px;">
@@ -237,16 +237,16 @@ import 'kineframe/categories/fades/min';</pre>
             </div>
             <h3>Category notes</h3>
             <ul>
-              <li><strong>Clip-path reveals (Pro FX):</strong> Work out of the box with self-contained <code>@supports</code> fallbacks to opacity + scale on older engines.</li>
-              <li><strong>Elastic &amp; back (Pro FX):</strong> Curves are baked directly into <code>@keyframes</code> stops so they run without CSS <code>linear()</code> easing.</li>
-              <li><strong>UI states (Pro FX):</strong> Drop directly onto toasts, modals, drawers, badges, buttons, and tooltips.</li>
-              <li><strong>Core transforms:</strong> Uses <code>translate3d()</code>, <code>scale3d()</code>, and <code>rotate()</code> with zero layout thrash.</li>
+              <li><strong>Clip-path reveals (Pro FX):</strong> Include built-in <code>@supports</code> fallbacks to opacity and scale on older browsers.</li>
+              <li><strong>Elastic &amp; back (Pro FX):</strong> Curves are baked straight into <code>@keyframes</code> stops so they work without CSS <code>linear()</code> easing.</li>
+              <li><strong>UI states (Pro FX):</strong> Ready for toasts, modals, drawers, badges, buttons, and tooltips.</li>
+              <li><strong>Core transforms:</strong> Uses <code>translate3d()</code>, <code>scale3d()</code>, and <code>rotate()</code> so layouts do not jump or reflow.</li>
             </ul>
           </section>
 
           <section class="doc-section" id="tokens">
             <h2>CSS variables</h2>
-            <p>Duration, delay, easing, and iteration tokens remain unset on <code>:root</code> so each animation keeps its curated default unless overridden.</p>
+            <p>Duration, delay, easing, and iteration variables are left unset on <code>:root</code> so each animation keeps its own default until you override it.</p>
             <div class="doc-table-wrap">
               <table class="doc-table">
                 <thead><tr><th>Variable</th><th>Default</th><th>Purpose</th></tr></thead>
@@ -324,7 +324,7 @@ document.querySelectorAll('[data-kf]').forEach((el) =&gt; observer.observe(el));
 
           <section class="doc-section" id="delivery">
             <h2>Vanilla CSS, npm, and CDN</h2>
-            <p>This release focuses on pure CSS delivery with zero build-tool lock-in. Dedicated framework guides will be added in a future update.</p>
+            <p>Right now the docs stick to plain HTML, CSS, npm, and CDNs. Framework guides (React, Vue, Tailwind, and more) are coming later.</p>
             <div class="fw-grid">
               <div class="fw-item">
                 <h3>Vanilla HTML &amp; CSS</h3>
@@ -334,7 +334,7 @@ document.querySelectorAll('[data-kf]').forEach((el) =&gt; observer.observe(el));
               </div>
               <div class="fw-item">
                 <h3>npm package (npmjs.com)</h3>
-                <p>Install via npm once published. Subpath exports give you compat, unprefixed, or single-category bundles.</p>
+                <p>Install straight from npm. Subpath exports let you import the full bundle, the unprefixed build, or a single category.</p>
                 <div class="code-block"><pre>npm install kineframe
 
 import 'kineframe';
@@ -343,7 +343,7 @@ import 'kineframe/categories/fades/min';</pre></div>
               </div>
               <div class="fw-item">
                 <h3>jsDelivr &amp; unpkg CDNs</h3>
-                <p>Automatically mirrored once published to npm. Pin the exact version for immutable caching.</p>
+                <p>Live on both CDNs straight from npm. Pin the version number so browsers can cache it safely.</p>
                 <div class="code-block"><pre>https://cdn.jsdelivr.net/npm/kineframe@1.5.1/dist/kineframe.min.css
 https://unpkg.com/kineframe@1.5.1/dist/kineframe.min.css</pre></div>
               </div>
@@ -371,7 +371,7 @@ Samsung &gt;= 10
 not dead</pre>
             </div>
             <ul>
-              <li><strong>Tier A (153 FX):</strong> Pure <code>transform</code> and <code>opacity</code> for universal compositor performance.</li>
+              <li><strong>Tier A (153 FX):</strong> Pure <code>transform</code> and <code>opacity</code>, so animations stay smooth and work everywhere.</li>
               <li><strong>Tier B (23 FX):</strong> Autoprefixed (<code>-webkit-clip-path</code>, <code>-webkit-backface-visibility</code>, <code>-webkit-background-clip</code>) with self-contained <code>@supports</code> fallbacks.</li>
               <li><strong>Excluded non-universal syntax:</strong> No <code>linear()</code> easing, no required <code>@property</code>, no <code>animation-timeline</code>, no <code>offset-path</code>, and no standalone <code>translate</code>, <code>rotate</code>, or <code>scale</code> properties.</li>
             </ul>
@@ -379,7 +379,7 @@ not dead</pre>
 
           <section class="doc-section" id="accessibility">
             <h2>Accessibility</h2>
-            <p>Kineframe collapses animation durations to <code>0.001ms</code> when <code>prefers-reduced-motion: reduce</code> is active so content settles immediately.</p>
+            <p>Kineframe cuts animation durations down to <code>0.001ms</code> when <code>prefers-reduced-motion: reduce</code> is turned on, so elements settle right away.</p>
             <div class="code-block">
               <div class="code-head"><span>Built-in media rule</span><button type="button" class="code-copy">Copy</button></div>
               <pre>@media (prefers-reduced-motion: reduce) {
@@ -488,7 +488,7 @@ npm run verify</pre>
             <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>Kineframe</span>
           </a>
-          <p class="footer-note">CSS motion you drop in and ship. 119 free keyframes + 57 Pro FX across 8 categories, with more animations coming in future updates and zero JavaScript required.</p>
+          <p class="footer-note">Drop-in CSS animations with zero JavaScript. 119 free MIT keyframes plus 57 optional Pro FX across 8 categories, with more on the way.</p>
         </div>
         <div>
           <div class="footer-title">Library</div>
@@ -512,8 +512,8 @@ npm run verify</pre>
         </div>
       </div>
       <div class="footer-bottom">
-        <span>Kineframe 1.5.1. Built for the web, not a single framework.</span>
-        <span>Open source under MIT.</span>
+        <span>Kineframe 1.5.1. Plain CSS for any website.</span>
+        <span>Free Core is MIT licensed.</span>
       </div>
     </div>
   </footer>

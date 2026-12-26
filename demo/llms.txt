@@ -1,6 +1,6 @@
 # Kineframe
 
-> Pure-CSS `@keyframes` animation library engineered for broad cross-browser compatibility, GPU-composited performance, and zero runtime JavaScript. Current release: v1.5.1 (119 Free Core MIT animations + 57 optional Pro FX = 176 total across 8 categories).
+> CSS-only `@keyframes` animation library with zero JavaScript. Current release: v1.5.1 (119 free MIT animations in 4.88 KB gzip + 57 optional Pro FX = 176 total across 8 categories).
 
 Kineframe avoids modern-only CSS animation syntax (no required `@property`, no `linear()` easing, no `offset-path`, no `animation-timeline`, and no standalone `translate`/`rotate`/`scale` properties) so animations work reliably on Safari >= 12, iOS >= 12, Firefox ESR, Android >= 7, Samsung >= 10, and modern desktop browsers. Built-in `@media (prefers-reduced-motion: reduce)` handling is included in the core stylesheet.
 
@@ -15,7 +15,7 @@ Kineframe avoids modern-only CSS animation syntax (no required `@property`, no `
 
 ## Core Usage
 
-- Every `.kf-*` animation class works standalone — no base class required (`.kf` is optional).
+- Every `.kf-*` animation class works standalone, no base class required (`.kf` is optional).
 - Customize timing without `!important` using CSS custom properties: `--kf-duration`, `--kf-delay`, `--kf-easing`, `--kf-iterations`, `--kf-direction`, `--kf-fill-mode`, `--kf-play-state`, `--kf-distance`, `--kf-scale`, `--kf-angle`, `--kf-blur`, `--kf-perspective`.
 - Utility modifiers include speed (`kf-instant`, `kf-faster`, `kf-fast`, `kf-normal`, `kf-slow`, `kf-slower`, `kf-ultra-slow`), delays (`kf-delay-0` to `kf-delay-10`, `kf-delay-15`, `kf-delay-20`, `kf-delay-30`), easing (`kf-ease-linear`, `kf-ease-in`, `kf-ease-out`, `kf-ease-in-out`, `kf-ease-smooth`, `kf-ease-snappy`, `kf-ease-spring`, `kf-ease-bounce`), repeat/direction/fill/play-state, distance (`kf-dist-sm`, `kf-dist-md`, `kf-dist-lg`, `kf-dist-xl`), transform origins, `kf-gpu`, and `kf-3d`.
 - Compatibility tiers: **Tier A (153)** uses pure `transform` and `opacity`; **Tier B (23)** adds `-webkit-` prefixes and `@supports` fallbacks for `clip-path`, `filter`, 3D perspective, SVG strokes, shadows, or background paint.

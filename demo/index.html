@@ -5,9 +5,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description"
-    content="Pure-CSS @keyframes animation library with 119 free core animations, 57 Pro FX, live timing playground, and zero JavaScript (4.88 KB gzip)." />
+    content="Free CSS-only animation library with 119 @keyframes, zero JavaScript, and a live playground. Just link one 4.88 KB gzip stylesheet." />
   <meta name="keywords"
-    content="css animation library, css keyframes, pure css animations, zero js animations, gpu composited css, micro-interactions, kineframe, animate css alternative" />
+    content="css animation library, css only animation library, zero js animation library, css keyframes, pure css animations, lightweight css animations, copy paste css animations, animate.css alternative, kineframe" />
   <meta name="author" content="Amit Deka" />
   <meta name="google-site-verification" content="3gWvxmtcsBoMhoBIFWlb14CKHF-g_Jj28mTZV23bM1U" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
@@ -16,26 +16,28 @@
   <link rel="canonical" href="https://kineframe.netlify.app/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Kineframe" />
-  <meta property="og:title" content="Kineframe: Pure CSS @keyframes Animation Library" />
+  <meta property="og:title" content="Kineframe: CSS-Only Animation Library (Zero JS)" />
   <meta property="og:description"
-    content="119 free GPU-composited @keyframes + 57 Pro FX across 8 categories. Broad cross-browser support, interactive playground, and zero runtime JavaScript." />
+    content="119 free CSS @keyframes animations in 4.88 KB gzip, zero JavaScript required, plus 57 optional Pro FX. Try them live in the browser." />
   <meta property="og:url" content="https://kineframe.netlify.app/" />
   <meta property="og:image" content="https://kineframe.netlify.app/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Kineframe pure CSS keyframes animation library preview" />
+  <meta property="og:image:alt" content="Kineframe CSS-only animation library with zero JavaScript" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Kineframe: Pure CSS @keyframes Animation Library" />
+  <meta name="twitter:title" content="Kineframe: CSS-Only Animation Library (Zero JS)" />
   <meta name="twitter:description"
-    content="119 free GPU-composited @keyframes + 57 Pro FX across 8 categories. Zero runtime JavaScript." />
+    content="119 free CSS @keyframes animations (4.88 KB gzip) with zero JavaScript. Optional 57 Pro FX pack available." />
   <meta name="twitter:image" content="https://kineframe.netlify.app/og-image.png" />
-  <title>Kineframe: Pure CSS @keyframes Animation Library</title>
+  <title>Kineframe: CSS-Only Animation Library (Zero JS)</title>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Kineframe",
-      "description": "Pure-CSS @keyframes animation library with 119 free core animations and 57 Pro FX across 8 standalone categories, broad Browserslist support, and zero runtime JavaScript.",
+      "description": "Free CSS-only @keyframes animation library with zero JavaScript. Includes 119 MIT-licensed animations in 4.88 KB gzip, plus 57 optional Pro FX across 8 categories.",
+      "keywords": "CSS animation library, CSS only, zero JavaScript, @keyframes, lightweight CSS animations",
+      "isAccessibleForFree": true,
       "url": "https://kineframe.netlify.app/",
       "applicationCategory": "DeveloperApplication",
       "operatingSystem": "Any (Web Browser)",
@@ -47,6 +49,10 @@
       "image": "https://kineframe.netlify.app/og-image.png",
       "license": "https://github.com/AmitDeka/Kineframe/blob/main/LICENSE",
       "codeRepository": "https://github.com/AmitDeka/Kineframe",
+      "sameAs": [
+        "https://github.com/AmitDeka/Kineframe",
+        "https://www.npmjs.com/package/kineframe"
+      ],
       "offers": [
         {
           "@type": "Offer",
@@ -100,10 +106,9 @@
   <main>
     <section class="poster-hero" aria-label="Poster hero">
       <div class="hero-left">
-        <h1 class="kf-fade-in-up kf-fast">Pure CSS motion, indexed</h1>
+        <h1 class="kf-fade-in-up kf-fast">CSS-only animations, zero JS</h1>
         <div>
-          <p class="hero-sub kf-fade-in-up kf-fast kf-delay-1">119 free GPU-composited @keyframes + 57 Pro FX across 8 categories, 4.88&nbsp;KB gzip. More
-            animations coming soon.</p>
+          <p class="hero-sub kf-fade-in-up kf-fast kf-delay-1">Drop in one 4.88&nbsp;KB stylesheet for 119 free @keyframes animations. No JavaScript needed. 57 optional Pro FX are available separately.</p>
           <div class="hero-actions kf-fade-in-up kf-fast kf-delay-2" style="margin-top:var(--space-lg);">
             <a class="btn btn--primary" href="#archive">Open catalogue</a>
             <button type="button" class="btn btn--secondary" id="btnHeroUnlock">Get Pro</button>
@@ -119,7 +124,7 @@
         </div>
         <div>
           <div class="hero-big-num kf-zoom-in kf-fast kf-delay-2">119</div>
-          <div class="hero-big-label kf-fade-in-up kf-fast kf-delay-3">free keyframes + 57 Pro FX, more coming soon</div>
+          <div class="hero-big-label kf-fade-in-up kf-fast kf-delay-3">free CSS animations, plus 57 optional Pro FX</div>
         </div>
       </div>
     </section>
@@ -129,8 +134,8 @@
         <div class="container">
           <div class="mark-grid">
             <div>
-              <h2>Precision timing</h2>
-              <p>Drag to override --kf-duration and --kf-delay live across every preview.</p>
+              <h2>Try timing live</h2>
+              <p>Move the sliders to test --kf-duration and --kf-delay on every preview.</p>
               <div class="mark-live-track">
                 <div class="mark-live-box kf-fade-in-up" id="markLiveBox"></div>
                 <div class="mark-live-info">
@@ -191,8 +196,8 @@
       <div class="container">
         <div class="statement-grid">
           <div aria-hidden="true"></div>
-          <p class="statement-text">Every animation targets <a href="./docs.html#compatibility">Safari 12, iOS 12,
-              Firefox ESR, Android 7, and Samsung 10</a> without JavaScript, linear easing, or Houdini dependencies.</p>
+          <p class="statement-text">Runs on <a href="./docs.html#compatibility">Safari 12, iOS 12,
+              Firefox ESR, Android 7, and Samsung 10</a>. Pure CSS, no JavaScript, no linear() easing, no Houdini setup.</p>
         </div>
       </div>
     </section>
@@ -200,8 +205,8 @@
     <section class="catalogue-section" id="archive" aria-label="Animation catalogue">
       <div class="container">
         <div class="cat-head">
-          <h2>The catalogue, by category</h2>
-          <p>Choose a category from the index, filter by tier or plan, and preview any record live.</p>
+          <h2>Browse all animations</h2>
+          <p>Pick a category, filter by browser tier or plan, and test any class right here.</p>
         </div>
 
         <div class="quick-filters">
@@ -324,7 +329,7 @@
               <span class="pricing-price">$0</span>
             </div>
             <div class="pricing-cadence">Free forever, no account required</div>
-            <p class="pricing-desc">Core CSS @keyframes for everyday entrances, exits, attention cues, and rotations.
+            <p class="pricing-desc">Everyday fades, slides, zooms, rotations, and attention cues. Just add a class.
             </p>
             <ul class="pricing-features">
               <li>119 core animations (5 categories)</li>
@@ -345,8 +350,7 @@
               <span class="pricing-price">$15</span>
             </div>
             <div class="pricing-cadence">One-time payment, lifetime commercial use</div>
-            <p class="pricing-desc">All-in-one kit for solo developers, teams, and agencies shipping commercial and
-              client websites.</p>
+            <p class="pricing-desc">One zip with everything for personal, team, and client websites.</p>
             <ul class="pricing-features">
               <li>176 animations included (119 Core + 57 Pro FX)</li>
               <li>kineframe-all.min.css (6.96 KB gzip, 1 file)</li>
@@ -438,9 +442,8 @@
           </table>
         </div>
 
-        <p class="pricing-footnote">One-time payment, no recurring fees. More animation packs are added in future
-          updates and included free during your 1-year update window. Pro CSS files live in a private package
-          (kineframe-pro) and are never loaded in public demos or browser DevTools.</p>
+        <p class="pricing-footnote">Pay once, no subscriptions. New animation packs added during your first year are
+          included free. Pro CSS lives in a separate private package, so it never loads in the public demo or DevTools.</p>
       </div>
     </section>
   </main>
@@ -453,8 +456,8 @@
             <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>Kineframe</span>
           </a>
-          <p class="footer-note">CSS motion you drop in and ship. 119 free keyframes + 57 Pro FX across 8 categories,
-            with more animations coming in future updates and zero JavaScript required.</p>
+          <p class="footer-note">Drop-in CSS animations with zero JavaScript. 119 free MIT keyframes plus 57 optional
+            Pro FX across 8 categories, with more on the way.</p>
         </div>
         <div>
           <div class="footer-title">Library</div>
@@ -478,8 +481,8 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>Kineframe 1.5.1. Built for the web, not a single framework.</span>
-        <span>Open source under MIT.</span>
+        <span>Kineframe 1.5.1. Plain CSS for any website.</span>
+        <span>Free Core is MIT licensed.</span>
       </div>
     </div>
   </footer>
@@ -508,8 +511,8 @@
             rel="noopener">Get Kineframe Pro</a>
         </div>
       </div>
-      <p style="margin:0;font-size:var(--text-xs);color:var(--color-muted);">Pro CSS files live in a private package and
-        are never exposed in public bundles or browser DevTools.</p>
+      <p style="margin:0;font-size:var(--text-xs);color:var(--color-muted);">Pro CSS lives in a separate private package,
+        so it never loads in the public demo or DevTools.</p>
     </div>
   </div>
 
