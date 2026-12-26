@@ -1,7 +1,7 @@
 {
   "name": "kineframe",
   "version": "1.5.1",
-  "description": "A massive, pure-CSS @keyframes animation library engineered for universal cross-browser support and zero JS runtime overhead.",
+  "description": "Pure-CSS @keyframes animation library with zero JavaScript. 119 free MIT animations in 4.88 KB gzip.",
   "keywords": [
     "css",
     "css-animations",

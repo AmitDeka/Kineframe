@@ -1,16 +1,16 @@
 # Kineframe
 
-> A massive, pure-CSS `@keyframes` animation library engineered for universal cross-browser compatibility, GPU-composited performance, and zero JavaScript overhead.
+> Pure-CSS `@keyframes` animation library with zero JavaScript. 119 free MIT animations in 4.88 KB gzip, plus 57 optional Pro FX.
 
-## Highlights
-- **176 Pure-CSS `@keyframes` Animations** across 8 curated categories (**119 Free Core**: attention seekers, fades, slides, zooms, rotations; **57 Pro FX**: clip-path reveals, elastic & back, UI states) — more animations coming in future updates.
-- **Broad Browserslist Coverage:** Autoprefixed for `> 0.5%`, `last 4 versions`, `Firefox ESR`, `Safari >= 12`, `iOS >= 12`, `Android >= 7`, `Samsung >= 10`, `not dead` — with `@supports` fallbacks for `clip-path`, `filter`, and 3D transforms.
-- **No Bleeding-Edge Breakage:** Built with classic `transform: translate3d()/scale()/rotate()`, explicit `@keyframes` stops instead of `linear()`, no required `@property`, `offset-path`, or `animation-timeline`.
-- **Accessible by Default:** Built-in `@media (prefers-reduced-motion: reduce)` handling.
-- **Standalone or Modular:** Use the full bundle (`dist/kineframe.min.css`), the slim evergreen bundle (`dist/kineframe.modern.min.css`), or individual category files (`dist/categories/*.min.css`).
-- **Tunable via CSS Custom Properties:** Customize duration, delay, easing, iterations, distance, scale, angle, and blur directly in CSS or HTML without `!important`.
+## What's inside
+- **176 pure-CSS `@keyframes` animations** across 8 categories (**119 Free Core**: attention seekers, fades, slides, zooms, rotations; **57 Pro FX**: clip-path reveals, elastic & back, UI states), with more animations coming soon.
+- **Broad browser support:** Autoprefixed for `> 0.5%`, `last 4 versions`, `Firefox ESR`, `Safari >= 12`, `iOS >= 12`, `Android >= 7`, `Samsung >= 10`, and `not dead`, with `@supports` fallbacks for `clip-path`, `filter`, and 3D transforms.
+- **No modern-only syntax:** Uses plain `transform: translate3d()/scale()/rotate()` and explicit `@keyframes` stops. Avoids `linear()`, required `@property`, `offset-path`, and `animation-timeline`.
+- **Reduced motion included:** Built-in `@media (prefers-reduced-motion: reduce)` handling in the core stylesheet.
+- **One file or single categories:** Load the full bundle (`dist/kineframe.min.css`), the unprefixed modern bundle (`dist/kineframe.modern.min.css`), or a single category file (`dist/categories/*.min.css`). External `.map` source maps ship alongside minified Free Core files.
+- **CSS variables instead of `!important`:** Tune duration, delay, easing, iterations, distance, scale, angle, and blur directly in CSS or inline HTML.
 
-## Quick Start
+## Quick start
 
 ### npm
 ```bash
@@ -29,58 +29,57 @@ import 'kineframe/categories/fades/min'; // Single standalone category
 <link rel="stylesheet" href="https://unpkg.com/kineframe@1.5.1/dist/kineframe.min.css" />
 ```
 
-### HTML Drop-In
+### HTML drop-in
 ```html
 <link rel="stylesheet" href="./dist/kineframe.min.css" />
 
-<div class="kf-fade-in-up">Smooth entrance</div>
-<button class="kf-pulse kf-slow kf-infinite">Get Started</button>
+<div class="kf-fade-in-up">Fades in cleanly</div>
+<button class="kf-pulse kf-slow kf-infinite">Get started</button>
 ```
 
-### Individual Category Import (Optional)
-You don’t need to link category files in HTML — just link `dist/kineframe.min.css`. Individual files are only for pages wanting a single category:
+### Single category import (optional)
+You don't need to link category files in HTML. Just load `dist/kineframe.min.css`. Grab a file from `dist/categories/` only if a page needs one category:
 ```css
 @import "kineframe/categories/fades";
 @import "kineframe/categories/slides/min";
 ```
 
-### Customize with CSS Custom Properties
+### Customize with CSS variables
 ```html
 <div
   class="kf-slide-in-right"
   style="--kf-duration: 0.9s; --kf-delay: 0.2s; --kf-distance: 64px;"
 >
-  Custom motion
+  Custom timing
 </div>
 ```
 
-## Utility Modifiers
+## Utility modifiers
 - **Speed:** `kf-instant`, `kf-faster`, `kf-fast`, `kf-normal`, `kf-slow`, `kf-slower`, `kf-ultra-slow`
 - **Delay:** `kf-delay-1` (0.1s) through `kf-delay-10` (1.0s), plus `kf-delay-15`, `kf-delay-20`, `kf-delay-30`
 - **Easing:** `kf-ease-linear`, `kf-ease-in`, `kf-ease-out`, `kf-ease-in-out`, `kf-ease-spring`, `kf-ease-bounce`, `kf-ease-snappy`, `kf-ease-smooth`
-- **Repeat & Control:** `kf-once`, `kf-repeat-2`, `kf-repeat-3`, `kf-infinite`, `kf-alternate`, `kf-alternate-reverse`, `kf-reverse`, `kf-forwards`, `kf-backwards`, `kf-both`, `kf-paused`, `kf-running`
-- **Intensity & Hints:** `kf-dist-sm`, `kf-dist-lg`, `kf-dist-xl`, `kf-gpu`, `kf-3d`, `kf-origin-center`, `kf-origin-top`, `kf-origin-bottom`, `kf-origin-left`, `kf-origin-right`
+- **Repeat & control:** `kf-once`, `kf-repeat-2`, `kf-repeat-3`, `kf-infinite`, `kf-alternate`, `kf-alternate-reverse`, `kf-reverse`, `kf-forwards`, `kf-backwards`, `kf-both`, `kf-paused`, `kf-running`
+- **Intensity & hints:** `kf-dist-sm`, `kf-dist-lg`, `kf-dist-xl`, `kf-gpu`, `kf-3d`, `kf-origin-center`, `kf-origin-top`, `kf-origin-bottom`, `kf-origin-left`, `kf-origin-right`
 
-## Compatibility Tiers (in `manifest.json`)
-- **Tier A (`universal`):** Pure `transform` + `opacity` (compositor-accelerated, works everywhere).
-- **Tier B (`prefixed-fallback`):** Uses `clip-path`, `filter`, 3D `perspective`, or SVG strokes with `-webkit-` prefixes and safe `@supports` fallbacks.
+## Compatibility tiers (in `manifest.json`)
+- **Tier A (`universal`):** Pure `transform` and `opacity` (compositor-friendly, works across browsers).
+- **Tier B (`prefixed-fallback`):** Uses `clip-path`, `filter`, 3D `perspective`, or SVG strokes with `-webkit-` prefixes and `@supports` fallbacks.
 
-## Documentation
-For full installation options, bundle sizes, CSS custom properties, every utility/modifier class, vanilla CSS/npm/CDN delivery, source maps, accessibility, and troubleshooting, open the styled in-site docs at [kineframe.netlify.app/docs/](https://kineframe.netlify.app/docs/) or read [DOCUMENTATION.md](https://github.com/AmitDeka/Kineframe/blob/main/DOCUMENTATION.md).
-
-## Interactive Playground
-Try the live playground at [kineframe.netlify.app](https://kineframe.netlify.app/) (or open `demo/index.html` locally) to browse, search, filter, tune speed/easing/delay, inspect browser tier badges, toggle reduced-motion, and copy ready-to-use CSS/HTML snippets.
+## Docs & live playground
+- **Playground:** [kineframe.netlify.app](https://kineframe.netlify.app/) (browse, search, filter by tier, test timing/easing, and copy HTML/CSS snippets). You can also open `demo/index.html` locally.
+- **Docs:** [kineframe.netlify.app/docs/](https://kineframe.netlify.app/docs/) (install options, bundle sizes, variables, modifiers, browser support, and troubleshooting) or [DOCUMENTATION.md](https://github.com/AmitDeka/Kineframe/blob/main/DOCUMENTATION.md).
+- **Cheat sheet:** [kineframe.netlify.app/cheatsheet/](https://kineframe.netlify.app/cheatsheet/) (all 176 classes on one printable page).
 
 ## Free vs. Pro
 - **Free Core (`$0`, MIT):** `119` animations across `5` categories in `dist/kineframe.min.css` (`4.88 KB` gzip).
-- **Kineframe Pro (`$15` one-time):** Adds `57` Pro FX (`clip-reveals`, `elastic-back`, `ui-states`) — [get it on Gumroad](https://codeblocstudio.gumroad.com/l/kineframe-pro).
-  - `dist/kineframe-all.min.css` — Free + Pro + base helpers *(1 file, easiest)*
-  - `dist/kineframe-pro.addon.min.css` — Pro only, stack under Free `kineframe.min.css`
-  - `dist/kineframe-pro.min.css` — Pro + base helpers *(no Free)*
+- **Kineframe Pro (`$15` one-time):** Adds `57` Pro FX (`clip-reveals`, `elastic-back`, `ui-states`) in a private zip. [Get Kineframe Pro on Gumroad](https://codeblocstudio.gumroad.com/l/kineframe-pro).
+  - `dist/kineframe-all.min.css`: Free + Pro + base helpers *(1 file, easiest for new projects)*
+  - `dist/kineframe-pro.addon.min.css`: Pro FX only *(add right after Free `kineframe.min.css`)*
+  - `dist/kineframe-pro.min.css`: Pro FX + base helpers *(no Free Core classes)*
 
 ## Development
 ```bash
 npm install
-npm run build   # Builds dist/ bundles, per-category files, and manifest.json
-npm run check   # Validates keyframes, compatibility rules, and bundle sizes
+npm run build   # Builds dist/ bundles, source maps, category files, and manifest.json
+npm run check   # Checks keyframes, browser-support rules, bundle sizes, and leaks
 ```
