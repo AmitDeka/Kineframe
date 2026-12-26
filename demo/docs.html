@@ -47,7 +47,7 @@
               "name": "Why did .kf-fast not override my animation?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Confirm the full bundle (dist/kineframe.min.css) is loaded. Standalone category files omit _modifiers.css to keep payloads minimal."
+                "text": "Check that you loaded dist/kineframe.min.css. Single-category files leave out _modifiers.css to stay small."
               }
             },
             {
@@ -71,7 +71,7 @@
               "name": "Why do these pages work offline via file://?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "npm run build emits demo/manifest-data.js alongside manifest.json to avoid browser CORS blocks on local files."
+                "text": "npm run build creates demo/manifest-data.js next to manifest.json, so local file:// pages don't hit browser CORS errors."
               }
             }
           ]
@@ -110,7 +110,7 @@
     <section class="docs-hero-field" aria-label="Documentation header">
       <div class="container">
         <h1 class="kf-fade-in-up kf-fast">Documentation</h1>
-        <p class="kf-fade-in-up kf-fast kf-delay-1">How to install and use Kineframe: 119 free CSS-only animations (+ 57 Pro FX), no JavaScript required.</p>
+        <p class="kf-fade-in-up kf-fast kf-delay-1">How to install Kineframe's 119 free CSS animations (zero JS) and 57 optional Pro FX.</p>
       </div>
     </section>
 
@@ -246,7 +246,7 @@ import 'kineframe/categories/fades/min';</pre>
 
           <section class="doc-section" id="tokens">
             <h2>CSS variables</h2>
-            <p>Duration, delay, easing, and iteration variables are left unset on <code>:root</code> so each animation keeps its own default until you override it.</p>
+            <p>Duration, delay, easing, and iteration aren't set on <code>:root</code>, so each animation keeps its default until you change it.</p>
             <div class="doc-table-wrap">
               <table class="doc-table">
                 <thead><tr><th>Variable</th><th>Default</th><th>Purpose</th></tr></thead>
@@ -284,7 +284,7 @@ import 'kineframe/categories/fades/min';</pre>
 
           <section class="doc-section" id="categories">
             <h2>Categories (8 in v1.5.1)</h2>
-            <p>Loaded directly from <code>manifest.json</code>. You do <strong>not</strong> need to link category files in HTML: just link <code>dist/kineframe.min.css</code> (Free) or <code>dist/kineframe-all.min.css</code> (Pro). Individual <code>dist/categories/*.min.css</code> files are optional if a page only needs 1 category.</p>
+            <p>Loaded from <code>manifest.json</code>. You don't need separate category links in HTML: load <code>dist/kineframe.min.css</code> (Free) or <code>dist/kineframe-all.min.css</code> (Pro). Grab a file from <code>dist/categories/</code> only if you want a single category.</p>
             <div class="doc-table-wrap">
               <table class="doc-table" id="catTable">
                 <thead><tr><th>Category</th><th>ID</th><th>Count</th><th>Plan</th><th>Standalone bundle</th></tr></thead>
@@ -349,7 +349,7 @@ https://unpkg.com/kineframe@1.5.1/dist/kineframe.min.css</pre></div>
               </div>
               <div class="fw-item">
                 <h3>cdnjs &amp; source maps</h3>
-                <p><code>cdnjs</code> listing follows after npm adoption. Free minified bundles ship external <code>.map</code> files mapping DevTools back to <code>src/</code> at zero runtime cost.</p>
+                <p>I'll submit to <code>cdnjs</code> once the npm package has more downloads. The free minified CSS files include <code>.map</code> source maps, which DevTools only downloads when open.</p>
                 <div class="code-block"><pre>dist/kineframe.min.css.map
 dist/kineframe.modern.min.css.map
 dist/categories/*.min.css.map</pre></div>
@@ -423,7 +423,7 @@ npm run verify</pre>
 
           <section class="doc-section" id="pro-licensing">
             <h2>Kineframe Free vs. Pro</h2>
-            <p>Kineframe Core (<strong>119 animations</strong> across 5 categories) is MIT-licensed and free in <code>dist/kineframe.min.css</code>. The <strong>57 Pro FX animations</strong> across 3 categories live in a separate private package (<code>kineframe-pro</code>) with animated WebP previews in the playground so zero Pro CSS or <code>@keyframes</code> can be copied from DevTools. More animation packs are added in future updates.</p>
+            <p>Free Core (<strong>119 animations</strong>, 5 categories) is MIT-licensed in <code>dist/kineframe.min.css</code>. The <strong>57 Pro FX</strong> (3 categories) stay in a private zip, so the playground only shows animated WebP previews for them.</p>
             <div class="doc-table-wrap">
               <table class="doc-table">
                 <thead>
@@ -433,17 +433,17 @@ npm run verify</pre>
                   <tr>
                     <td><code>dist/kineframe-all.min.css</code></td>
                     <td><strong>Free + Pro + base helpers</strong> (all 176, 6.96 KB gzip)</td>
-                    <td>New project: drop in <strong>1 file</strong> and everything works (easiest).</td>
+                    <td>Starting a new project? Use this single file.</td>
                   </tr>
                   <tr>
                     <td><code>dist/kineframe-pro.addon.min.css</code></td>
                     <td><strong>Only the 57 Pro FX</strong> (2.43 KB gzip, no base helpers)</td>
-                    <td>Already loading Free <code>kineframe.min.css</code>? Add this underneath for the same result as <code>all.min</code> without duplicating base code.</td>
+                    <td>Already loading Free <code>kineframe.min.css</code>? Add this right after it so you don't repeat base rules.</td>
                   </tr>
                   <tr>
                     <td><code>dist/kineframe-pro.min.css</code></td>
                     <td><strong>Pro + base helpers</strong> (57 Pro only, no Free, 3.34 KB gzip)</td>
-                    <td>Only want the Pro animations without the basic Free ones.</td>
+                    <td>Want only the Pro FX and none of the Free Core classes.</td>
                   </tr>
                 </tbody>
               </table>
@@ -460,7 +460,7 @@ npm run verify</pre>
             <h2>FAQ</h2>
             <details open>
               <summary>Why did <code>.kf-fast</code> not override my animation?</summary>
-              <p>Confirm the full bundle (<code>dist/kineframe.min.css</code>) is loaded. Standalone category files omit <code>_modifiers.css</code> to keep payloads minimal.</p>
+              <p>Check that you loaded <code>dist/kineframe.min.css</code>. Single-category files leave out <code>_modifiers.css</code> to stay small.</p>
             </details>
             <details>
               <summary>Why does an entrance animation run once?</summary>
@@ -472,7 +472,7 @@ npm run verify</pre>
             </details>
             <details>
               <summary>Why do these pages work offline via <code>file://</code>?</summary>
-              <p><code>npm run build</code> emits <code>demo/manifest-data.js</code> alongside <code>manifest.json</code> to avoid browser CORS blocks on local files.</p>
+              <p><code>npm run build</code> creates <code>demo/manifest-data.js</code> next to <code>manifest.json</code>, so local <code>file://</code> pages don't hit browser CORS errors.</p>
             </details>
           </section>
         </article>
@@ -488,7 +488,7 @@ npm run verify</pre>
             <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>Kineframe</span>
           </a>
-          <p class="footer-note">Drop-in CSS animations with zero JavaScript. 119 free MIT keyframes plus 57 optional Pro FX across 8 categories, with more on the way.</p>
+          <p class="footer-note">119 free MIT CSS animations plus 57 optional Pro FX across 8 categories. No JavaScript runtime.</p>
         </div>
         <div>
           <div class="footer-title">Library</div>

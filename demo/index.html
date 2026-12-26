@@ -108,7 +108,7 @@
       <div class="hero-left">
         <h1 class="kf-fade-in-up kf-fast">CSS-only animations, zero JS</h1>
         <div>
-          <p class="hero-sub kf-fade-in-up kf-fast kf-delay-1">Drop in one 4.88&nbsp;KB stylesheet for 119 free @keyframes animations. No JavaScript needed. 57 optional Pro FX are available separately.</p>
+          <p class="hero-sub kf-fade-in-up kf-fast kf-delay-1">Link one 4.88&nbsp;KB gzip stylesheet for 119 free CSS animations, with 57 optional Pro FX sold separately.</p>
           <div class="hero-actions kf-fade-in-up kf-fast kf-delay-2" style="margin-top:var(--space-lg);">
             <a class="btn btn--primary" href="#archive">Open catalogue</a>
             <button type="button" class="btn btn--secondary" id="btnHeroUnlock">Get Pro</button>
@@ -196,8 +196,8 @@
       <div class="container">
         <div class="statement-grid">
           <div aria-hidden="true"></div>
-          <p class="statement-text">Runs on <a href="./docs.html#compatibility">Safari 12, iOS 12,
-              Firefox ESR, Android 7, and Samsung 10</a>. Pure CSS, no JavaScript, no linear() easing, no Houdini setup.</p>
+          <p class="statement-text">Uses plain CSS @keyframes, so it works on <a href="./docs.html#compatibility">Safari 12, iOS 12,
+              Firefox ESR, Android 7, and Samsung 10</a> without JavaScript, linear() easing, or Houdini.</p>
         </div>
       </div>
     </section>
@@ -315,8 +315,7 @@
       <div class="container">
         <div class="cat-head" data-kf-reveal="kf-fade-in-up">
           <h2>Simple, one-time pricing</h2>
-          <p>Start free with 119 MIT-licensed keyframes. Get all 57 Pro FX animations for $15, with more animations
-            coming in future updates.</p>
+          <p>Start free with 119 MIT keyframes. Pay $15 once for the 57 Pro FX pack.</p>
         </div>
 
         <div class="pricing-grid">
@@ -364,7 +363,7 @@
 
         <div class="pricing-compare-head">
           <h3>Compare Free vs. Pro</h3>
-          <span>One price, zero subscriptions. Pro CSS is excluded from public bundles.</span>
+          <span>One price, no subscription. Pro CSS stays out of the public bundle.</span>
         </div>
 
         <div class="pricing-compare-wrap">
@@ -442,8 +441,8 @@
           </table>
         </div>
 
-        <p class="pricing-footnote">Pay once, no subscriptions. New animation packs added during your first year are
-          included free. Pro CSS lives in a separate private package, so it never loads in the public demo or DevTools.</p>
+        <p class="pricing-footnote">Pay once. New packs released during your first year are included free. Pro CSS
+          ships in a private zip, so it never loads on this demo page or in DevTools.</p>
       </div>
     </section>
   </main>
@@ -456,8 +455,7 @@
             <span class="brand-slashes" aria-hidden="true"><i></i><i></i><i></i></span>
             <span>Kineframe</span>
           </a>
-          <p class="footer-note">Drop-in CSS animations with zero JavaScript. 119 free MIT keyframes plus 57 optional
-            Pro FX across 8 categories, with more on the way.</p>
+          <p class="footer-note">119 free MIT CSS animations plus 57 optional Pro FX across 8 categories. No JavaScript runtime.</p>
         </div>
         <div>
           <div class="footer-title">Library</div>
@@ -492,8 +490,8 @@
       <div class="pro-modal-head">
         <div>
           <h2 id="proModalTitle">Get Kineframe Pro</h2>
-          <p style="margin:4px 0 0;font-size:var(--text-sm);color:var(--color-muted);">Get all 57 Pro FX + 119 Free Core
-            in one package, with more animations coming soon.</p>
+          <p style="margin:4px 0 0;font-size:var(--text-sm);color:var(--color-muted);">All 57 Pro FX and 119 Free Core
+            animations in one zip.</p>
         </div>
         <button type="button" class="pro-modal-close" id="btnCloseProModal" aria-label="Close modal">&times;</button>
       </div>
@@ -511,8 +509,8 @@
             rel="noopener">Get Kineframe Pro</a>
         </div>
       </div>
-      <p style="margin:0;font-size:var(--text-xs);color:var(--color-muted);">Pro CSS lives in a separate private package,
-        so it never loads in the public demo or DevTools.</p>
+      <p style="margin:0;font-size:var(--text-xs);color:var(--color-muted);">Pro CSS ships in a private zip,
+        so it never loads on this page or in DevTools.</p>
     </div>
   </div>
 
@@ -748,7 +746,7 @@
         box.innerHTML = `
           <span class="pv-locked-badge">${LOCK_SVG} Pro Animation</span>
           <h3 class="pv-locked-title">${anim.className}</h3>
-          <p class="pv-locked-desc">This Pro animation is excluded from the public bundle and cannot be inspected in DevTools.</p>
+          <p class="pv-locked-desc">This Pro animation is only in the paid zip, not in the public CSS file.</p>
           <button type="button" class="btn btn--primary btn--sm" id="btnStageUnlock">Get Kineframe Pro</button>
         `;
         box.querySelector('#btnStageUnlock').addEventListener('click', (e) => {
